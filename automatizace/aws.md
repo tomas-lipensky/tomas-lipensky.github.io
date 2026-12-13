@@ -41,6 +41,7 @@ aws ssm get-parameters --names /muj/moje ... vypíše hodnotu parametru
 `aws ecr list-images --repository-name`  ... vylistování obsahu ECR repozitáře  
 `aws ecr get-login-password --region region | docker login --username AWS --password-stdin`  
 `aws_account_id.dkr.ecr.region.amazonaws.com` ... nastaví token ECR pro Docker  
+`aws ecr create-repository --repository-name muj/repozitar` ... vytvoří ECR repo  
 
 ## EKS Elastic Kubernetes Service
 

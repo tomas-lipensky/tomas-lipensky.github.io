@@ -70,6 +70,7 @@ Shift-Command-G ... dialog na zadání cesty, kam se přemístit
 `networksetup -listallnetworkservices` #... nastaveni site, stere pretrva restart  
 `networksetup -listnetworkserviceorder` #.. jine vylistovani  
 `networksetup -setadditionalroutes networkservice [dest1 mask1 gate1] [dest2 mask2 gate2]` ... [destN maskN gateN]
+`networksetup -setdnsservers Wi-Fi empty` .. vyčisti nastavení pro jmenný překlad pro Wi-Fi  
 
 **firewall - pf packet filtering**  
 `pfctl -d` ... zakáže packet filtering (firewall)  
