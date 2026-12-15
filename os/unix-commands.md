@@ -266,12 +266,12 @@ echo [${num:5:7}](http://www.softpanorama.org/Scripting/Shellorama/Reference/str
 `echo ${aaa:%.*}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od konce  
 `echo ${aaa:.*}` ... v promenne smaze nejvetsi mozny vyskyt regularniho vyrazu .* od konce  
 `echo ${aaa:#.*}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od zacatku  
-`echo ${aaa:##.*}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od kacatku  
+`echo ${aaa:bbb:##*:}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od zaáatku (nechá jen :)  
 `IFS=":"; for i in "a:b:c"; do echo $i; done` ... nastavi oddelovac :  
 `${variable//pattern1/pattern2}` ... Nahradi vsechny vyskyty vyrazu pattern1 za pattern2 v promenne  
 `${variable/pattern1/pattern2}` ... Nahrani prvni vyskyt vyrazu pattern1 za pattern2 v promenne  
 `${variable/#pattern1/pattern2}` ... Nahradi prvni vyskyt  vyrazu pattern1 za pattern2 v promenne, jestlize promenna zacina vyrazem pattern1  
-`${variable/%pattern1/pattern2}` ...  Nahradi posledni vyskyt  vyrazu pattern1 za pattern2 v promenne, jestlize promenna konci vyrazem pattern1  
+`${variable/%pattern1/pattern2}` ... Nahradi posledni vyskyt  vyrazu pattern1 za pattern2 v promenne, jestlize promenna konci vyrazem pattern1  
 `${variable:start}` ... Vrati promennou zacinajicim na pozici start az do konce promenne  
 `${variable:start:length}` ... Vypise z promenne lenght znaku zacinajicich na pozici start  
 `env` ... zobrazi promenne prostredi  

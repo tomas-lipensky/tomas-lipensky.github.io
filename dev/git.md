@@ -90,6 +90,7 @@ Vice info: [https://git-scm.com/book/en/v1/Git-Basics-Tagging](https://git-scm.c
 `git show 1.0.1` ... ukaze zmeny pro dany tag  
 `git tag` ... seznam tagu  
 `git push origin --delete TAG` ... smaže na vzdáleném repozitáři tag TAG  
+`git push -d origin release/1.2.3` ... smaže vzdálenou větev release/1.2.3  
 `git tag pracovni` ... prida lehky tag - bez komentaru, k posledimu commitu  
 `git tag -l "prac*"` ... vylistuje vsechny tagy, co zacinaji na prac  
 `git push REMOTE TAG` ... odesle zmeny do repozitare REMOTE s tagem TAG, jinak se tagy neprenasi  
@@ -105,6 +106,7 @@ Vice o vetvich: [https://git-scm.com/book/en/v1/Git-Branching-Basic-Branching-an
 `git commit -a -d "oprava hotfix1"` ... add (-a = add na vsechny soubory, co se zmenily) a commit (schvaleni zmen)  
 `git checkout master` ... prepne zpet do puvodni vetve  
 `git branch -d hotfix1` ... smaze vetev hotfix1  
+`git push -d origin release/1.2.3` ... smaže vzdálenou větev release/1.2.3  
 `git branch` ... seznam vetvi, ukaze aktualni  
 `git checkout -b hotfix1 origin/hotfix1` ... vytvori novou lokalni vetev - kopii vzdalene vetve hotfig1  
 `git rebase master` ... jako merge, ale není fast forward, feature branch A-B-C-D, master branch A-B-E-F, vysledek A-B-E-F-C-D
@@ -134,7 +136,7 @@ curl -k --header "PRIVATE-TOKEN: $TOKEN" https://gitlab.url.com/api/v3/groups/my
 
 ### Scenare
 
-##### procisteni .git adresare
+#### procisteni .git adresare
 
 Zdroj: [https://stackoverflow.com/questions/5613345/how-to-shrink-the-git-folder](https://stackoverflow.com/questions/5613345/how-to-shrink-the-git-folder):  
 ```bash
@@ -192,8 +194,11 @@ git gc --prune=now
 git gc --aggressive --prune=now
 git push origin --force --all
 git push origin --force --tags
+```
 
-#MIGRACE REPA
+#### Migrace repa
+
+```bash
 git clone --mirror REPO
 git lfs install --local
 git lfs migrate import --verbose --above=100MB --everything
@@ -201,5 +206,4 @@ git remote add github REPO2
 git lfs fetch --all
 git push github --mirror
 git lfs push github --all
-
 ```
