@@ -6,39 +6,44 @@ title: elektronika
 
 [robodoupe.cz](http://robodoupe.cz) ... Web o robotice a elektronice  
 
-### Chytrá domácnost
+## Chytrá domácnost
 
 [https://iot.tuya.com/](https://iot.tuya.com/) ... Tuya  
 [https://www.reddit.com/r/smartlife/comments/gj5ixd/smart_life_web_interface/](https://www.reddit.com/r/smartlife/comments/gj5ixd/smart_life_web_interface/) ... Python skript pro Tuyapy  
+<https://www.openhab.org/> ... Platforma na ovládání chytré domácnosti na lokálním zařízení - nutné/možné ladění  
+<https://www.iobroker.com/> ... Jako OpenHab  
+<https://homey.app/en-cz/>  ... platforma na ovládání chytré domácnosti  lokálním zařízení - více uživatelsky příjemé  
+<https://www.home-assistant.io/> .. Jako Homey  
+
 ### Elektro soucastky
 
 [Barevne oznaceni rezistoru (odporu)](http://nearbus.net/wiki/index.php?title=File:Resistor_color_codes.jpg)
 
-##### Ridici jednotky/mikropocitace
+#### Ridici jednotky/mikropocitace
 
 Raspberry Pi  
 Arduino  
 AVR Atmel atmegaXXX  
 
-##### elektro zarizeni
+#### elektro zarizeni
 
 [vlhkostat](http://www.elektrobock.cz/cs/cidlo-vlhkosti/product.html?id=68) na elektrobock.cz  
 [EShop snalshop](http://www.snailshop.cz/)  
 [ges]()  
 [GM electronic](https://www.gme.cz)  
 
-##### I2C
+#### I2C
 
 [I2C](http://cs.wikipedia.org/wiki/I%C2%B2C) na cz.wikipedia.org  
 [I2C teplotni citlo](http://www.amaterskaelektronika.cz/file/teplota-vlhkost-sht11-assembler) na amaterskaelektronika.cz  
 
-##### 433
+#### 433
 
 [Lekce jak na 433](http://arduino8.webnode.cz/news/lekce-20-arduino-a-vyuziti-433-92-mhz/)  
 [nakup 433](http://arduino-shop.cz/arduino/1003-arduino-433mhz-vysilac-prijimac-1427821401.html)
 [jiny nakup 433](http://robotstore.cz/obchod/arduino/433mhz-vysilac-a-prijimac-sada-arduino-modulu/)  
 
-##### ATMega:
+#### ATMega
 
 [gotronik.pl](http://www.gotronik.pl/zestawyuruchomieniowe/mod_avr_atmega16v1.html)
 
@@ -52,7 +57,7 @@ AVR Atmel atmegaXXX
 [Kodi](https://www.raspberrypi.org/documentation/usage/kodi/) ... multimedialni cetrum pro Raspberry Pi  
 [Yatse](https://play.google.com/store/apps/details?id=org.leetzone.android.yatsewidgetfree&hl=en_US) ... Dalkovy ovladac pro Kodi na Androidu  
 
-##### Priklady
+### Priklady
 
 [Zapojeni diody na linuxsoft.cz](http://www.linuxsoft.cz/article.php?id_article=1953)  
 [Jednoduche zapojeni diody a cidla pohybu](http://www.raspi.cz/2012/06/prvni-experimenty-gpio-svitime-led-diodou-detekujeme-pohyb/)  
@@ -60,7 +65,7 @@ AVR Atmel atmegaXXX
 [Zapojeni prepinacu](https://www.linuxexpres.cz/hardware/raspberry-pi-vstup-vystup-gpio)
 [Zapojeni Rele](https://www.linuxexpres.cz/hardware/inteligentni-domacnost-s-raspberry-pi-3?highlightWords=Raspberry)  
 
-##### Prikazy Raspbian Wheezy
+### Prikazy Raspbian Wheezy
 
 echo 11 > /sys/class/gpio/export  ... aktivuje GPIO port 11 (vytvori soubor /sys/class/gpio/gpio11)  
 echo out > /sys/class/gpio/gpio11/direction ... Aktuvuje na GPIO portu 11 rezim In/Out  

@@ -9,6 +9,12 @@ title: sport
 [bezvabeh.cz](https://www.bezvabeh.cz/clanek/489-maraton-20-t-denn-tr-ninkov-pl-n-pro-pokro-il-mu-i-3-00-h-eny-3-20-h)  
 [https://www.bezeckyzavod.cz/](https://www.bezeckyzavod.cz/) ... termínovky  
 
+### Jak
+
+[Jak mit silnejsi kolena](https://www.wikihow.cz/Jak-m%C3%ADt-siln%C4%9Bj%C5%A1%C3%AD-kolena)  
+[Jak na bolave kolena](https://www.youtube.com/watch?v=uTMqdHUFcOw)  
+[Cviky pri bolestech kolene](https://www.fyzioklinika.cz/navody-na-cviceni-vse/boli-me/koleno/cviky-pri-bolestech-kolene)  
+
 ### Filmy a videa
 
 [Parta maraton](https://www.ceskatelevize.cz/porady/11437836026-parta-maraton/) - výzva z gauče na maraton  
@@ -65,5 +71,9 @@ Eda Kožušník
 ### Single traily
 
 ## Volejbal
+
 <https://www.cvf.cz/souteze/krajske-souteze> ... Česká volejbalová federace - krajské soutěže  
 
+## Vodáctví
+
+[Padler](https://www.padler.cz/turistika/38494-rozhovor-david-gros-dyje-je-vodacky-neobjevena-reka-na-ctyri-dny-pohodove-plavby/) a rozhovor o vodacke Dyji  
