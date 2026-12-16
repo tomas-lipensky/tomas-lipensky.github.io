@@ -133,13 +133,13 @@ lze ridit vyvoj (management vice vetvi) jednodusseji.
 
 [GitLab api - skupiny](https://docs.gitlab.com/ce/api/groups.html)  
 [GitLab api - projekty](https://docs.gitlab.com/ee/api/projects.html)  
-curl -k --header "PRIVATE-TOKEN: $TOKEN" https://gitlab.url.com/api/v3/groups/my-group 2>/dev/null | grep -o "[^,\"]\+:my-group/[^,\"]\+\.git" ... url na vylistovani objektu grupy  
+`curl -k --header "PRIVATE-TOKEN: $TOKEN" https://gitlab.url.com/api/v3/groups/my-group 2>/dev/null | grep -o "[^,\"]\+:my-group/[^,\"]\+\.git"` ... url na vylistovani objektu grupy  
 
 ### Scenare
 
 #### procisteni .git adresare
 
-Zdroj: [https://stackoverflow.com/questions/5613345/how-to-shrink-the-git-folder](https://stackoverflow.com/questions/5613345/how-to-shrink-the-git-folder):  
+Zdroj: <https://stackoverflow.com/questions/5613345/how-to-shrink-the-git-folder>:  
 ```bash
 git clone remote-url
 for branch in `git branch -a | grep remotes | grep -v HEAD | grep -v master`; do
