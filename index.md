@@ -4,23 +4,23 @@ title: Vítejte
 
 [linkedin.com/in/tomaslipensky/](https://www.linkedin.com/in/tomaslipensky/) - Moje profesní představení  
 
-Na stránkách se nachází především stručný průřez mými znalostmi a zkušenostmi. Obsah stránek používám jako osobní vědomostní databázi, ale můžete jej použít i pro řešení vašich úkolů a výzev.
+Na stránkách se nachází především stručný průřez mými znalostmi a zkušenostmi. Obsah stránek používám jako osobní vědomostní databázi, ale můžete jej použít i k řešení vašich úkolů a výzev.
 
 ## Sítě a operační systémy
 
 [OS](os/index): [AIX](os/aix), [Linux](os/linux), [bsd](os/bsd), [hpux](os/hpux), [Solaris/SunOS](os/sunos), [Unix obecně](os/unix), [MacOS](os/macos), [Windows](os/Windows)/[PowerShell](os/powershell)  
-[Sítě](net/networking): [dns](net/dns), [Cisco](net/Cisco), [OpenWRT](net/OpenWRT), [F5 Big-IP - WAF](net/f5), [mitmproxy](net/mitmproxy), pfSense - open source bezpečnostní řešení  
-OS pro telefony: [Android](os/android)  
+[Sítě](net/networking): [DNS](net/dns), [Cisco](net/Cisco), [OpenWRT](net/OpenWRT), [F5 Big-IP – WAF](net/f5), [mitmproxy](net/mitmproxy), pfSense – open-source bezpečnostní řešení  
+Operační systémy pro telefony: [Android](os/android)  
 
 ## Virtualizace a kontejnery
 
-[Virtualizace](os/virtualization): [VMware](os/esx), [citrix](os/citrix),  [docker](os/docker)  
+[Virtualizace](os/virtualization): [VMware](os/esx), [Citrix](os/citrix), [Docker](os/docker)  
 
 ## Automatizace IT
 
 [Automatizace](automatizace/index):  
 Veřejné cloudy: [Azure](automatizace/azure), [IBM Cloud](automatizace/ibmcloud), [AWS](automatizace/aws), [Google Cloud](automatizace/google)  
-Abstrakce virtualizace, správa virtualizace a cloudu: [Terraform](automatizace/terraform), [IBM Cloud Orchestrator](automatizace/ico), [OpenStack](automatizace/openstack), [Vagrant](automatizace/vagrant), OpenShift nad Kubernetes  
+Abstrakce a správa virtualizace a cloudu: [Terraform](automatizace/terraform), [IBM Cloud Orchestrator](automatizace/ico), [OpenStack](automatizace/openstack), [Vagrant](automatizace/vagrant), OpenShift nad Kubernetes  
 Správa konfigurace (configuration management): [Ansible](automatizace/Ansible), [Chef](automatizace/chef), [DSC](automatizace/dsc), Puppet, SaltStack, CFEngine  
 Orchestrace kontejnerů: [kubernetes](automatizace/kubernetes), [helm](automatizace/helm) pro Kubernetes, Docker Swarm, OpenShift, Apache Mesos, EKS, AKS, ...  
 Privátní cloudy: [IBM Cloud Manager](automatizace/ICM), [IBM Cloud Private](automatizace/icp)  
@@ -35,15 +35,15 @@ Nerelační: [CouchDB](db/couchdb), [Berkeley DB](db/bdb), [MongoDB](db/mongodb)
 ## Webové technologie
 
 Webové servery a aplikační servery: [Apache/IHS](www/apache), [WebSphere Application Server](www/was), [JBoss](www/JBoss), [Tomcat](www/Tomcat), [IIS](www/iis), [nginx](www/nginx)  
-Webové testování: [Pingdom](https://tools.pingdom.com/), [site24x7](https://www.site24x7.com/web-page-analyzer.html) - nástroje pro testování doby načítání, Selenide - UI testy, JMeter - výkonnostní testy, Selenium, Sauce Labs, Cucumber, Mocha (Node.js), TestEngine, MSTest, Appium Xcode  
+Webové testování: [Pingdom](https://tools.pingdom.com/), [site24x7](https://www.site24x7.com/web-page-analyzer.html) – nástroje pro testování doby načítání, Selenide – UI testy, JMeter – výkonnostní testy, Selenium, Sauce Labs, Cucumber, Mocha (Node.js), TestEngine, MSTest, Appium Xcode  
 Mocking - HTTP server s pravidly pro odpovědi a testování (např. statické odpovědi, přeposílání): WireMock  
-Messaging: [MQ](www/MQ), RabitMQ, [Kafka](sw/Kafka)  
+Messaging: [MQ](www/MQ), RabbitMQ, [Kafka](sw/Kafka)  
 E-commerce: [Fredhopper Application Server](www/fas)  
 [API](sw/api): GraphQL, [webhook.site](https://webhook.site) - testování webhooků  
 Content management: [Sitecore](www/Sitecore)  
-Wiki a publikační technologie: [dokuWiki](https://www.dokuwiki.org), [mdWiki](https://dynalon.github.io/mdwiki/)
+Wiki a publikační technologie: [DokuWiki](https://www.dokuwiki.org), [mdWiki](https://dynalon.github.io/mdwiki/)
 
-## Data management, Business inteligence, Big data
+## Data management, Business intelligence, Big data
 
 Reporting: [Cognos BI](data/cognos), [Hyperion](data/Hyperion), [EssBase](data/EssBase), [BIRT](data/BIRT), [Pentaho](data/Pentaho), [SapBI](data/SapBI), [TM1](data/TM1)  
 ETL nástroje: [DataStage](data/Datastage), [InformaticaMDM](data/InformaticaMDM), [Streams](data/Streams)  
@@ -59,10 +59,10 @@ Monitoring: [ITM - IBM Tivoli Monitoring](sw/itm), [zabbix](sw/zabbix), [grafana
 [Mobilní aplikace](sw/mobile)  
 Veritas LVM  
 Veritas Cluster  
-[TWS - IBM Tivoli Workload Scheduller](sw/tws), [BMC Control-M](sw/ctm), RunDeck  
+[TWS – IBM Tivoli Workload Scheduler](sw/tws), [BMC Control-M](sw/ctm), RunDeck  
 [TLM](sw/tlm), [TSCM](sw/tscm), [SRM](sw/srm), [Domino](sw/domino), [Edge](sw/edge), [SAP](sw/sap)  
 [Bezpečnost](sw/security)  
-[blockchain](sw/blockchain): [etherneum](sw/etherneum)  
+[blockchain](sw/blockchain): [Ethereum](sw/etherneum)  
 Instant Messaging: [teams](sw/teams)  
 Kancelář: Office 365, LibreOffice, [MS Outlook](sw/outlook/MS Outlook)  
 Alertovací konzole: Alerta  
@@ -93,7 +93,7 @@ IDE: [visualstudio](dev/visualstudio), [VSCode](dev/code), Geany, Eclipse
 
 ## Matematika
 
-České a anglické matematické odkazy  
+Odkazy na české a anglické matematické zdroje  
 [mb003](matematika/mb003.md) - Poznámky k lineární algebře  
 [Maple](matematika/maple.md) - několik základních příkazů v Maple  
 
@@ -104,7 +104,7 @@ IDE: [visualstudio](dev/visualstudio), [VSCode](dev/code), Geany, Eclipse
 [IT architektura](ostatni/itarch)  
 [scrum](ostatni/scrum)  
 [různé internetové odkazy](ostatni/internet)  
-[ostatní:media](ostatní/media) - knihy, audia, videa  
+[Ostatní: média](ostatní/media) – knihy, audia, videa  
 [elektronika](ostatni/elektronika)  
 [dům/stavby](ostatni/dum)  
 [ukulele](ostatni/ukulele)  

@@ -4,7 +4,8 @@ title: lin-proc
 
 /proc/sys/kernel/hostname  
 /proc/meminfo  
-/proc/PID/cmdline  
+
+/proc/PID/cmdline  ... příkazový řádek, jak byl proces volán  
 /proc/PID/status  
 /proc/PID/statm  
 /proc/PID/limits  
@@ -21,3 +22,5 @@ title: lin-proc
 /sys/fs/cgroup/pids.current  
 /sys/fs/cgroup/pids.max  
 /sys/fs/cgroup/cpu.stat
+
+/proc/net/fib_trie .. IP adresy a IP rozsahy podsítí  

@@ -18,7 +18,7 @@ title: LINUX - X Windows
 ~/.xinitrc ... uzivatelske nastaveni manazeru oken (spusteni manazeru: exec WM)  
 xinit /usr/bin/ck-launch-session startlxde ... spusteni okenniho manazeru LXDE z prikazove radky s [ConsoleKit](http://www.freedesktop.org/wiki/Software/ConsoleKit) (s podporou HAL)  
 
-##### Konfigurace, testy konfiguracni soubory
+### Konfigurace, testy konfiguracni soubory
 
 `Xorg -configure` ... nacte vsechny ovladace, detekuje hardware a zapise to do xorg.conf  
 `xorgcfg -textmode` ... nastaveni X-ek v textovem rezimu  
@@ -166,16 +166,14 @@ gsettings set org.gnome.gnome-screenshot auto-save-directory file:///home/USER/s
 /etc/xdg/autostart/nm-applet.desktop ... globalni profil appletu  
 ~/.config/autostart/nm-applet.desktop ... lokalni profil appletu  
 
-====Nastaveni klavesnice====
+### Nastaveni klavesnice
 
-```
-[[http://wiki.eeeuser.com/howto:moveshiftkey|xmodmap]] ... zmena klavesnicove mapy a tlacitek mysi pod X
-xmodmap -e "remove shift = Shift_L" ... zrusi funkci leveho shiftu
-xmodmap -e "add shift = Shift_L" ... zapne funkci leveho shiftu
-xmodmap -e "keycode 111 = Down" ... tlacitko nahoru bude delat akci "dolu"
-xmodmap -e "remove lock = Caps_Lock" ... vypne funkci CapsLock
-setxkbmap cz ... nastavi ceskou klavesnici pod X (resp. us anglickou, ...)
-```
+[[http://wiki.eeeuser.com/howto:moveshiftkey|xmodmap]] ... zmena klavesnicove mapy a tlacitek mysi pod X  
+xmodmap -e "remove shift = Shift_L" ... zrusi funkci leveho shiftu  
+xmodmap -e "add shift = Shift_L" ... zapne funkci leveho shiftu  
+xmodmap -e "keycode 111 = Down" ... tlacitko nahoru bude delat akci "dolu"  
+xmodmap -e "remove lock = Caps_Lock" ... vypne funkci CapsLock  
+setxkbmap cz ... nastavi ceskou klavesnici pod X (resp. us anglickou, ...)  
 
 ### Nastaveni plochy, setreni energie atd.
 
@@ -190,17 +188,15 @@ xscreensaver-command -activate ... aktivuje sporic v xscreensaved demonovi
 xdg-screensaver lock ... aktivuje sporic + zamkne obrazovku na heslo  
 gnome-screensaver-command -l ... zamkne obrazovku v Gnome  
 
-====Sdileni a pripojeni k X-windows====
+### Sdileni a pripojeni k X-windows
 
-```
-xhost - bart ... zakaze prihlasovani do x z barta
-xhost + 1.2.3.4 ... povoli sdileni techto Xek z adresy 1.2.3.4
-xhost - uplne zakaze sdileni techto Xek
-xauth list ... ukaze seznam certifikatu Magix-cookie
-/etc/X11/xdm/kdmrc -> "-listen tcp" + otevrit posty 6000-6010 na FireWallu
-```
+xhost - bart ... zakaze prihlasovani do x z barta  
+xhost + 1.2.3.4 ... povoli sdileni techto Xek z adresy 1.2.3.4  
+xhost - uplne zakaze sdileni techto Xek  
+xauth list ... ukaze seznam certifikatu Magix-cookie  
+/etc/X11/xdm/kdmrc -> "-listen tcp" + otevrit posty 6000-6010 na FireWallu  
 
-##### vnc server
+### vnc server
 
 service vncserver start/stop/status  
 /etc/sysconfig/vncservers  
@@ -208,12 +204,12 @@ $HOME/.vnc/xstartup
 vncserver  
 vncpasswd  
 
-##### vnc klient
+### vnc klient
 
 vncviewer host:screen  
 vncviewer -via user@host localhost:1 ... pres ssh  
 
-#### NX
+### NX
 
 [NX](http://en.wikipedia.org/wiki/NX_technology) ... vylepseni X-server komunikace pres sit (SSH komunikace atd)  
 

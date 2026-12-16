@@ -12,11 +12,11 @@ title: azurerestapi
 
 ## Azure REST API
 
-[jak pouzivat Azure Rest API](https://blog.jongallant.com/2017/11/azure-rest-apis-postman/) pomoci Postman za 2 minuty  
-[Mala ukazka REST API](https://docs.microsoft.com/en-us/azure/monitoring-and-diagnostics/monitoring-rest-api-walkthrough) - metriky k virtualnim masinam  
+[Jak používat Azure REST API](https://blog.jongallant.com/2017/11/azure-rest-apis-postman/) pomocí Postmanu za 2 minuty  
+[Malá ukázka REST API](https://docs.microsoft.com/en-us/azure/monitoring-and-diagnostics/monitoring-rest-api-walkthrough) – metriky virtuálních počítačů  
 [Seznam metrik](https://docs.microsoft.com/en-us/rest/api/monitor/metrics/list)  
-[generovani uplne vlastnich custom metrik](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview), vcetne popisu API  
-[https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat](https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat) ... https://api.loganalytics.io/ - API k Log Analytics s novymi Kusto query prikazy  
+[Generování zcela vlastních metrik](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview), včetně popisu API  
+[https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat](https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat) ... https://api.loganalytics.io/ – API pro Log Analytics s novými příkazy Kusto Query Language  
 
 ## Storage API
 
@@ -38,16 +38,16 @@ Invoke-RestMethod -Method Put -ContentType "application/json" -Headers $Headers 
 ## REST API & Bash
 
 az login  
-TOKEN=$(az account get-access-token | jq .accessToken | sed -e 's/"//g') ... tady ziskame bareer kod  
+TOKEN=$(az account get-access-token | jq .accessToken | sed -e 's/"//g') ... zde získáme token Bearer  
 curl --location -H "Content-Type: application/json" -H 'Authorization: Bearer $TOKEN'  -X GET 'https://management.azure.com/subscriptions/YYY/providers/Microsoft.Compute/skus?api-version=2019-04-01'  
 
-====SavedSearches 2017-03-03 - update/create====
+### SavedSearches 2017-03-03 - update/create
 
-```
+```ps1
 Invoke-RestMethod -Method Put -Uri 'https://management.azure.com/subscriptions/aaaa-bbbbb-ccccc/resourcegroups/XXXX/providers/Microsoft.OperationalInsights/workspaces/YYYYYY/savedSearches/bbb?api-version=2017-03-03-preview' -Headers $Headers -Body '{"etag":"*","properties":{"category":"Updates","displayName":"ccc","query":"Heartbeat | where Computer in~  (\"v4uatweadm0
 1.ifs.ori.local\" ) | distinct Computer","functionAlias":""}}' -ContentType "application/json"
 ```
 
-Pro create je mozno dat etag prazdne, pro update je potreba dat "*"  
+Pro vytvoření je možné zadat prázdný etag, pro aktualizaci je potřeba zadat „*“.  
 [API 2015-03-10 popis](https://docs.microsoft.com/en-us/azure/azure-monitor/insights/solutions-resources-searches-alerts)  
-[update notes pr API 2017-03-15-preview](https://docs.microsoft.com/en-us/azure/azure-monitor/insights/solutions-resources-searches-alerts) - nove Kusto query
+[poznámky k aktualizaci API 2017-03-15-preview](https://docs.microsoft.com/en-us/azure/azure-monitor/insights/solutions-resources-searches-alerts) – nové příkazy Kusto Query Language

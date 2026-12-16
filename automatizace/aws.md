@@ -46,10 +46,13 @@ aws ssm get-parameters --names /muj/moje ... vypíše hodnotu parametru
 ## EKS Elastic Kubernetes Service
 
 `aws eks update-kubeconfig --region eu-central-1 --name czdxl-non-prod-infra-applicationeks --role-arn "ARN"`  
+`aws eks describe-nodegroup --cluster-name <CLUSTER> --nodegroup-name <NODEGROUP_NAME> --query "nodegroup.subnets"`  ... ukáže v jakých podsítích jsou nody  
 
 ## VPC - Virtual Private Cloud - virtuální sítě
 
 `aws ec2 describe-vpcs` ... seznam virtualních privátních cloudů (sítí)  
+`aws ec2 describe-subnets --subnet-ids <SUBNET_ID_1> <SUBNET_ID_2> --query "Subnets[*].{SubnetId:SubnetId,CidrBlock:CidrBlock}" --output table`  ... ukáže subnety a jejich IP adresové rozpětí (CIDR)  
+`aws ec2 describe-nat-gateways --filter "Name=vpc-id,Values=<YOUR_VPC_ID>" --query "NatGateways[*].NatGatewayAddresses[*].{PublicIp:PublicIp,PrivateIp:PrivateIp}" --output table`  
 
 ## AC2 - Elastic Cloud Compute - virtuální počítače
 
@@ -101,6 +104,4 @@ Správa infrastruktury - automatické patchování atd.
 
 `aws bedrock list-foundation-models` ... seznam dostupných modulů Bedrocku, včetně modelID a jejich možností  
 
-#### Q
-
-Amazon Q =====
+### Q

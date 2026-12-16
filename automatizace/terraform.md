@@ -59,7 +59,7 @@ Yeoman ... pro praci s modulama
 
 `seznam_jmen = [for i in var.jmena: "$i.txt"]`  
 
-===variable "region" {}===
+## variable "region" {}
 
 ```terraform
 variable "muj_tuple" {

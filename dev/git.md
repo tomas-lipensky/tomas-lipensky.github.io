@@ -66,6 +66,7 @@ sme
 `git log -p` ... ukaze historii i se zmenama  
 `git log --stat` ... ukaze jen statistiky zmen  
 `git log --oneline -5 --author lipensky --before "Fri Mar 26 2009"` ... filtr pro log  
+`git log --diff-filter=D --summary --all --` ... ukáže historii commitů včetné commitnutých souborů  
 `git show` ... ukaze posledni zmeny  
 `git diff` ... porovna zmeneny soubor oproti puvodnimu (z git lokalnih repozitare)  
 .gitignore ... ignore list pro stage a commit  

@@ -78,9 +78,9 @@ ethchan_config ... zmena dalsich parametru pro etherchannel
 tn (telnet)
 ftp
 
-===PROXY===
+## PROXY
 
-```
+```bash
 /etc/squid
 pdconfig
 ```

@@ -23,7 +23,8 @@ vparstatus -w ... cislo aktualniho vParu
 |A ... prepnuti do dalsiho vParu  
 /opt/hpvm/bin/hvpmconsole -p myguest ... VM MP - Virtual Machine Management Processor - prepinani mezi VM  
 
-====VFP - predni panel  
+## VFP - predni panel
+
 |b (nebo q) ... navrat do MP menu  
 
 ## CL - Console log

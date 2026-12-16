@@ -46,9 +46,7 @@ update-initramfs -u -k all
 `add-apt-repository ppa:unit193/encryption`  
 `apt install veracrypt keepassx`  
 
-## Teams for Linux
-
-====MS Code====
+## MS Code
 
 ```bash
 sudo add-apt-repository -y "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main"
@@ -57,30 +55,26 @@ sudo apt update
 sudo apt -y install code
 ```
 
-====Skype4Business====
+## Skype4Business
 
-```
-sudo apt-get install pidgin pidgin-sipe
-```
+`sudo apt-get install pidgin pidgin-sipe`
 
-[https://blog.programster.org/ubuntu-16-04-configure-pidgin-for-skype-for-business-lync](https://blog.programster.org/ubuntu-16-04-configure-pidgin-for-skype-for-business-lync)
+<https://blog.programster.org/ubuntu-16-04-configure-pidgin-for-skype-for-business-lync>
 
-Conferece attenance: [https://askubuntu.com/questions/296875/lync-attendee-meetings-on-ubuntu](https://askubuntu.com/questions/296875/lync-attendee-meetings-on-ubuntu)
+Conferece attenance: <https://askubuntu.com/questions/296875/lync-attendee-meetings-on-ubuntu>
 
 ## MS Office 365 Online
 
-#### Chrome:
+## Chrome
 
-[https://askubuntu.com/questions/941330/how-can-i-install-office-365-and-avg-without-using-virtual-machine-on-linux-ubun](https://askubuntu.com/questions/941330/how-can-i-install-office-365-and-avg-without-using-virtual-machine-on-linux-ubun)
+<https://askubuntu.com/questions/941330/how-can-i-install-office-365-and-avg-without-using-virtual-machine-on-linux-ubun>
 
-==Evolution:==
+## Evolution
 
-```
-sudo apt-get install evolution-ews
-```
+`sudo apt-get install evolution-ews`
 
 Configure the online account for "Microsoft Exchange" like described on URL:
-[https://www.maketecheasier.com/access-microsoft-exchange-linux/](https://www.maketecheasier.com/access-microsoft-exchange-linux/)
+<https://www.maketecheasier.com/access-microsoft-exchange-linux/>
 
 Another usefull resource:
 [https://www.eduhk.hk/ocio/content/faq-configure-evolution-access-office-365](https://www.eduhk.hk/ocio/content/faq-configure-evolution-access-office-365)
@@ -91,7 +85,7 @@ After implementing the configuration, close Evolution, go to the command line an
 
 [https://pages.corifeus.com/github/onenote](https://pages.corifeus.com/github/onenote)
 
-====Teams====
+## Teams
 
 ```bash
 cd /opt
@@ -111,7 +105,7 @@ Exec=/opt/teams-for-linux/dist/linux-unpacked/teams-for-linux
 Icon=/opt/teams-for-linux/teams.ico" > ~/.local/share/applications/teams-for-linux.desktop
 ```
 
-====PowerShell====
+## PowerShell
 
 ```bash
 wget -q https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb
@@ -125,7 +119,7 @@ pwsh
 
 [https://docs.microsoft.com/cs-cz/cli/azure/install-azure-cli-apt?view=azure-cli-latest](https://docs.microsoft.com/cs-cz/cli/azure/install-azure-cli-apt?view=azure-cli-latest)
 
-====Winexe====
+## Winexe
 
 ```bash
 wget http://download.opensuse.org/repositories/home:/uibmz:/devel:/experimental/Debian_9.0/amd64/winexe_4.8.0.0-15_amd64.deb

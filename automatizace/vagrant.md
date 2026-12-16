@@ -10,7 +10,7 @@ vmware, kvn atd.
 
 vagrant init custom ... ziniciuje vagrant v aktualnim adresari - vytvori json soubor s parametrama  
 
-====Nastaveni VM aby podporovala Vagrant====
+### Nastaveni VM aby podporovala Vagrant
 
 ```
 adduser vagrant
@@ -28,18 +28,18 @@ sed -e 's/^Defaults\(.*\)visiblepw\(.*\)/#Defaults\1visiblepw\2/' -i /etc/sudoer
 
 export VAGRANT_LOG=debug ... zapne debug vypis Vagrantu  
 
-====Instalace====
+## Instalace
 
-```
+```bash
 curl https://releases.hashicorp.com/vagrant/1.9.1/vagrant_1.9.1_x86_64.rpm
 rpm -i vagrant*rpm
 yum install libvirt-devel
 vagrant plugin install vagrant-libvirt --plugin-version 0.0.35
 ```
 
-====Priprava lib-virt boxu====
+## Priprava lib-virt boxu
 
-```
+```bash
 mkdir /vagrant
 cd /vagrant
 
@@ -71,6 +71,6 @@ vagrant box add --name custom custom_box.box
 
 ## Pripojeni na VM
 
-wget https://raw.githubusercontent.com/hashicorp/vagrant/master/keys/vagrant ## Stahne privatni Vagrant klic  
-chmod 600 vagrant # ... nastavi dobra prava (necitelne pro ostatni)  
+wget https://raw.githubusercontent.com/hashicorp/vagrant/master/keys/vagrant ... Stahne privatni Vagrant klic  
+chmod 600 vagrant ... nastavi dobra prava (necitelne pro ostatni)  
 ssh -p 2222 -i vagrant vagrant@127.0.0.1

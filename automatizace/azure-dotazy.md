@@ -4,23 +4,24 @@ title: azure-dotazy
 
 ## Query Language
 
-Log Analytics query language (dotazovaci jazyk Log Analytiky) pouziva Kusto query - read-only SQL podobne dotazy na analyzudat.
+Log Analytics Query Language (dotazovací jazyk Log Analytics) používá Kusto Query Language – dotazy podobné SQL v režimu pouze pro čtení, určené k analýze dat.
 
-[Skoleni na KQL](https://www.pluralsight.com/courses/kusto-query-language-kql-from-scratch)  
+[Školení KQL](https://www.pluralsight.com/courses/kusto-query-language-kql-from-scratch)  
 [MS Demo na KQL v Log Analytics](http://aka.ms/LADemo)  
-[MS Demo an AI Analytics](aka.ms/AIAnalyticsDemo)  
-[MS Demo na KQL v Windows Defender Advanced Thread Protection](aka.ms/WinDefATP)  
+[MS demo AI Analytics](https://aka.ms/AIAnalyticsDemo)  
+[MS demo KQL ve Windows Defender Advanced Threat Protection](https://aka.ms/WinDefATP)  
+
 ## Logy
 
 [Log analytics query language](https://docs.microsoft.com/en-us/azure/log-analytics/log-analytics-queries)
 
 Event | where EventLevelName == "Error" | summarize count() by Source, Computer  
 
-search in (Updates) "error" .. hleda v tabulce Updates zaznamy, kde je retezec "error"
+search in (Updates) "error" .. hledá v tabulce Updates záznamy, ve kterých je řetězec „error“
 
-#### Event logy
+### Event logy
 
-```
+```ps1
 AzureActivity
 | where ResourceProvider == "Microsoft.Automation"
 // Oql: Type=AzureActivity ResourceProvider == "Microsoft.Automation" // Settings: {NAV: True} // WorkspaceId: {00000000-0000-0000-0000-000000000000} // Version: 0.1.91
@@ -28,9 +29,9 @@ AzureActivity
 | where Resource  contains "STG"  
 ```
 
-====Application Insight====
+### Application Insights
 
-```
+```ps1
 requests |
 where resultCode startswith "40" |
 where timestamp >= datetime(2018-12-06T00:00Z) |
@@ -40,7 +41,7 @@ summarize count(itemCount) by name |
 order by count_itemCount  
 ```
 
-```
+```ps1
 requests
 | extend diagnosticsParsedUrl = parseurl(url)
 | where name contains "OPTIONS" 
@@ -52,4 +53,4 @@ requests
 | distinct agent, name, timestamp | summarize count() by agent 
 ```
 
-tostring() je potreba pouzit pri expandovani objektu, jinak hlaska `Please use an explicit cast as grouping by a 'dynamic' type is not supported.`
+`tostring()` je potřeba použít při rozbalování objektu, jinak se zobrazí hláška `Please use an explicit cast as grouping by a 'dynamic' type is not supported.`

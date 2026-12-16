@@ -184,7 +184,7 @@ synclvodm - synchronize logic volumes informations with ODM (object database mod
 lquerylv -L $(getlvodm -l hd10opt) -r > /tmp/mapfile ... ulozi prirazeni LV na jednotlive PPcka  
 lreducelv -l `getlvodm -l hd10opt` -s 3 /tmp/mapfile ... zruseni vsech PPcek (lowlevel smazani hd10opt)  
 
-===GLVM - Geographical LVM - Metro Mirroring===
+### GLVM - Geographical LVM - Metro Mirroring
 
 ```
 port: 6192/tcp, muze byt vary on jen na jednom pocitaci

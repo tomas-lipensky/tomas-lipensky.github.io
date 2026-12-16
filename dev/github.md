@@ -4,7 +4,7 @@ title: github
 
 ## Odkazy
 
-https://www.githubstatus.com/ ... Status zdraví služeb  
+<https://www.githubstatus.com/> ... stav dostupnosti služeb  
 
 ## GitHub akce
 
@@ -16,11 +16,11 @@ https://www.githubstatus.com/ ... Status zdraví služeb
 [GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
 [Barevný text](https://github.com/orgs/community/discussions/31570)  
 [Vysouvací bloky](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections)  
-[emoji symboly](https://github.com/ikatyang/emoji-cheat-sheet/blob/github-actions-auto-update/README.md)  
+[Symboly emoji](https://github.com/ikatyang/emoji-cheat-sheet/blob/github-actions-auto-update/README.md)  
 
 ## GitHub nástroje
 
-### mani
+### Mani
 
 `mani run add_codeowners --tags-expr 'services && ! template'` ... provede akci add_codeowners nad všemi repozitáři s tagem services, které neobsahují tag template.  
 
@@ -33,7 +33,7 @@ https://www.githubstatus.com/ ... Status zdraví služeb
 .github/prompts/*.prompt.md ... předdefinované prompty  
 .github/copilot-instructions.md ... instrukce, které si Copilot přečte při jakémkoli promptu v repozitáři  
 
-### prompty
+### Prompty
 
 Explain this project  
 What are the dependencies for running the a.sh  
@@ -58,9 +58,9 @@ Can you fix the bugs in the code?
 Can you please generate unit test with terratest?  
 Convert the current file from json to yaml format  
 
-### VSCode Copilot zkratky
+### Zkratky VS Code Copilotu
 
-ctrp-enter ... otevře okno pro doplňování kódu  
+ctrl-enter ... otevře okno pro doplňování kódu  
 
 ## Repozitáře
 
@@ -71,38 +71,38 @@ ctrp-enter ... otevře okno pro doplňování kódu
 .github/ISSUE_TEMPLATE/ ... vzory pro Issues  
 .github/workflows/ ... Definice GitHub akcí  
 .github/dependabot.yml ... konfigurace pro Dependabot  
-.github/CODEOWNERS ... určuje skupiny, které budou automaticky  
+.github/CODEOWNERS ... určuje skupiny, které budou automaticky přidávány jako vlastníci kódu  
 .github/PULL_REQUEST_TEMPLATE.md ... vzor pro pull request  
-.github/CONTRIBUTING.md ... pravidla pro editory repozitáře  
+.github/CONTRIBUTING.md ... pravidla pro přispěvatele do repozitáře  
 .github/SECURITY.md ... popis bezpečnostních pravidel  
 .github/SUPPORT.md ... popis kanálů, jak žádat o podporu  
 .github/FUNDING.md ... vytvoří "Sponzor" tlačítko viditelné nahoře, seznam odkazů na sponzorské platformy  
 .github/linters/
 ## GH - GitHub CLI
 
-`gh auth login -s "admin:org"` ... login jako organization admin  
+`gh auth login -s "admin:org"` ... přihlášení jako správce organizace  
 `gh alias set iv 'issue view --comments'` ... vytvoření aliasu  
-`gh iv https://github.com/a/b/issues/4` ... použití aliasu, zobrazení komentářů pro issue 5  
-`gh issue view --comments https://github.com/a/b/issues/4` ... zobrazení komentářů pro issue 5  
-`gh repo list  ORG -L 300 --json name,repositoryTopics | jq '.[] | select(.repositoryTopics != null)'` ... vylistuje repozitáře organizace ORG, které mají nadefinovaný nějaký topic (jak tag)  
-`gh repo set-default ORG/repo` ... nastaví výchozí repozitář - mohu pal přímo pracovat s pull requesty, issues, konfigurací atd  
+`gh iv https://github.com/a/b/issues/4` ... použití aliasu, zobrazení komentářů pro issue 4  
+`gh issue view --comments https://github.com/a/b/issues/4` ... zobrazení komentářů pro issue 4  
+`gh repo list  ORG -L 300 --json name,repositoryTopics | jq '.[] | select(.repositoryTopics != null)'` ... vypíše repozitáře organizace ORG, které mají nadefinované nějaké téma (topic)  
+`gh repo set-default ORG/repo` ... nastaví výchozí repozitář – mohu přímo pracovat s pull requesty, issues, konfigurací atd.  
 `gh org list` ... seznam organizací  
 `gh pr list` ... seznam pull requestů  
 `gh pr view 462` ... zobrazí PR 462  
 `gr pr review 8 -a -R https://github.com/organizace/repozitar` ... schválí pull request v daném repu  
-`gh pr merge 462` ... mergne PR 462  
-`gh run list` ... reznam běhů akcí  
+`gh pr merge 462` ... sloučí PR 462  
+`gh run list` ... seznam běhů akcí  
 `gh workflow list` ... seznam akcí - workflow  
 
 ### GH API
 
-gh api -X GET 'orgs/MYORG/teams/TEAM/members' -F per_page=100 --paginate --ca --jq '[.[].login] | map("involves:\(.)") | join(" ")' ... volání api, neřeším token jak v CURLu, použiji nativně jq zpracování  
+gh api -X GET 'orgs/MYORG/teams/TEAM/members' -F per_page=100 --paginate --ca --jq '[.[].login] | map("involves:\(.)") | join(" ")' ... volání API; token neřeším stejně jako v cURLu, ke zpracování použiji nativní jq  
 gh api "orgs/MYORG/teams?per_page=150" ... seznam týmů  
-gh api teams/17505467 ... informace o týmu s týmID xxx  
+gh api teams/17505467 ... informace o týmu s ID týmu xxx  
 
-=== GH CLI v GH Akcích ===
+### GH CLI v GH Akcích
 
-```
+```yaml
 steps:
   - name: Auto-merge nových PR
     run: gh pr merge --auto --merge "$PR_URL"
@@ -111,7 +111,7 @@ steps:
       GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
 ```
 
-```
+```yaml
 - name: Vytvoření releasu, přiložení souborů
   run: |
     tagname="${GITHUB_REF#refs/tags/}"
