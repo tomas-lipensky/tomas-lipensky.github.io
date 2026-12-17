@@ -140,6 +140,7 @@ lze ridit vyvoj (management vice vetvi) jednodusseji.
 #### procisteni .git adresare
 
 Zdroj: <https://stackoverflow.com/questions/5613345/how-to-shrink-the-git-folder>:  
+
 ```bash
 git clone remote-url
 for branch in `git branch -a | grep remotes | grep -v HEAD | grep -v master`; do

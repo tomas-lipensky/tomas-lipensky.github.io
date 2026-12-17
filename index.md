@@ -85,7 +85,7 @@ Vývojové platformy: [GitHub](dev/github), GitLab, Bitbucket, [Azure DevOps/vst
 Web: [html](dev/html), [css](dev/css), [xml](dev/xml), [php](dev/php)  
 Souborové formáty: [json](dev/json), [xml](dev/xml), [Markdown](dev/md), [YAML](dev/yaml), [csv](dev/csv), [Protobuf](https://developers.google.com/protocol-buffers) (typovaný JSON)  
 Protokoly: [soap](dev/soap), [http](dev/http), REST, [gRPC](https://grpc.io/docs/guides/)  
-Kvalita kódu: konvence, [testy-kodu](dev/testy-kodu), Fortify, SonarQube, Coverity, lintery, CodeQL, Trivy, Gitleaks, Dependabot  
+Kvalita kódu: konvence, [testy-kodu](dev/testy-kodu), Fortify, [SonarQube](dev/sonarqube), Coverity, lintery, CodeQL, Trivy, Gitleaks, Dependabot  
 Balíčkové repozitáře: [JFrog Artifactory](dev/artifactory), Nexus, DevOps, GitHub  
 Ostatní: [uml](dev/uml), [term-ansicolor](dev/term-ansicolor), [re](dev/re)gulární výrazy, [code_revision](dev/code_revision), [testovací nástroje pro vývoj](dev/test_services)  
 Buildovací nástroje: [Maven](dev/maven), Ant, Bundler
