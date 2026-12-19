@@ -4,26 +4,26 @@ title: Apache Hadoop
 
 ## Architektura
 
-- Node - jednotlivy pocitac
-- Rack - 30-40 Nodu na stejnem switchi - velky sitovy provoz
-- Cluster - Racky managovane pomoci Hadoop
+- Node - jednotlivý počítač
+- Rack - 30-40 Nodů na stejném switchi - velký síťový provoz
+- Cluster - Racky spravované pomocí Hadoop
 
 ## Komponenty
 
-- Distribuovane filesystemy: Hadoop Distributed File System (HDFS), nebo IBM Spectrum Scale
-- MapReduce Engine - Framework na provadeni kalkulaci na datach v FS a obsahujici casovac a resource manager
+- Distribuované filesystémy: Hadoop Distributed File System (HDFS), nebo IBM Spectrum Scale
+- MapReduce Engine - Framework na provádění kalkulací na datech v FS a obsahující časovač a resource manager
 
-## Projekty souvisejici s Hadoop
+## Projekty související s Hadoop
 
-- Lucene je knihovna na engine textoveho vyhledavani napsana v Java
-- Hbase je Hadoop databaze
-- Hive poskytuje data warehousing nastroj k extrakci, transformani a natazeni (ETL) dat, a dotazovani techto dat ulozenych v Hadoop souborech
-- Pig je high level jazyk, ktery produkuje MapReduce kod k analyze velkych mnozin dat
+- Lucene je knihovna na engine textového vyhledávání napsaná v Java
+- Hbase je Hadoop databáze
+- Hive poskytuje data warehousing nástroj k extrakci, transformaci a natažení (ETL) dat, a dotazování těchto dat uložených v Hadoop souborech
+- Pig je high level jazyk, který produkuje MapReduce kód k analýze velkých množin dat
 - Spark je cluster computing framework
-- ZooKeeper je centralizovany configuracni sluzba a jmenny registr pro velke distribuovane systemy
-- Ambari spravuje a monitoruje Hadoop clustery pomoc intuitivniho web UI
+- ZooKeeper je centralizovaná konfigurační služba a jmenný registr pro velké distribuované systémy
+- Ambari spravuje a monitoruje Hadoop clustery pomocí intuitivního web UI
 - Avro je data serialization system
-- UIMA je architekture pro vyvoj, nachazeni, kompozici a nasazovani pro analyzu nestrukturovanych dat
+- UIMA je architektura pro vývoj, nalézání, kompozici a nasazování pro analýzu nestrukturovaných dat
 - Yarn is a large-scale operating system for big data applications
 - Mapreduce is a software framework for easily writing applications which processes vast amounts of data
 - Highly extensible, highly scalable Web crawler Nutch 1.x enables fine grained configuration, relying on Apache Hadoop™ data structures, which are great for batch processing.
@@ -32,4 +32,4 @@ title: Apache Hadoop
 
 ### HDFS
 
-FS na existujicich FS operacniho systemu, navrzeny k toleranci selhani komponent a k obsahovani velikych souboru. Male soubory - pomaly pristup. Hledani draha operace. Designovano na streamy nebo sekvencni data. Hadoop blok je soubor na disku o jiste velikosti (napriklad 128MB).
+FS na existujících FS operačního systému, navržený k toleranci selhání komponent a k obsahování velkých souborů. Malé soubory - pomalý přístup. Hledání drahá operace. Designováno na streamy nebo sekvenční data. Hadoop blok je soubor na disku o jisté velikosti (například 128MB).

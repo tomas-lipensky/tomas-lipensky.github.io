@@ -2,7 +2,7 @@
 title: SQLite
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [SQLite examples in Python, Perl, Bash](http://mailliststock.wordpress.com/2007/03/01/sqlite-examples-with-bash-perl-and-python/)  
 

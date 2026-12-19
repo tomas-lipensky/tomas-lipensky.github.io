@@ -2,7 +2,7 @@
 title: Pentaho
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [Wikipedie - Pentaho](https://en.wikipedia.org/wiki/Pentaho)  
 [pentaho.com](http://www.pentaho.com/)  

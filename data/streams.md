@@ -2,7 +2,7 @@
 title: IBM Streams
 ---
 
-## Sluzby
+## Služby
 
 Zookeeper
 authent

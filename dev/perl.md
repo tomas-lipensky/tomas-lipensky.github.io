@@ -62,7 +62,7 @@ $_ ... posledni vysledek, ci obsah promenne, se kterou se pracovalo
 @ARGV ... promenne z radku  
 $POLE[0],$POLE[-1]; ... prvni prvek pole (a), posledni prvek pole (c)  
 @POLE2D=([1,2,3],[3,4,5],[7,8,9]); ... 2 dim pole  
-print $POLE2D[1][1]; ... vypise 2. prvek 2. pole, stejne jako $POLE2D[1]->[1]  
+print $POLE2D[1][1]; ... výpise 2. prvek 2. pole, stejne jako $POLE2D[1]->[1]  
 $refNA2Dpole=[ ["a","b","c"],["d","e","f"] ] ... Reference na 2d pole  
 $refNA2Dpole->[0][0] ... vrati a a je to stejne jako $refNA2Dpole->[0]->[0]  
 %HASH=('A',"prvekA",'B',"prvekB"); ... definice hashe - pole, kde indexy maji nazvy  
@@ -110,7 +110,7 @@ $S=~s /a/b/s; ... nahradi v retezci $S a za b, $S bere jako jeden radek (s) poku
 $S=~s /a/b/im; ... nahradi vsechny a a A za v (i - ignoruje velikost), bere retezec jako vice radku (m)  
 $S=~tr/seznam vyrazu/nahrazovane vyrazy/cd - zamenuje seznam vyrazu za seznam vyrau - d -k kdyz nenajde ekvivalent, vymaze vyraz  
 $date =~ m/(..)\/(..)\/(....)/; $newdate = "$3,$2,$1"; ... ulozeni casti regularniho vyrazu do promenne  
-$multiline_string=~ /(zacatek bloku.*?)konec bloku/s; ... viceradkovy retezec s ohranicenim  
+$multiline_string=~ /(začátek bloku.*?)konec bloku/s; ... viceradkovy retezec s ohranicenim  
 
 & - bitove AND  
 | - bitove OR  
@@ -125,10 +125,10 @@ $multiline_string=~ /(zacatek bloku.*?)konec bloku/s; ... viceradkovy retezec s 
 
 for ($i=1;$i<=10;$i++) { print "$i \n"; }  
 
-for (@seznam) { prikazy }  
-for (keys %nejaky_hash) { zpracuj_aktualni_klic }  
-foreach (@seznam) { print $_; } ... pro kazdy prvek z pole se provede vypis honoty  
-foreach $I (%HASH) { print $I; } ... pro kazdy prvek z hashe se provede vypis honoty  
+for (@seznam) { příkazy }  
+for (keys %nejaky_hash) { zpracuj_aktuální_klic }  
+foreach (@seznam) { print $_; } ... pro kazdy prvek z pole se provede výpis honoty  
+foreach $I (%HASH) { print $I; } ... pro kazdy prvek z hashe se provede výpis honoty  
 print "AHOJ" while ($AHOJ -eq "ahoj"); ... Provadi se prikaz, dokud plati podminka  
 $i=-1; while ($i!=0) { $i=&lt;STDIN&gt;; } ... kdyz se $i ruzni od jenda, cti z klavesnice (standartniho vstupu) (provadi se cyklus, dokud plati podminka)  
 $i=-1; until ($i==0) { $i=&lt;STDIN&gt;; } ... cti z klavesnice, dokud $i nebude rovno 0.(provadi se cyklus, pokud neplati podminka)  
@@ -147,7 +147,7 @@ next; ... skoci na konec podminky while, until, for
 last; ... posledni prikaz v cyklu - okamzite ukonci cyklus  
 continue; ... rozdeli cyklus na casti, ktere se zvlast vykonaji pri redo a next  
 
-redo; ... znovu zacne provadet aktualni cyklus (bez overeni podminky)  
+redo; ... znovu zacne provadet aktuální cyklus (bez overeni podminky)  
 last; ... Ukonci cyklus  
 sub FUNKCE [(prototyp)] { print @_; $_; } ... definice vlastni funkce (podmodulu) FUNKCE - argumenty funkce jsou $_, funkce se pak vyvola : &amp;FUNKCE(1,2,3); Vrati seznam parametru  
 &amp;FUNKCE (a, b, c) ...  volani funkce  
@@ -159,9 +159,9 @@ use jméno_modulu [[verze]seznam] ... pouziti moduku, knihovny
 grep { $_ > 4 } (1 2 3 4 5 6 7 8) ... vrati pole obsahujici cisla vetsi jak 4 (podpole puvodniho)  
 
 @POLE=qw(1 2 3) ... do pole priradi prvky '1' '2' '3' mezera oddelujici slova je jednodussi zpusob, nez davani prvku do uvozovek  
-@nadruhoy = **map** {$_ * $_} @cisla; ... kazde cislo v poli da nadruhou a vytvori druhe pole
-my %zaplatil = **map** {$_ => 1} @lide; ... vytvori asociativni pole z normalniho pole, kazdy prvek z pole bude klic s hodnotou 1
-print **map** { $_ =~ /a/ ? ($_) : () } (ahoj, Ahoj, AHOJ); ... vypise z pole vsechny slova, co maji v sobe male a
+@nadruhoy = **map** {$_ * $_} @cisla; ... kazde cislo v poli da nadruhou a vytvoří druhe pole
+my %zaplatil = **map** {$_ => 1} @lide; ... vytvoří asociativni pole z normalniho pole, kazdy prvek z pole bude klic s hodnotou 1
+print **map** { $_ =~ /a/ ? ($_) : () } (ahoj, Ahoj, AHOJ); ... výpise z pole vsechny slova, co maji v sobe male a
 push(@POLE,'novy prvek') ... prida na konec pole prvek "novy provek"  
 pop(@POLE) ... vrati posledni prvek z pole a smaze ho z pole  
 scalar @POLE; - vrati pocet prvku pole POLE  
@@ -200,16 +200,16 @@ $a=$b.$c ... spoji retezce $b a $c
 print "x" x 50, "\n"; zopakuje retezec "x" 50-krat a udela novy radek  
 
 ord $A ... napise ASCI kod prvniho pismene retezce  
-chr $cislo ... vypise znak, jehoz ASCI kod je cislo  
-index(text,hledany_retezec); napise index, jakym pismenem zacina hledany_retezec v zadanem textu. -1 = nenasel  
-index(text,hledany_retezec,pocatek_hledani); napise index, jakym pismenem zacina hledany_retezec v zadanem textu, zacina hledat na zanku pocatek_hledani  
-rindex(text,hledany_retezec); napise index, jakym pismenem zacina hledany_retezec v zadanem textu. Hleada od prava, cili posledni vyskyt  
-rindex(text,hledany_retezec,pocatek_hledani); napise index, jakym pismenem zacina hledany_retezec v zadanem textu, zacina hledat na zanku pocatek_hledani. Hleada od prava, cili posledni vyskyt  
-split [vzorek[,výraz[,limit]]]; - rozd&#283;lí výraz podle zadaného vzorku, pokud je zadán limit, d&#283;lí ho na na tento maximální po&#269;et polí  
+chr $cislo ... výpise znak, jehoz ASCI kod je cislo  
+index(text,hledany_retezec); napise index, jakym pismenem začíná hledany_retezec v zadánem textu. -1 = nenasel  
+index(text,hledany_retezec,pocatek_hledani); napise index, jakym pismenem začíná hledany_retezec v zadánem textu, začíná hledat na zanku pocatek_hledani  
+rindex(text,hledany_retezec); napise index, jakym pismenem začíná hledany_retezec v zadánem textu. Hleada od prava, cili posledni vyskyt  
+rindex(text,hledany_retezec,pocatek_hledani); napise index, jakym pismenem začíná hledany_retezec v zadánem textu, začíná hledat na zanku pocatek_hledani. Hleada od prava, cili posledni vyskyt  
+split [vzorek[,výraz[,limit]]]; - rozd&#283;lí výraz podle zadáného vzorku, pokud je zadán limit, d&#283;lí ho na na tento maximální po&#269;et polí  
 
 @kluci = split(/:/, "Honza:Petr:David"); ... Rozdeli retezec a jednotlive polozky da do pole @kluci  
-substr(text,index_pocatku) ... vypise cast textu text od pismene s indexem index_pocatku. Pokud je index_pocatku zaporny, bere se pocet znaku od konce textu  
-substr(text,index_pocatku,delka) ... vypise cast textu text od pismene s indexem index_pocatku o delce delka znaku. Pokud je index_pocatku zaporny, bere se pocet znaku od konce textu. Pokud je delka zaporna, bere se delka do konce textu, a neukaze se poslednich delka znaku  
+substr(text,index_pocatku) ... výpise cast textu text od pismene s indexem index_pocatku. Pokud je index_pocatku zaporny, bere se pocet znaku od konce textu  
+substr(text,index_pocatku,delka) ... výpise cast textu text od pismene s indexem index_pocatku o delce delka znaku. Pokud je index_pocatku zaporny, bere se pocet znaku od konce textu. Pokud je delka zaporna, bere se delka do konce textu, a neukaze se poslednich delka znaku  
 
 ## Prace s cisly:
 
@@ -237,23 +237,23 @@ gmtime výraz; - konvertuje unixový &#269;as na "lidský"; ve skalární souvis
 
 ## vstup/vystup
 
-print "Ahoj\n"; ... tisk do vychoziho vstupu  
+print "Ahoj\n"; ... tisk do výchozího vstupu  
 print STDOUT "Jak se mas\n","Dobre",$OTAZNIK; ... tisk do vystupu STDOUT  
 [printf](http://perldoc.perl.org/functions/sprintf.html) ("Dobry%4s, jak %s mas? Jsou %x hodiny a %f minut.\n","den","se",4,0.33); ... formatovany tisk  
 print "1 + 2 = ", 1+2, ", promenna A = \"", $A, "\n";  
 
 open SOUBOR,"soubor.fil"; ... otevre soubor soubor.fil pro cteni  
-open SOUBOR,"&gt;soubor.fil"; ... otevre soubor soubor.fil pro zapis, neexistuje-li, vytvori jej  
+open SOUBOR,"&gt;soubor.fil"; ... otevre soubor soubor.fil pro zapis, neexistuje-li, vytvoří jej  
 open SOUBOR,"&gt;&gt;soubor.fil"; ... otevre soubor soubor.fil pro pridavani na konec  
 
 open SOUBOR,"+&lt;soubor.fil"; ... otevre soubor soubor.fil pro cteni i zapis  
-open SOUBOR,"+&gt;soubor.fil"; ... bymaze obsah stareho souboru soubor.fil a otevre jej pro cteni i zapis, nebo jej vytvori  
+open SOUBOR,"+&gt;soubor.fil"; ... bymaze obsah stareho souboru soubor.fil a otevre jej pro cteni i zapis, nebo jej vytvoří  
 
 $VSTUP=&lt;&gt;; nebo $VSTUP=&lt;STDIN&gt;; ... nacteni jednoho radku ze standartniho vstupu (klavesnice) do promenne $VSTUP  
 $VSTUP=&lt;SOUBOR&gt; ... nacte promennou - jeden radek ze souboru
 $VSTUP=readline(*SOUBOR); ... jina moznost nacteni radku ze vstupu  
 @file=&lt;SOUBOR&gt;; ... nacte cely soubor  
-print $f`ile; ... vypise cely soubor  
+print $f`ile; ... výpise cely soubor  
 print SOUBOR "asfda" ... zapise do souboru  
 eof(&lt;SOUBOR&gt;) ... test, zda je uz konec souboru  
 [($dev,$ino,$mode,$nlink,$uid,$gid,$rdev,$size,,$atime,$mtime,$ctime,$blksize,$blocks)= stat(file)](http://stackoverflow.com/questions/509576/how-do-i-get-a-files-last-modified-time-in-perl) ... vrati pole s informacemi o souboru (inode, cas modifikace, velikost...)  
@@ -283,7 +283,7 @@ print MAIL "Ahoj";
 
 $ENV{'PATH'} ... hodnota promenne PATH z shellu  
 $ARGV[0] ... prvni hodnota argumentu z volani funkce  
-system("ls -l /"); = system("ls","-l","/"); ... spusti prikaz ls v operacnim systemu, vrati return code do promenne $?  
+system("ls -l /"); = system("ls","-l","/"); ... spusti prikaz ls v operačním systemu, vrati return code do promenne $?  
 $VYSTUP=`command arg1 arg2`; ... jiny zpusob spusteni prikazu, vystup vrati do promenne $VYSTUP  
 @VYSTUP=system("ls -l / 2> &amp;1"); ... spusti prikaz, vystup i chyby se ulozi do pole  
 open(PS,"ps -ef |"); while ( &lt;PS&gt; ) { } ... spusti program, vystup jde do perloveho skriptu  
@@ -302,8 +302,8 @@ PERL5LIB=$PERL5LIB:. ... prida cestu do @INC, kde perl hleda knihovny
 [Proc-ProcessTable](http://search.cpan.org/~durist/Proc-ProcessTable/) ... prace s procesama pod Unixy - je potreba kompilace systemove knihovny  
 [Sys-Filesystem](http://search.cpan.org/~rehsack/Sys-Filesystem/) ... Prohlizeni parametru filesystemu  
 [Sys-Df](http://search.cpan.org/~iguthrie/Filesys-Df/) ... Pristup ke statistikam filesystemu - kapacita, vyuziti atd. - je potreba kompilace systemove knihovny  
-[WWW:Mechanize FAQ](http://search.cpan.org/dist/WWW-Mechanize/lib/WWW/Mechanize/FAQ.pod) ... nastroj na ziskavani WWW obsahu, prace s formulari atd.. [jednoduchy priklad na zobrazovani nazvu poli z formularu](http://stackoverflow.com/questions/16701287/perl-mechanize-print-html-form-names)  
-[WWW:Mechanize](http://search.cpan.org/~ether/WWW-Mechanize-1.73/lib/WWW/Mechanize.pm) a [priklady pro zacatecniky](http://stackoverflow.com/questions/4241129/tiny-runable-wwwmechanize-examples-for-the-beginner)  
+[WWW:Mechanize FAQ](http://search.cpan.org/dist/WWW-Mechanize/lib/WWW/Mechanize/FAQ.pod) ... nastroj na ziskavani WWW obsahu, prace s formulari atd.. [jednoduchy příklad na zobrazovani nazvu poli z formularu](http://stackoverflow.com/questions/16701287/perl-mechanize-print-html-form-names)  
+[WWW:Mechanize](http://search.cpan.org/~ether/WWW-Mechanize-1.73/lib/WWW/Mechanize.pm) a [příklady pro zacatecniky](http://stackoverflow.com/questions/4241129/tiny-runable-wwwmechanize-examples-for-the-beginner)  
 [Excel::Writer::XLSX](http://perlmaven.com/create-an-excel-file-with-perl)  
 [DBD::WMI](http://search.cpan.org/dist/DBD-WMI/lib/DBD/WMI.pm) - Pristupovani k Windows objektum pomoci Windows Query Language.  
 [Pod](http://perldoc.perl.org/perlpod.html) - Perl Old Documentation, [POD in 5 minutes](http://www.perlmonks.org/?node_id=252477)  

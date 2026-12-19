@@ -5,7 +5,7 @@ title: Redis
 Redis patří mezi nerelační (NoSQL) databáze, tedy databáze dvojic - (klíč, hodnota). Couch DB je databáze, která běží jako služba, tedy typu Server - Klient.
 Výchozí port pro Couch DB je 6349. Redis komunikuje přes Redis klienta, nebo pomocí knihoven (např. pro Ruby). Redis má silnou stránku v RAM cachingu, tedy dosahuje velmi dobré rychlosti. Díky cachování zápisu je to rychlá DB i na zápis, hrozí však riziko ztráty dat havárií.
 
-## Externi odkazy
+## Externí odkazy
 
 [code.google.com/p/redis](http://code.google.com/p/redis) - domovské stránky  
 

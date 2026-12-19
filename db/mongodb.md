@@ -82,10 +82,10 @@ db.post.insert([
 ])
 ```
 
-## Bezpecnost
+## Bezpečnost
 
 `db.getUsers()` ... seznam uzivatelu  
-`db.createUser({user: "reportsUser", pwd: "abcdefgh", roles: [{ role: "read", db: "reporting" },{ role: "readWrite", db: "accounts" ]})` ... vytvori uzivatele  
+`db.createUser({user: "reportsUser", pwd: "abcdefgh", roles: [{ role: "read", db: "reporting" },{ role: "readWrite", db: "accounts" ]})` ... vytvoří uzivatele  
 `db.dropUser("reportsUser")` ... smaze uzivatele  
 
 ## Backup

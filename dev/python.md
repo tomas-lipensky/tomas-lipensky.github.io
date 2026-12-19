@@ -126,10 +126,10 @@ TEXT.split("\n") ... rozdělí řetězec na pole, oddělovačem je nový řádek
 
 #### Pole (seznam, array)
 
-a=[1,2,3,'ctyri'] ... definice pole  
-a[2:]=[] ... odstraní se 2. až poslední prvek pole  
-a[0:5]=1 ... prvních 5 prvků se nahradí prvkem 1  
-a[:0]=2 ... přidá 2 na začátek seznamu  
+`a=[1,2,3,'ctyri']` ... definice pole  
+`a[2:]=[]` ... odstraní se 2. až poslední prvek pole  
+`a[0:5]=1` ... prvních 5 prvků se nahradí prvkem 1  
+`a[:0]=2` ... přidá 2 na začátek seznamu  
 a[-1] ... poslední prvek pole  
 a[:] ... celý seznam  
 "aa" in B ... vrátí True, pokud je „aa“ prvkem seznamu  
@@ -215,65 +215,65 @@ Dvojitá podmínka:
 
 ```python
 if (a < 10):
- prikazy
+ příkazy
 else:
- prikazy
+ příkazy
 ```
 
 Trojitá podmínka:
 
 ```python
 if VYRAZ:
- prikazy
+ příkazy
 elif VYRAZ2:
- prikazy
+ příkazy
 else:
- prikazy
+ příkazy
 ```
 
 Cyklus while:
 
 ```python
 while VYRAZ:
-    prikazy
+    příkazy
 ```
 
-Cyklus while-else: dokud je splněna podmínka, provádí se prikazy1, poté prikazy2:
+Cyklus while-else: dokud je splněna podmínka, provádí se příkazy1, poté příkazy2:
 
 ```python
 while VYRAZ:
-    prikazy1
+    příkazy1
 else:
-    prikazy2
+    příkazy2
 ```
 
 Cyklus for přiřadí postupně do proměnné i jednotlivé prvky pole:
 
 ```python
 For i in pole:
-    prikazy
+    příkazy
 ```
 
 for i in range(5) ... provede kroky pro 0, 1, 2, 3, 4  
 
-Cyklus for-else přiřadí postupně do proměnné i jednotlivé prvky pole a provede s nimi prikazy1, poté prikazy2:
+Cyklus for-else přiřadí postupně do proměnné i jednotlivé prvky pole a provede s nimi příkazy1, poté příkazy2:
 
 ```python
 For i in pole:
-    prikazy1
+    příkazy1
 else:
-    prikazy2
+    příkazy2
 ```
 
-Try-except – provede prikazy1; pokud se z jakéhokoli důvodu nepodaří, neukončí program, ale provede prikazy2. Nepovinný blok finally bude proveden v každém případě. Slouží například ke korektnímu uzavření otevřených prostředků.
+Try-except – provede příkazy1; pokud se z jakéhokoli důvodu nepodaří, neukončí program, ale provede příkazy2. Nepovinný blok finally bude proveden v každém případě. Slouží například ke korektnímu uzavření otevřených prostředků.
 
 ```python
 try:
-    prikazy1
+    příkazy1
 except:
-    prikazy2
+    příkazy2
 finally:
-    prikazy3
+    příkazy3
 ```
 
 except ValueError: ... když nastane chyba hodnoty  
@@ -342,7 +342,7 @@ except MyError, e:
 
 `import [os](http://docs.python.org/library/os.html)` ... knihovna umožňující využívat možnosti OS (proměnné prostředí atd.)  
 `import [command](http://docs.python.org/library/commands.html)` ... knihovna pro práci s příkazovou řádkou  
-`import [math](http://docs.python.org/library/math.html)` ... importování matematických funkcí a konstant  
+`import [math](http://docs.python.org/library/math.html)` ... importování mátematických funkcí a konstant  
 `import adresar.knihovna` ... importuje knihovna.py z podadresáře z cesty. Adresář musí obsahovat soubor **init**.py – i prázdný  
 
 from adresar.soubor1 import * .... naimportuje ze souboru soubor1.py všechny funkce; nemusí se pak spouštět adresar.soubor1.funkce, ale jen funkce  
@@ -367,7 +367,7 @@ Definice funkce: následují řádky funkce začínající minimálně jednou me
 ```python
 def FUNKCE1 (parametr1, parametr2=0):
     """Dokumentační řetězec"""
-    prikazy
+    příkazy
 ```
 
 def FUNKCE2 (*parametry): for a in parametru: print parametry ... definice funkce s variabilním počtem parametrů  

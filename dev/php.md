@@ -9,9 +9,9 @@ title: PHP
 
 ## Proměnné
 
-$A=1; ... definice a přiřazení proměnné  
-strlen($str); ... vrátí délku znaku  
+`$A=1;` ... definice a přiřazení proměnné  
+`ß` ... vrátí délku znaku  
 
 ## Bezpečnost
 
-mysql_escape_string($item); ... převede řetězec na bezpečný řetězec pro SQL (vyescapuje uvozovky)
+`mysql_escape_string($item);` ... převede řetězec na bezpečný řetězec pro SQL (vyescapuje uvozovky)

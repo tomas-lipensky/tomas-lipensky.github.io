@@ -37,7 +37,7 @@ nebo:
 &lt;P style="font-size: 12pt; color: fuchsia"&gt;
 ```
 
-## Priklady
+## Příklady
 
 <pre style="font-size:8pt;padding:0.5em;border:1px dashed #000;color:Black;overflow:visible|
 font-size:8pt;padding:0.5em;border:1px dashed #000;color:Black;overflow:visible

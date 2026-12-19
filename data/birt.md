@@ -2,9 +2,9 @@
 title: Cognos BIRT
 ---
 
-## Interni odkazy
+## Interní odkazy
 
-## Externi odkazy
+## Externí odkazy
 
 [Cognos BI training](www.ibm.com/cognos/training)  
 [IBM Support page](https://www-947.ibm.com/support/entry/myportal/support)  
@@ -13,26 +13,26 @@ title: Cognos BIRT
 [DW - IBM Business Analytics Proven Practices: IBM Cognos BI Dispatcher Routing Explained](http://www.ibm.com/developerworks/data/library/cognos/infrastructure/cognos_specific/page510.html)  
 [IBM Cognos Planning and BI Backup and Recovery Guide (Updated)](http://www.ibm.com/developerworks/data/library/cognos/page324.html)  
 [IBM Cognos Proven Practices: IBM Cognos 10 Dynamic Query Analyzer User Guide](http://www.ibm.com/developerworks/data/library/cognos/infrastructure/cognos_specific/page578.html)  
-[Logging Console and Monitoring](http://www.ibm.com/developerworks/data/library/cognos/page80.html)  
+[Logging Console and Monitoring](http://www.ibm.com/developerworks/data/library/cognos/page80.html)
 
 ## BIRT - Business Intelligence Reporting Tool
 
 ### Odkazy
 
-[Online napoveda](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.birt.doc%2Fbirt%2FScriptingReference.24.3.html)  
+[Online nápověda](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.birt.doc%2Fbirt%2FScriptingReference.24.3.html)
 
 ### Komponenty
 
-[BIRT Designer](http://download.eclipse.org/birt/downloads/) - komponenta na vytvareni a reportovych vzoru a generovani reportu  
-[BIRT Runtime](http://download.eclipse.org/birt/downloads/) - komponenta na generovani reportu ze vzoru  
+[BIRT Designer](http://download.eclipse.org/birt/downloads/) - komponenta na vytváření reportových vzorů a generování reportů  
+[BIRT Runtime](http://download.eclipse.org/birt/downloads/) - komponenta na generování reportů ze vzorů
 
-### Prikazy
+### Příkazy
 
-genReport.sh  
+genReport.sh
 
-### Operatory
+### Operátory
 
-if-else operatory, na zaklade podminky se priradi cislo sloupci:
+if-else operátory, na základě podmínky se přiřadí číslo sloupci:
 
 ```
 if (row["START_TIME_"] == null) { 1 }
@@ -41,7 +41,7 @@ else if (row["END_TIME_"] != null) { 3 }
 else {0};
 ```
 
-row["sloupec"].replace(/\^/g," "); ... nahrazeni znaku regularnimi vyrazy  
+row["sloupec"].replace(/\^/g," "); ... nahrazení znaků regulárními výrazy
 
 ### Import z JSON souboru
 

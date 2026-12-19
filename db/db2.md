@@ -12,7 +12,7 @@ title: IBM DB2
 [DW - DB2 security - 4: Authorities and priviledges](http://www.ibm.com/developerworks/data/library/techarticle/dm-0601wasserman/index.html)  
 [DW - DB2 security - 8: Best practice](http://www.ibm.com/developerworks/data/library/techarticle/dm-0607wasserman/index.html)  
 [DW - DB2 security - 11: security plugin](http://www.ibm.com/developerworks/data/library/techarticle/dm-0802kligerman/)  
-[GSS Pluginy](http://www.ibm.com/developerworks/data/library/techarticle/dm-0512patil/) - vysvetleni na IBM DW  
+[GSS Pluginy](http://www.ibm.com/developerworks/data/library/techarticle/dm-0512patil/) - vysvětlení na IBM DW  
 [DW - DB2 security](http://www.ibm.com/developerworks/views/data/libraryview.jsp?search_by=db2%20security%20series) - cely serial  
 [DW - nastaveni SSL komunikace](http://www.ibm.com/developerworks/data/library/techarticle/dm-1306securesocketlayers/index.html)  
 [Education assistant](http://www-01.ibm.com/support/knowledgecenter/websphere_iea/home_iea.dita)  
@@ -38,7 +38,7 @@ db2licm -l ... informace o licenci
 
 ## Práce s instancemi
 
-db2cmd -i -w db2clpsetcp  ... iniciace proměnných ve Windows, aby bylo možné spouštět DB2 prikazy  
+db2cmd -i -w db2clpsetcp  ... iniciace proměnných ve Windows, aby bylo možné spouštět DB2 příkazy  
 db2greg -g -dump ... Vypise DB2 registry (seznam instancí, cesta k instanci atd)  
 $DB2DIR/bin/db2greg -delservrec service=DB2,version=9.7.0.10,installpath=/usr/IBM/db2/v9.7 ... vymaže instanci  
 $DB2DIR/instance/db2icrt -s client InstName ... vytvoření instance (v tomto pripade klienta)  
@@ -58,7 +58,7 @@ db2support c:\windows\temp -o collect-db2support-xmeta -d XMETA -c ... kolektova
 
 [Popis adresářů pro DB2](http://www-01.ibm.com/support/knowledgecenter/SSEPGG_10.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0024443.html?cp=SSEPGG_10.5.0)  
 adsm/db2adutl --- prace s TSM  
-adsm/dsmapipw ... meneni hesla na TSM  
+adsm/dsmapipw ... menení hesla na TSM  
 db2nodes.cfg ... spustene nody  
 $INSTANCE/sqllib/db2systm ... konfigurace DBM  
 /var/db2/global.reg ... globální registry - seznam instalaci, instanci atd  
@@ -175,7 +175,7 @@ db2 "select TBSP_ID,TBSP_NAME,TBSP_TOTAL_SIZE_KB,TBSP_USED_SIZE_KB,TBSP_FREE_SIZ
 db2 "alter tablespace  TS1 resize (all 85M)" ... změní velikost table space  
 db2 "alter tablespace for tablespace TS1 reduce (FILE 'file1' 16 M, FILE 'file2' 16 M) ... zmenší tablespace, kazdy soubor o 16 MB  
 db2 -v "alter tablepace TS1 lower high water mark" ... přesune HWM (high water mark) co dolů, co to jde  
-db2 -v "alter tablespace DMSTBSPDATA managed by automatic storage" ... převede tablespace na automated storage  
+db2 -v "alter tablespace DMSTBSPDATA managed by automatic storage" ... převede tablespace na automáted storage  
 db2 "create system temporary tablespace TEMPSPACE2 pagesize 4096 MANAGED BY AUTOMATIC STORAGE" ... vytvoří temporary TS spravovaný automaticky  
 
 ## Práce s tabulkami
@@ -219,7 +219,7 @@ db2 get snapshot for database manager ... ukaze snapshot (status, informace) o D
 ## Prace s uzivateli a pravy
 
 [Popis roli v DB2](http://www-01.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.admin.sec.doc/doc/c0055206.html)  
-[Graficke znazorneni roli v DB2](http://db2commerce.com/2013/03/01/db2-basics-users-authentication-and-authorization/)  
+[Graficke znazornení roli v DB2](http://db2commerce.com/2013/03/01/db2-basics-users-authentication-and-authorization/)  
 db2 update dbm cfg using  SYSMAINT_GROUP dbagroup  
 db2 "grant createin on testdb COGNOSDB to user cognosdb" ... prida prava vytvaret tabulky  
 db2 grant connect,secadm on database to user UZIVATEL ... povoli uzivateli UZIVATEL pripojit se do DB a mit SECADM prave  
@@ -237,7 +237,7 @@ db2 "grabtselect on db2inst.test to user test1 with grant option;"
 
 ## Prace s balicky
 
-REBIND PACKAGE (USIBMSTODB22.TEST.DSN8BC81.(MAY_VERSION)) ... napoji baliky aplikace, kdyz se meni balicky ale nemeni se SQL vyrazy (napriklad po resotoru DB na jinou verzi DB2)  
+REBIND PACKAGE (USIBMSTODB22.TEST.DSN8BC81.(MAY_VERSION)) ... napoji baliky aplikace, kdyz se meni balicky ale nemeni se SQL vyrazy (například po resotoru DB na jinou verzi DB2)  
 
 ## Backup/restore
 
@@ -270,7 +270,7 @@ db2pd -db ELIXCPDP -fvp lam2 ... ukončí bezici backup nebo archivaci
 
 ## Promenne, funkce
 
-db2 set current schéma maximo ... nastavi aktualni schéma  
+db2 set current schéma maximo ... nastavi aktuální schéma  
 db2 "values(current schéma)"  
 db2 "values(current date)"  
 
@@ -279,19 +279,19 @@ db2 "values(current date)"
 db2 ? ... napoveda  
 db2 ? recover ... napoveda k prikazu recover  
 clpplus ... jako sqlplus  
-db2expln -d SAMPLE -t -q "select * from employee where empno='000010'" -g ... vysvetli u zadaneho SQL vyrazu jeho narocnost a cas  
+db2expln -d SAMPLE -t -q "select * from employee where empno='000010'" -g ... vysvetli u zadáneho SQL vyrazu jeho narocnost a cas  
 db2expln -d SAMPLE -t -f /tmp/test.sql -z ";" -g ... to same, ale SQL bere ze souboru  
 select count(*) from NETDB.TBTELMON ... spocita radky v tabulce  
-db2 "select [CAST](http://www-01.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.sql.ref.doc/doc/r0023459.html?cp=SSEPGG_9.7.0%2F2-10-2-10-2)([TRIM](http://www-01.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.sql.ref.doc/doc/r0023198.html?cp=SSEPGG_9.7.0%2F2-10-3-2-165)(TBSP_NAME) as VARCHAR(20)) from sysibmadm.TBSP_UTILIZATION ... zmenší pole sloupce ve vypisu  
-db2 "select char(aaa,15) from SCH.TAB;" ... zkrati vypis retezce na 15 znaku  
+db2 "select [CAST](http://www-01.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.sql.ref.doc/doc/r0023459.html?cp=SSEPGG_9.7.0%2F2-10-2-10-2)([TRIM](http://www-01.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.sql.ref.doc/doc/r0023198.html?cp=SSEPGG_9.7.0%2F2-10-3-2-165)(TBSP_NAME) as VARCHAR(20)) from sysibmadm.TBSP_UTILIZATION ... zmenší pole sloupce ve výpisu  
+db2 "select char(aaa,15) from SCH.TAB;" ... zkrati výpis retezce na 15 znaku  
 db2 "select * from employee fetch first 1 row only" ... zobrazi pouze prvni radek dat  
-db2 'update "volumes"' "set status='detached' where id ='123'" ... prepise hodnoutu status u tabulky zadane malymi pismeny  
-db -x -v "select * from employee" ... -x nevypise hlavicku, -v vypise sql prikaz  
+db2 'update "volumes"' "set status='detached' where id ='123'" ... prepise hodnoutu status u tabulky zadáne malymi pismeny  
+db -x -v "select * from employee" ... -x nevýpise hlavicku, -v výpise sql prikaz  
 db2 +c -m "delete from acl" ... +c necommitne po provedeni SQL, -m ukaze kolika radku se to tyka  
 db2 rollback ... rollabckne nekomitnuté operace  
 db2 commit ... commitne posledni operace  
 db2 list command options ... napoveda pro prepinace  
-db2 -v is ON ... prepne vychozi chovani pro -v  
+db2 -v is ON ... prepne výchozí chovani pro -v  
 db2 -tf createSchema.DLL ... spusti davku DLL (Data Definition Language)  
 db2 -x "select TRIM(tabschéma)||'.'||TRIM(tabname) from syscat.tables" ... trim smaze mezery na konci, || spoji 2 retezce, vysledek - seznam tabulek  
 db2 "select char(tabname,30),stats_time from syscat.tables where (stats_time &lt; current timestamp -1 day) or ( stats_time is NULL ) and tabschéma='DB2TEST'"  

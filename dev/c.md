@@ -28,17 +28,17 @@ gcc -o app app.c -L~/lib -I~/include -lknih ... kompilace, kde zadávám cesty k
 gcc -fPIC -g -Wall -c knih3.c ... kompilace knihovny do objektu (knih3.o), s dynamickým adresováním paměti (fPIC - Position Independent Code), ukáže Warningy (Wall) a ladící informace (g)  
 gcc -shared -W1,-soname,libknih.so.1 -o libknih.so.1.0.1 knih3.o knih4.o ... vytvoří dynamickou knihovnu (Shared Objects), se SOName libknih.so.1, obsahující objekty knih3.o a knih4.o  
 gcc -o app app.c -l knih ... kompilace aplikace app s přilinkováním dynamické knihovny  
-gcc -o app app.c ./libknih.so.1 ... kompilace aplikace app s přilinkováním dynamické knihovny, cesta ke knihovně zadaná z příkazu  
+gcc -o app app.c ./libknih.so.1 ... kompilace aplikace app s přilinkováním dynamické knihovny, cesta ke knihovně zadáná z příkazu  
 
 Práce s knihovnami na Unixu/Linuxu, viz. [Unixové příkazy - knihovny](../os/unix-commands.html).
 
 ### Kompilace na AIXu
 
-Kompilace C programu na AIXu neni primocara v tom, ze AIX se standartne nedodava s C prekladacem. Existuji 2 moznosti:
+Kompilace C programu na AIXu není primocara v tom, ze AIX se standartne nedodava s C prekladacem. Existuji 2 moznosti:
 
 * [gcc](http://www.bullfreeware.com/downloaded_50.php) ... GNU prekladac s tim, ze je problem s linkovanim s knihovnama dodavanyma s AIXem zkompilovych pod original prekladacem. Ale na male projekty to lze pouzit
-* zakoupit vyvojove prostredi obsahujici original cc_r
-* stahnou evaluation verzi vyvojoveho prostredi [XL C/C++](https://www14.software.ibm.com/webapp/iwm/web/reg/download.do?source=swg-xlcaix101&S_PKG=aix&lang=en_US&cp=UTF-8) nebo Visualage C, jejiz soucasti je i balicek s cc_r, viz [info](http://www.ibm.com/developerworks/forums/thread.jspa?threadID=166589)
+* zakoupit vyvojove prostředí obsahujici original cc_r
+* stahnou evaluation verzi vyvojoveho prostředí [XL C/C++](https://www14.software.ibm.com/webapp/iwm/web/reg/download.do?source=swg-xlcaix101&S_PKG=aix&lang=en_US&cp=UTF-8) nebo Visualage C, jejiz součásti je i balicek s cc_r, viz [info](http://www.ibm.com/developerworks/forums/thread.jspa?threadID=166589)
 
 ### Programovací jazyk C
 
@@ -61,14 +61,14 @@ jakob.c+jakob.h
 jakoba.c+jakob.h+fronta.h
 pole.c+inout.h - Pole1 program vytvati frontu cisel chovajici se jak pole
 sirka.c+fronta.h - Sirka - Prohledavani bludiste do sirky
-slova1a.c+slova1.h - Slova1 program pocita cetnost zadanych slov, pouziva jednosmernou frontu
-slova1.c+dyn1.h - Slova1 program pocita cetnost zadanych slov, pouziva jednosmernou frontu
-slova2.c+dyn2.h - Slova2 program pocita cetnost zadanych slov, pouziva obousmernou frontu
+slova1a.c+slova1.h - Slova1 program pocita cetnost zadánych slov, pouziva jednosmernou frontu
+slova1.c+dyn1.h - Slova1 program pocita cetnost zadánych slov, pouziva jednosmernou frontu
+slova2.c+dyn2.h - Slova2 program pocita cetnost zadánych slov, pouziva obousmernou frontu
 sort.c+sort.h - Setridi cisla
 zasobnik.c+zasobnik.h-->
 
 [popis souboru](naval/popis.txt)  
-[blud1.c](naval/blud1.c)+[bl.tbl](c/naval/bl.tbl) - Bludiste1 - program po zadani bludiste najde cestu ven  
+[blud1.c](naval/blud1.c)+[bl.tbl](c/naval/bl.tbl) - Bludiste1 - program po zadání bludiste najde cestu ven  
 [blud3.c](naval/blud3.c) - Bludiste3 - Dijsk. algoritmus na zjisteni nejkratsi cesty z mistnosti  
 [blud4.c](naval/blud4.c) - Warshaluv algoritmus na zjisteni cesty ven z bludiste  
 [blud5.c](naval/blud5.c) - Bludiste4 - Floyduv algoritmus na zjisteni cesty ven z bludiste  
@@ -86,7 +86,7 @@ zasobnik.c+zasobnik.h-->
 [slova2a.c](naval/slova2a.c), [sort.c](naval/sort.c)+[sort.h](naval/sort.h)  
 [zasobnik.c](naval/zasobnik.c)+[zasobnik.h](naval/zasobnik.h) - Zasobnik - program na vkladani cisel do zasobniku  
 
-### Uvod do jazyka C
+### Úvod do jazyka C
 
 [cisla.c](cvic3/cisla.c),
 [znaky.c](cvic3/znaky.c),

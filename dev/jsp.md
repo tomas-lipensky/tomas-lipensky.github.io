@@ -32,7 +32,7 @@ Jsou části kódu, které se vkládají do zkompilovaného servletu z JSP
 &lt;% String queryData = request.getQueryString();  
 &lt;% if (pravda) { %&gt; ahoj &lt;% } %&gt; ... vypíše ahoj, pokud proměnná pravda je pravdivá  
 out.println ("Attached GET data: " + queryData); %&gt; ... Skriptlet, který vypíše připojené GET data  
-&lt;jsp:scriptlet&gt; if (Math.random() < 0.5) { &lt;/jsp:scriptlet&gt; MENSI &lt;jsp:scriptlet&gt; } &lt;/jsp:scriptlet&gt; ... skriptlet, který podmíněně vypíše MENSI  
+&lt;jsp:scriptlet&gt; if (Math.random() < 0.5) { &lt;/jsp:scriptlet&gt; MENŠÍ &lt;jsp:scriptlet&gt; } &lt;/jsp:scriptlet&gt; ... skriptlet, který podmíněně vypíše MENŠÍ  
 
 ### JSP XML Skriptlety
 
@@ -40,7 +40,7 @@ Vkládají se do dvojic &lt;jsp:scriptlet&gt; a &lt;/jsp:scriptlet&gt;
 
 &lt;% String queryData = request.getQueryString();  
 out.println ("Attached GET data: " + queryData); %&gt; ... Skriptlet, který vypíše připojené GET data  
-&lt;jsp:scriptlet&gt; if (Math.random() < 0.5) { &lt;/jsp:scriptlet&gt; MENSI &lt;jsp:scriptlet&gt; } &lt;/jsp:scriptlet&gt; ... skriptlet, který podmíněně vypíše MENSI  
+&lt;jsp:scriptlet&gt; if (Math.random() < 0.5) { &lt;/jsp:scriptlet&gt; MENŠÍ &lt;jsp:scriptlet&gt; } &lt;/jsp:scriptlet&gt; ... skriptlet, který podmíněně vypíše MENŠÍ  
 
 ### JSP HTML Deklarace
 

@@ -98,7 +98,7 @@ LCase("aHoJ") ... prevede na mala pismena
 a=StrComp("ahoj", "Aahoj") ... porovna retezce, 0 stejne  
 Trim("  a  ") ... oseka mezery na zacatku a na konci (LTrim, RTrim zleva, zprava)  
 Len("Ahoj") ... delka retezce  
-Mid("a b v d", 3,1) vybere podretez zacinajici na 3. pozici dlouhy 1 znak  
+Mid("a b v d", 3,1) výběre podretez začínájici na 3. pozici dlouhy 1 znak  
 Right("Ahoj",2) ... Vybere prave 2 znaky retezce ("oj")  
 Left("Ahoj",2) ... Vybere leve 2 znaky retezce ("Ah")  
 Replace("Ahoj chlape", "Ahoj", "Nazdar") ... nahradi sekvence znaku v retezci jinymi  
@@ -117,7 +117,7 @@ FormatNumber(Now, vbGeneralDate) ... naformatuje cas na tisk, datum i cas (vbLon
 Rnd ... vrati nahodne cislo mezi 0 a 1  
 Randomize ... vynuluje predchozi nahodne cislo  
 Fix(6 * Rnd) + 1 ... vrati nahodne cislo mezi 1 a 6  
-Now ... aktualni datum a cas  
+Now ... aktuální datum a cas  
 Date ... Aktualni datum  
 Time ... Aktualni cas  
 DateSerial(2012,20,40) ... Ukaze 20 mesicu a 40 dni od 1.1. 2012  
@@ -135,18 +135,18 @@ CLng, CSng, CDbl, CCur, CStr, CBool, CByte, CDate ... prevede argument na urcity
 ## funkce obecne
 
 Wscript.Echo "Ahoj" ... Vypise "Ahoj" na std vystup  
-Document.Write "Ahoj" & jemnp & "!" ... tisk na "Ahoj" do aktualniho dokumentu (treba html)  
-aaa=InputBox("Zadej cislo") ... vyskakovaci okno pro zadani vstupu  
+Document.Write "Ahoj" & jemnp & "!" ... tisk na "Ahoj" do aktuálního dokumentu (treba html)  
+aaa=InputBox("Zadej cislo") ... vyskakovaci okno pro zadání vstupu  
 MsgBox("Chyba uzivatele") ... vyskakovaci okno se zpravou  
 AAA=MsgBox("Ano, ne?",vbYesNo) ... vykakovaci okno na Ano, ne (jine moznosti vbOKOnly, vbOKCancel, vbAbortRetryIgnore, vbYesNoCancel, vbRetryCancel, vbCritical, vbQuestion, vbExclamation, vbInformation)  
-WScript.StdOut.Write("Enter Your full Name>") ... vypis na std. vystup  
+WScript.StdOut.Write("Enter Your full Name>") ... výpis na std. vystup  
 WScript.StdIn.Read(0) ... cteni ze vstupu  
 strMyName = WScript.StdIn.ReadLine() ... Prirazeni cteni ze vstupu  
 
 ## Objekty
 
 Set Args=Wscript.Arguments ... Argumenty skriptu  
-Set objShell=CreateObject("WScript.Shell") ... vytvori novy objekt  
+Set objShell=CreateObject("WScript.Shell") ... vytvoří novy objekt  
 Set objCmdExec = objshell.exec("cmd /s dir C:") ... Na novem objektu spusti prikaz  
 objCmdExec.StdOut.ReadAll ... vystup prikazu  
 wscript.sleep 500 ... pocka 500 ms  
@@ -160,7 +160,7 @@ Set ObjSehll(<a href="http://msdn.microsoft.com/en-us/library/windows/desktop/bb
 ### Pouziti v HTML
 
 &gt;SCRIPT LANGUAGE="VBSCRIPT"&lt; ... Zacatek VBScript bloku  
-&gt;!-- ... VBScript blok musi byt v kometari  
+&gt;!-- ... VBScript blok musí být v kometari  
 window.open "http://google.com" ... otevre URL google.com  
 1.-&lt; ... konec komentare  
 &gt;/SCRIPT&lt;  

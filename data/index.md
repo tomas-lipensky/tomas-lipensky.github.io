@@ -4,18 +4,18 @@ title: index
 
 ## Architektura
 
-Obecne kazda aplikace pro nakladani s daty (ETL - extract transform load, business inteligenci, master data management, ...) se sklada z mnoha komponenet, pricemz jedna z komponent je:
+Obecně každá aplikace pro nakládání s daty (ETL - extract transform load, business inteligenci, master data management, ...) se skládá z mnoha komponent, přičemž jedna z komponent je:
 
-[aplikacni server](../www/) a aplikace v nem, ktera zajistuje webovy management
+[aplikační server](../www/) a aplikace v nem, ktera zajišťuje webový management
 
-a dalsi komponenty, ktere provadi primo manipulaci s daty.
+a dalsi komponenty, ktere provádí přímo manipulaci s daty.
 
 ## Odkazy
 
 [Big Data and Analytics University](http://learning2.atlanta.ibm.com/qpg/university.nsf/analytics/BDA-Lobby) na learning2.atlanta.ibm.com  
 [IBM BigData & Analytics Hub](http://www.ibmbigdatahub.com/)  
 
-## ETL nastroje (Extract Transform Load
+## ETL nástroje (Extract Transform Load
 
 [Infosphere Datastage](datastage.html) (Infosphere Information Server)
 [Oracle Warehouse Builder](owp.html)
@@ -24,9 +24,9 @@ Informatica PowerCenter Express - https://community.informatica.com/solutions/pc
 [Informatica PowerCenter](informatica.html) - http:*etl-tools.info/informatica/components.html http:*etl-tools.info/informatica/tutorial.html
 [TalenD ETL](https://www.talend.com/products/talend-open-studio/) - OpenSource ETL
 
-## Kontinualni prisun dat - zpracovani
+## Kontinuální přísun dat - zpracování
 
-[IBM Steams](steams.html)  
+[IBM Streams](streams.html)  
 
 ## Business Inteligence
 
@@ -63,15 +63,15 @@ Physical MDM
 [ELK (Elastic stack)](https://www.quora.com/What-is-the-ELK-stack) - Log management platforma - prijimani logu a eventu, hledani v logach, analyza logu (bezpecnost, perfomance, ..). Vice na [qbox](https://qbox.io/blog/welcome-to-the-elk-stack-elasticsearch-logstash-kibana)
 [Elasticsearch](https://en.wikipedia.org/wiki/Elasticsearch) ... vyhledavaci engine postaveny na [Apache Lucene](https://en.wikipedia.org/wiki/Apache_Lucene)
 [Kibana](https://en.wikipedia.org/wiki/Kibana) ... vizualizacni plugin do Elasticsearch
-[Logstash](https://wikitech.wikimedia.org/wiki/Logstash) ... Nastroj na managovani udalosti a logu
+[Logstash](https://wikitech.wikimédia.org/wiki/Logstash) ... Nastroj na managovani udalosti a logu
 [Apache Lucene](https://en.wikipedia.org/wiki/Apache_Lucene) ... java knihovna na ziskavani informaci
 [Apache Soir](https://en.wikipedia.org/wiki/Apache_Solr) ... Vyhledavaci engine postaveni na [Apache Lucene](https://en.wikipedia.org/wiki/Apache_Lucene)
 [Apache Kafka](https://en.wikipedia.org/wiki/Apache_Kafka) ... stream processing platforma (streamy jako logy, audio, video, ...) - [pekny tutorial](https://www.tutorialspoint.com/apache_kafka/apache_kafka_integration_spark.htm)
 [Apache Spark](https://en.wikipedia.org/wiki/Apache_Spark) ... cluster framework pouzitelny napr. s Kafka. Komponenty - Spark SQL, Spark streaming, GraphX, MLib Machine Learning
 
-## Nastroje na rizeni rustu dat
+## Nastroje na rizeni růstu dat
 
-IBM InfoSphere Optim Grow ... Aplikace na spravu politiky rustu dat - presouvani dat na levnejsi media, zalohovani, mazani atd.
+IBM InfoSphere Optim Grow ... Aplikace na správu politiky růstu dat - přesouvání dat na levnější média, zálohování, mazání atd.
 
 ## Nastroje na kryptovani dat
 

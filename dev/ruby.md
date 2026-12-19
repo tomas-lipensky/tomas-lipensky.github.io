@@ -59,12 +59,12 @@ file.close ...  uzavření souboru
 
 ```ruby
 begin  
-  prikazy  
+  příkazy  
   raise 'chyba' # vyvolá výjimku  
 rescue Exception => e  
   puts e.message # zobrazí text výjimky – chyba  
   puts e.backtrace.join("\n") # vypíše podrobnosti o chybě včetně řádku  
-  prikazy  
+  příkazy  
   retry # zkusí znovu blok, který selhal  
 end
 ```

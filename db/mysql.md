@@ -83,7 +83,7 @@ Architektura Master - Master, kruhy, kde kazdy je Master i slave. Vyhoda - rychl
 
 my.cnf:
 
-```
+```sql
 [mysqld]
 server-id=1 # unikatni cislo pro kazdy node
 auto_increment_offset=1
@@ -94,9 +94,9 @@ dalsi moznosti:
 log_slave_updates ... loguje updaty tabulek z mastra do vlastniho logu -> muze slouzit zaroven jako master i slave  
 slave_exec_mode=IDEMPOTENT ... Umoznuje, ze slave replikace pojede i kdyz budou nejake chyby. Vyhoda - cluster jede, nevyhoda - muzou se desynchronizovat data  
 
-Po konfiguraci kazdeho nodu se musi nastavit prava, aby nody clusteru mely k sobe pristup. Ukazka pro 3 nody:
+Po konfiguraci kazdeho nodu se musí nastavit prava, aby nody clusteru mely k sobe pristup. Ukazka pro 3 nody:
 
-```
+```sql
 A: GRANT REPLICATION CLIENT, REPLICATION SLAVE, SELECT, FILE, PROCESS, SUPER RELOAD ON *.* TO 'replication'@'%s' identified by 'replpass';
 A: flush privileges;
 A: change master to  MASTER_HOST="serverB.examble.com", MASTER_USER="replication", MASTER_PASSWORD='replpass';
@@ -135,7 +135,7 @@ ndb-connectstring=manage.example.com:1186
 
 a /etc/config.ini:
 
-```
+```sql
 [ndb_mgmd default]
 DataDir=/var/lib/mymsqk-cluster #lokace dat management nodu
 [ndb-mgmd]

@@ -136,7 +136,7 @@ console.log();
 alert("Ahoj") ... vyskakovací okno s textem a jedinou volbou OK  
 var c = confirm('Opravdu opustit stránku?') ... vyskakovací okno s volbami OK a Cancel, výstup true/false  
 if(c) { alert('zmáčkl jsi OK') } ... výstup z confirm  
-prompt("Kolik je Ti let", "nevím") ... vyskočí okno s textovým polem. Druhý nepovinný parametr je výchozí hodnota. Vrátí zadanou hodnotu, nebo false  
+prompt("Kolik je Ti let", "nevím") ... vyskočí okno s textovým polem. Druhý nepovinný parametr je výchozí hodnota. Vrátí zadánou hodnotu, nebo false  
 window.localtion = "http://tomas.lipensky.cz/"; ... změní aktuální URL pro aktuální okno  
 escape('$~^#') ... převede text do URL kódování  
 unescape(text) ... odstranění escapování  
@@ -148,8 +148,8 @@ document.write("I say \"hello " + name + '"' ) ... výstup textu, slepený s pro
 document.getElementById('id3').style.backgroundColor=red  
 <input type'text' id='mojeId'><script>var id=document.getElementById('mojeId'); id.value='hodnota'</script>  
 <div id='mojeId2'></div><script>var id=document.getElementById('mojeId2');id.innerHTML='<b>ahoj</b>'</script>  
-element = document.querySelector('nav ul li a') ... vybere objekt pomocí dotazu, tedy v <nav><ul><li>  
-elements = document.querySelectorAll('nav ul li a') ... pole – vybere objekty pomocí dotazu, tedy v <nav><ul><li>  
+element = document.querySelector('nav ul li a') ... výběre objekt pomocí dotazu, tedy v <nav><ul><li>  
+elements = document.querySelectorAll('nav ul li a') ... pole – výběre objekty pomocí dotazu, tedy v <nav><ul><li>  
 
 element.text ... textová hodnota elementu  
 element.innertext = 'ahoj' ... změní hodnotu textu  
@@ -226,7 +226,7 @@ fadeIn, fadeOut, fadeToggle, slideUp, slideDown, slideToggle ... slide – prvek
 keypress( function(e) { $(this).append(e.keyCode ? e.keyCode : e.which)} ) ... po stisknutí přidá číslo znaku, který byl stisknut. Některé prohlížeče používají which, jiné keyCode  
 $(this).html() ... vrátí vnitřní HTML značky  
 $("div").html("nic") ... změní vnitřek značky, v divu se objeví „nic“  
-$(this).animate({width: "+=100"}) ... zvětší objekt  
+$(this).animáte({width: "+=100"}) ... zvětší objekt  
 $(this).attr("href") ... vrátí atribut href  
 $(this).attr("href", "http://tomas.lipensky.cz/") ... změní atribut href  
 $(this).slideUp(3000, function(alert("kuk"))) ... callback; po dokončení slideUp se provede callback funkce  

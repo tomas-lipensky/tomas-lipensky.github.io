@@ -52,8 +52,8 @@ final float Pi=3.14; ... definice konstanty (nelze měnit)
 
 (, ) ... seskupovani (priorita 16)  
 A++ [--) ... A=A+1 (priorita 15)  
-*, /, % ... matematicke operace * a /, modulo (priorita 14)  
-+, - ... matematicke operace + a - (priorita 13)  
+*, /, % ... matematické operace * a /, modulo (priorita 14)  
++, - ... matematické operace + a - (priorita 13)  
 = ... prirazeni (priorita 3)  
 A+=B, [*=, -=, /=] ... A=A+B (priorita 3)  
 A==3 [!=] ... A je (neni) rovno 3 (priorita 10)  
@@ -71,18 +71,18 @@ A | B ... bitova operace XOR 1100 & 1001 = 0101 (priorita 7)
 ## Podminky, cykly
 
 if (podminka) {} else {}  
-(podminka) ? prikazy_pokua_pravda : prikazy_pokud_lez;
+(podminka) ? příkazy_pokua_pravda : příkazy_pokud_lez;
 
 ```java
 switch (promenna) {
 case hodnota1 :
-	prikazy
+	příkazy
 	break;
 case hodnota2 :
-	prikazy
+	příkazy
 	break;
 default: 
-	prikazy
+	příkazy
 	break;
 }
 ```
@@ -90,7 +90,7 @@ default:
 for (pocitadlo;podminka;zmena_pocitadla) {}  
 
 while (podminka) {}  
-continue; ... Preskoci zbytek cyklu while, ci for a vrati se na zacatek na vyhodnocovani podminky  
+continue; ... Preskoci zbytek cyklu while, ci for a vrati se na začátek na vyhodnocovani podminky  
 break; ... Vyskoci z cyklu for nebo while  
 
 ## Tridy, objekty, funkce
@@ -148,7 +148,7 @@ Math.Random() ... Vygeneruje pseudonahodne cislo
 
 [^1]: Math.random()*6+1 ... prevede realne nahodne cislo na celociselne  
 
-## Priklady:
+## Příklady:
 
 ## Hello.java
 
@@ -176,7 +176,7 @@ public class apHello extends java.applet.Applet {
 ```html
 &lt;BODY&gt;
 &lt;APPLET code="appletHello.class" width="100" height="30" align="left"&gt;
-aplet appletHello.class neni podporovan prohlizecem
+aplet appletHello.class není podporovan prohlizecem
 &lt;/APPLET&gt;
 &lt;/BODY&gt;
 &lt;/HTML&gt;

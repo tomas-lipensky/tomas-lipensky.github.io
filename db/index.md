@@ -41,7 +41,7 @@ BigTable
 
 [SQuirrel SQL](http://squirrel-sql.sourceforge.net/) - Java datový explorer
 
-## Ovladače
+## Ovládáče
 
 Aplikace využívající data z databáze potřebují pro komunikaci s databází ovladače, které jí umožňují komunikovat s daným typem databáze. Seznam základních typů ovladačů:
 

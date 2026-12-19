@@ -38,11 +38,11 @@ npm install --global --cache **/cache-whatever-folder** --optional --cache-min 9
 
 ## Konfigurace projektu a balicku
 
-~/[.npmrc](https://docs.npmjs.com/cli/v6/configuring-npm/npmrc) ... lokalni soubor s nastavenim repozitare pro npm a yarm, [priklad konfigurace pro Azure DevOps](https://docs.microsoft.com/en-us/azure/devops/artifacts/npm/npmrc?view=azure-devops&tabs=windows)  
+~/[.npmrc](https://docs.npmjs.com/cli/v6/configuring-npm/npmrc) ... lokalni soubor s nastavenim repozitare pro npm a yarm, [příklad konfigurace pro Azure DevOps](https://docs.microsoft.com/en-us/azure/devops/artifacts/npm/npmrc?view=azure-devops&tabs=windows)  
 package.json ... seznam balicku pro projekt (hlavni adresar projektu)  
 package-lock.json ... nastaveni omezeni balicku (verze, dev balicek - nepouzity v produkci, atd)  
 
-## nastaveni, bezpecnost
+## nastaveni, bezpečnost
 
 `npm config set proxy http://proxy.company.com:8080` ... nastavi HTTP proxy  
 `npm config set https-proxy http://proxy.company.com:8080` ... nastavi pouziti HTTPS proxy  
