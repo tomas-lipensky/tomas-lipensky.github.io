@@ -20,7 +20,7 @@ title: github
 
 ## GitHub nástroje
 
-### Mani
+## Mani
 
 `mani run add_codeowners --tags-expr 'services && ! template'` ... provede akci add_codeowners nad všemi repozitáři s tagem services, které neobsahují tag template.  
 

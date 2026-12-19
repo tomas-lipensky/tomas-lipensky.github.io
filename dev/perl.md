@@ -2,13 +2,13 @@
 title: Perl
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[Systemove promenne](perl-promenne.html)  
-[1radkovi perlici](http://www.catonmat.net/download/perl1line.txt)  
+[Systémové proměnné](perl-promenne.html)  
+[Jednořádkové perlici](http://www.catonmat.net/download/perl1line.txt)  
 [Programujeme v PERLu - I](http://www.abclinuxu.cz/clanky/programovani/programujeme-v-perlu-i)  
 [Programujeme v PERLu - II](http://www.abclinuxu.cz/clanky/programovani/programujeme-v-perlu-ii) na ABCLinuxu  
-[PAR](http://search.cpan.org/~rschupp/PAR/lib/PAR/Tutorial.pod) - Perl Archive - tvoreni spustitelnych binarek na Windows a Linux  
+[PAR](http://search.cpan.org/~rschupp/PAR/lib/PAR/Tutorial.pod) - Perl Archive - tvorba spustitelných binárních souborů na Windows a Linux  
 [perl.org](http://www.perl.org/)  
 [perl.com](http://www.perl.com/)  
 [http://www.perlhowto.com/](http://www.perlhowto.com/)  
@@ -16,37 +16,37 @@ title: Perl
 [http://perldoc.perl.org/](http://perldoc.perl.org/)  
 [Kniha Modern Perl](http://www.root.cz/knihy/modern-perl/)  
 [Perl introduction](http://www.well.ox.ac.uk/~johnb/comp/perl/intro.htm)  
-[Obsahly serial na linuxsoft.cz](http://www.linuxsoft.cz/article.php?id_article=1867)  
+[Obsáhlý seriál na linuxsoft.cz](http://www.linuxsoft.cz/article.php?id_article=1867)  
 [Perl Best Practice](http://buhoz.net/public/books/lenguajes/perl/Perl.Best.Practices.Jul.2009.pdf)  
 [Perl for Sysadmins](http://docstore.mik.ua/orelly/perl/sysadmin/)  
 
-## Binarky perlu
+## Binárky Perlu
 
-`perl -e 'print scalar localtime(1234567890)"\n"'` ... prevede cas v sekundach do citelne podoby  
-`perl -e 'print crypt("mypassword","Bz");'` ... Zahashuje "mypassword" pro uziti v /etc/shadow  
-`perl -pi -e 's/\r\n/\n/g' input.file` ... prevede dosovy txt do unixoveho  
+`perl -e 'print scalar localtime(1234567890)"\n"'` ... převede čas v sekundách do čitelné podoby  
+`perl -e 'print crypt("mypassword","Bz");'` ... Zahashuje "mypassword" pro použití v /etc/shadow  
+`perl -pi -e 's/\r\n/\n/g' input.file` ... převede DOS textový soubor do UNIX formátu  
 `perl -e '$now=time;$then=$now-(24*60*60*60);while(&lt;&gt;){split /\s+/;(@_[7]>=$then)&& print;}'`  
-`perl -e "print join(\"\n\", @INC);"` ... ukaze cesty ke knihovnam  
-`pp -o skript.exe skript.pl` ... vytvoreni binarky (vyzaduje balicek PAR::Packer) - balik s knihovnama, perl.exe atd. se rozbali do tempu a pak spusti  
+`perl -e "print join(\"\n\", @INC);"` ... ukáže cesty ke knihovnám  
+`pp -o skript.exe skript.pl` ... vytvoření binárky (vyžaduje balíček PAR::Packer) - balík s knihovnami, perl.exe atd. se rozbalí do tempu a pak spustí  
 
-`perldoc -v '$"'` ... napoveda o promenne $"  
-`perldoc -f printf` ... napoveda o prikazu printf  
+`perldoc -v '$"'` ... nápověda o proměnné $"  
+`perldoc -f printf` ... nápověda o příkazu printf  
 `perldoc -q read` ... najde "read" v FAQ perlu  
-`perldoc Data::Dumper` ... napoveda k modulu  
-`perldoc -l Data::Dumper` ... ukaze soubor modulu  
-`perldoc -m Data::Dumper` ... ukaze obsah modulu  
-[perl2exe](http://www.indigostar.com/perl2exe.php) ... Nastroj na kompilaci balicku a knihoven do spustitelneho souboru  
-cpan -i Nagios::NRPE::Packet ... stahne a nainstaluje modul Nagios::NRPE::Packet  
-PERL_MM_USE_DEFAULT=1 perl -fi PAR::Packer ... stahne a nainstaluje modul PAR::Archive bez ptani na zavislosti  
-PERL_MM_USE_DEFAULT=1 perl -MCPAN -e 'install PAR::Packer' ... jina alternativa instalace CPAN modulu bez ptani  
+`perldoc Data::Dumper` ... nápověda k modulu  
+`perldoc -l Data::Dumper` ... ukáže soubor modulu  
+`perldoc -m Data::Dumper` ... ukáže obsah modulu  
+[perl2exe](http://www.indigostar.com/perl2exe.php) ... Nástroj na kompilaci balíčků a knihoven do spustitelného souboru  
+cpan -i Nagios::NRPE::Packet ... stáhne a nainstaluje modul Nagios::NRPE::Packet  
+PERL_MM_USE_DEFAULT=1 perl -fi PAR::Packer ... stáhne a nainstaluje modul PAR::Archive bez dotazování na závislosti  
+PERL_MM_USE_DEFAULT=1 perl -MCPAN -e 'install PAR::Packer' ... jiná alternativa instalace CPAN modulu bez dotazování  
 
-## One liners - jednoradkace
+## One liners - jednořádkové skripty
 
-`cat last-1.xml | perl -MHTML::Entities -lne 'print decode_entities($_)'` ... dekoduje HTML kodovani (apersand kodovani &apm;xxx;)
+`cat last-1.xml | perl -MHTML::Entities -lne 'print decode_entities($_)'` ... dekóduje HTML kódování (ampersand kódování &apm;xxx;)
 
 `echo "12/11/2016 00:53:24"|perl -MTime::Local -lne'my ($a,$b,$c,$d,$e,$f)=split(/[\s\/:]+/, $_);my $time = timelocal($f,$e,$d,$a,$b-1,$c); print "$time";'`
 
-## Promenne
+## Proměnné
 
 $A=1;  
 

@@ -9,7 +9,7 @@ node main.js ... spustí soubor JS, třeba console.log("ok")
 
 ## npm
 
-balíčkový manažer pro nodejs
+balíčkový manažer pro Node.js
 
 [npm](https://npmjs.org/) config list ... výpis konfigurace  
 npm config get registry ... nastavení registrů  
@@ -35,6 +35,7 @@ yarn list ... seznam nainstalovaných balíčků
 yarn add react-native-cli ... nainstaluje react-native-cli i se závislostmi  
 yarn install --update-checksums ... provede instalaci balíčků i se závislostmi z definičního souboru package.json  
 yarn remove react-native-cli ... odinstaluje balíček  
+
 ## Nástroje
 
 [Storybook](https://storybook.js.org/) ... nástroj na vývoj izolovaných komponent stránek pro React, Vue a Angular  
@@ -47,7 +48,7 @@ yarn remove react-native-cli ... odinstaluje balíček
 [TableFilter](http://koalyptus.github.io/TableFilter/examples) ... filtry a efekty k HTML tabulkám  
 [rGraph](https://www.rgraph.net/) ... generování grafů z textu JSON  
 [chartjs](http://www.chartjs.org) ... další grafy  
-[gojs](https://gojs.net/latest/samples/sankey.html) … diagramy JS  
+[gojs](https://gojs.net/latest/samples/sankey.html) … diagramy JS
 
 ## Příklady JS
 

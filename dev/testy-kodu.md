@@ -1,14 +1,14 @@
 ---
-title: testy-kodu
+title: testy-kódu
 ---
 
-## Slovnicek
+## Slovníček
 
-Code coverage - pokryti kodu - je vyjadreni jake mnozstvi kodu je pokryto unit testama. Nastroje na zobrazeni pokryti kodu [Report Generator](https://github.com/danielpalme/ReportGenerator), [NDepend](http://www.ndepend.com/Features.aspx#Coverage),  
+Code coverage - pokrytí kódu - je vyjádření jaké množství kódu je pokryto unit testy. Nástroje na zobrazení pokrytí kódu [Report Generator](https://github.com/danielpalme/ReportGenerator), [NDepend](http://www.ndepend.com/Features.aspx#Coverage),  
 
 ## Code quality
 
-SonarQube ... analyza kodu na pekny kod (standardy), duplicitni kod, unit testy, komplexity kodu, komentare, bugy a bezpecnostni rizika (/api/server/version ... api)  
+SonarQube ... analýza kódu na pěkný kód (standardy), duplicitní kód, unit testy, složitost kódu, komentáře, bugy a bezpečnostní rizika (/api/server/version ... api)  
 
 ## Unit Testy
 

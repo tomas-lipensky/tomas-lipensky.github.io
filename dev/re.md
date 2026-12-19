@@ -1,13 +1,13 @@
 ---
-title: Perl - Regularni vyrazy
+title: Perl - Regularní výrazy
 ---
 
-## Akce s regularnimi znakami
+## Akce s regulárními znaky
 
-$RETEZEC =~ s/TEXT1/TEXT2/; ... zameni prvni vyskyt TEXT1 na radku textem TEXT2  
-$RETEZEC =~ s/TEXT1/TEXT2/g; ... zameni kazdy vyskyt TEXT1 na radku textem TEXT2  
-$RETEZEC =~ s/TEXT1/TEXT2/gi; ... zameni kazdy vyskyt text1 (nerozlisuje velka/mala pismena) na radku textem TEXT2  
-if( m/TEXT/ ) ... Vyhledavani pomoci regularnich znaku  
+$RETEZEC =~ s/TEXT1/TEXT2/; ... zamění první výskyt TEXT1 na řádku textem TEXT2  
+$RETEZEC =~ s/TEXT1/TEXT2/g; ... zamění každý výskyt TEXT1 na řádku textem TEXT2  
+$RETEZEC =~ s/TEXT1/TEXT2/gi; ... zamění každý výskyt text1 (nerozlišuje velká/malá písmena) na řádku textem TEXT2  
+if( m/TEXT/ ) ... Vyhledávání pomocí regulárních znaků  
 
 ## Metaznaky
 

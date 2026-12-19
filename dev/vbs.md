@@ -2,36 +2,36 @@
 title: VBScript
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[Seznam prikazu a objektu](http://ss64.com/vb/)  
-[Scriptovani na MS](http://technet.microsoft.com/en-us/library/ee198844.aspx)  
+[Seznam příkazů a objektů](http://ss64.com/vb/)  
+[Skriptování na MS](http://technet.microsoft.com/en-us/library/ee198844.aspx)  
 
-## Spousteni VBScriptu
+## Spouštění VBScriptu
 
-wscript a.vbs ... otevre VBScript v okne (neumoznuje vystup na stdout)  
-cscript a.vbs ... otevre VBScript v konzoli  
+wscript a.vbs ... otevře VBScript v okně (neumožňuje výstup na stdout)  
+cscript a.vbs ... otevře VBScript v konzoli  
 
-## Promenne a komentare
+## Proměnné a komentáře
 
-dim aaa ... deklarace nove promenne  
+dim aaa ... deklarace nové proměnné  
 Const PI=3.14 ... definice konstanty  
-Chr(56) ... znak o asci kodu 53  
-aaa = #1/1/2000# ... nastavi cas  
-dim a(3) ... deklaruje 3 rozmerne pole  
+Chr(56) ... znak o ascii kódu 53  
+aaa = #1/1/2000# ... nastaví čas  
+dim a(3) ... deklaruje 3 rozměrné pole  
 dim aa() ... deklaruje pole  
 dim b(3,3) ... deklaruje matici 3x3  
-ReDim a(5) ... zmeni dimenzi pole a na 5  
-A=Array(1, 2, 3) ... Nadefinuje 3 rozmerne pole o prvcich 1, 2, 3  
-Join(A) ... Vsechny prvky pole vsadi do jednoro retezce, prvky oddelene mezerou  
-Split("ahoj cau nazdar") ... rozdeli retezec na pole  
-Split("D:\aaa\bbb","\",2) ... rozdeli retezec na pole, "\" oddelovac, maximalne na 2 pole  
-Filter(pole, "Tomas", false) ... vrati nove pole, ktere neobsahuje zadne prvky obsahujici slovo Tomas  
-UBound a ... vrati velikost pole  
-Set Args = Wscript.Arguments ... prirazeni objektu Wscript.Arguments promenne (pole) Args (argumentu skriptu)  
-Args(0) ... prvni parametr skriptu  
-'komentar ... komentar pokud je prvni slovo na radku i jinak  
-Rem komentar ... komentar, pokud je prvni slovo na radku, jinak :Rem  
+ReDim a(5) ... změní dimenzi pole a na 5  
+A=Array(1, 2, 3) ... Nadefinuje 3 rozměrné pole o prvcích 1, 2, 3  
+Join(A) ... Všechny prvky pole vsadí do jednoho řetězce, prvky oddělené mezerou  
+Split("ahoj cau nazdar") ... rozdělí řetězec na pole  
+Split("D:\aaa\bbb","\",2) ... rozdělí řetězec na pole, "\" oddělovač, maximálně na 2 pole  
+Filter(pole, "Tomas", false) ... vrátí nové pole, které neobsahuje žádné prvky obsahující slovo Tomas  
+UBound a ... vrátí velikost pole  
+Set Args = Wscript.Arguments ... přiřazení objektu Wscript.Arguments proměnné (pole) Args (argumentů skriptu)  
+Args(0) ... první parametr skriptu  
+'komentář ... komentář pokud je první slovo na řádku i jinak  
+Rem komentář ... komentář, pokud je první slovo na řádku, jinak :Rem  
 
 ## Podminky, cykly, vlastni funkce
 

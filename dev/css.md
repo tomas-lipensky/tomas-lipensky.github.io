@@ -5,7 +5,7 @@ title: WEB - CSS (Cascading Style Sheets)
 ## Odkazy
 
 [atributy](http://www.jakpsatweb.cz/css/css-vlastnosti-hodnoty-prehled.html)  
-[w3schools.com - moc pekne stranky s popisem i prikladama](http://www.w3schools.com/css/css_border.asp)  
+[w3schools.com - moc pěkné stránky s popisem i příklady](http://www.w3schools.com/css/css_border.asp)  
 
 ## Pouziti
 

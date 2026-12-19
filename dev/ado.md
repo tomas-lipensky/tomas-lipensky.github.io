@@ -13,7 +13,7 @@ stages: ... jednotlivé kroky
 
 ## Proměnné
 
-echo "##vso[task.setvariable variable=TAJNA;issecret=true]$tasnost" ... nastavení tajné proměnné  
+echo "##vso[task.setvariable variable=TAJNA;issecret=true]$tajnost" ... nastavení tajné proměnné  
 echo "##vso[task.setvariable variable=NORMALNI;]"hodnota"" ... nastavení proměnná  
 
 ## Tasky

@@ -18,14 +18,14 @@ set len [string length RETEZEC] ... přiřadí proměnné len délku řetězce R
 global len ... nadefinuje proměnnou $len v proceduře z globálního prostředí – lze k ní přistupovat z procedury  
 **Čísla**  
 expr $CISLO*4 ... provede výpočet  
-expr sqrt(5*$CISLO) ... vypočítá odmocninu z 5 × CISLO  
+expr sqrt(5*$CISLO) ... vypočítá druhé odmocniny z 5 × CISLO  
 incr a ... zvětší hodnotu a o 1  
 **Řetězce**  
 
-append "ahoj" vazeny pane ... přidá na konec skupiny písmen = ahojvazenypane  
+append "ahoj" vážený pane ... přidá na konec skupiny písmen = ahojvaženypane  
 string length $TEXT ... délka řetězce $TEXT  
 string index "Ahoj" 2 ... vypíše znak na indexu 2 (o)  
-string range {Ahoj, jak se mas} 3 6 ... vypíše znaky od indexu 3 do indexu 6  
+string range {Ahoj, jak se máš} 3 6 ... vypíše znaky od indexu 3 do indexu 6  
 string compare TEXT1 TEXT2 ... porovná TEXT1 a TEXT2. -1, pokud je TEXT1 lexikograficky menší, 1, pokud je větší  
 string match TEXT1 TEXT2 ... 1, pokud se texty shodují, jinak 0  
 string first "jak" "Ahoj jak se mas" ... vrátí index 5 prvního výskytu podřetězce, jinak -1  

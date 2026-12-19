@@ -2,32 +2,32 @@
 title: Subversion
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [Subversion](http://artis.imag.fr/~Xavier.Decoret/resources/svn/index.html)  
-[Kniha Version Control with Subversion](http://svnbook.red-bean.com/)  
+[Kniha Version Control with Subversion](http://svnbook.red-bean.com/)
 
-svn help ... seznam prikazu SVNka  
-svnadmin help ... seznam prikazu SVNADMINa  
+svn help ... seznam příkazů SVNka  
+svnadmin help ... seznam příkazů SVNADMINa  
 
 ## Konfigurace SVN
 
-~/.subversion/config ... Globalni nastaveni promennych klienta SVN  
-echo "diff-cmd = tkdiff" >> ~/.subversion/config ... nastaveni grafickeho diff programu  
-~/.subversion/server ... Globalni nastaveni pro server  
+~/.subversion/config ... Globální nastavení proměnných klienta SVN  
+echo "diff-cmd = tkdiff" >> ~/.subversion/config ... nastavení grafického diff programu  
+~/.subversion/server ... Globální nastavení pro server  
 
 ## SVN server
 
-### Spusteni a konfigurace SVN serveru
+### Spuštění a konfigurace SVN serveru
 
-svnserve ... spusteni SVN serveru, ktery nabizi SVN databazi na portu 3690  
-svnserve -d -r /svn ... spusti svn server jako demon, svn repozitar je /svn  
-WebDAV ... WebDAV poskytuje SVN repozitar pres http protokol.  
-davfs2, fusedav ... Umozni na linuxu namountovat WebDAV repozitar jak FS  
-$SVN/conf/passwd ... definice uzivatelu  
-$SVN/conf/svnserve.conf ... konfigurace svn serveru  
+svnserve ... spuštění SVN serveru, který nabízí SVN databázi na portu 3690  
+svnserve -d -r /svn ... spustí svn server jako démon, svn repozitář je /svn  
+WebDAV ... WebDAV poskytuje SVN repozitář přes http protokol.  
+davfs2, fusedav ... Umožní na Linuxu namountovat WebDAV repozitář jako FS  
+$SVN/conf/passwd ... definice uživatelů  
+$SVN/conf/svnserve.conf ... konfigurace svn serveru
 
-### vytvoreni SVN repozitare
+### Vytvoření SVN repozitáře
 
 svnadmin create /home/user/projekt1 ... vytvori databazi produjtu v adresari /home/user/projekt1  
 svn mkdir file:///home/user/projekt1/verze1 ... vytvori adresar vezre1 v /home/user/projekt1  

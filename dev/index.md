@@ -2,18 +2,18 @@
 title: Vývoj
 ---
 
-Seznam programovacich jazyku, se kterymi jsem se setkal a pouzival je na ruznych urovnich a popis nekterych specifik, odkazy a postrehu z nich:
+Seznam programovacích jazyků, se kterými jsem se setkal a používal je na různých úrovních a popis některých specifik, odkazy a postřehů z nich:
 
-Nastroje na management vyvoje a projektu
+Nástroje na management vývoje a projektu
 
 [Jira](https://www.atlassian.com/software/jira?_mid=650d1ec8c12a9adeaf0857e0f40fa379&gclid=CKCzusjIr8UCFSXHtAodkkMAQQ)
 TFS - Team Fountation Server
 
-## Representace designu
+## Reprezentace designu
 
 [UML](uml.html)
 
-## Spravovani kodu / verzi kodu
+## Správování kódu / verzí kódu
 
 [Subversion](svn.html)
 git
@@ -21,23 +21,23 @@ Team Foundation Version Control
 
 ## Editory, IDE
 
-Geany ... rychle IDE pro Linux a Windows
-Sublime / Visual Studio Code ... jednoduche, nenarocne a rychle IDE pro Lin/Win/iOS
-Komodo Editor ... umi zvyraznovat, naseptavat, nabizet funkce, manazovat projekty, ...
-Eclipse ... IDE - Programatorske prostredi pro vyvoj - podpora ruznych jazyku a doplnku
- JBDS ... JBoss Development Studio - Sada nastroju postavenych na Eclipse od RedHatu, obsahujici dalsi balicky, jako JBoss Tools
- JBoss tools ... sada doplnku pro Eclipse of JBoss projektu
+Geany ... rychlé IDE pro Linux a Windows
+Sublime / Visual Studio Code ... jednoduché, nenáročné a rychlé IDE pro Lin/Win/iOS
+Komodo Editor ... umí zvýrazňovat, naseptávat, nabízet funkce, manažovat projekty, ...
+Eclipse ... IDE - Programátorské prostředí pro vývoj - podpora různých jazyků a doplňků
+ JBDS ... JBoss Development Studio - Sada nástrojů postavených na Eclipse od RedHatu, obsahující další balíčky, jako JBoss Tools
+ JBoss tools ... sada doplňků pro Eclipse of JBoss projektu
 
-## Porovnavani kodu
+## Porovnávání kódu
 
-tkdiff ... graficke porovnavani souboru, casto integrovane v IDE
+tkdiff ... grafické porovnávání souborů, často integrované v IDE
 meld
 diff
 compare
 
-## Testovani kodu
+## Testování kódu
 
-JUnit ... Testovani framework napsany v Jave - sada nastroju na testovani
+JUnit ... Testování framework napsaný v Javě - sada nástrojů na testování
 [ Hudson a Unit testy](http://wiki.hudson-ci.org/display/HUDSON/Unit+Test)
 [ Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/Unit+Test) a Unit testy
 
@@ -45,27 +45,27 @@ JUnit ... Testovani framework napsany v Jave - sada nastroju na testovani
  [C](c.html)
  [Java](java.html)
 
-**Skriptovaci jazyky:**
- [Bash](http://cs.wikipedia.org/wiki/Bash)/[Unixove prikazy](../os/unix-commands.html)
+**Skriptovací jazyky:**
+ [Bash](http://cs.wikipedia.org/wiki/Bash)/[Unixové příkazy](../os/unix-commands.html)
  [perl](perl.html)
  [Python/Jython](python.html)
  [TCL/JACL](tcl.html)
  [BAT soubory](../os/bat.html)
  [VBScript](vbs.html)
- [GUI Designer: Koda](http://www.autoitscript.com/forum/topic/32299-gui-designer-koda-1730/) - [Autoit](http://www.autoitscript.com/site/) - Skriptovaci nastroj na Windows
+ [GUI Designer: Koda](http://www.autoitscript.com/forum/topic/32299-gui-designer-koda-1730/) - [Autoit](http://www.autoitscript.com/site/) - Skriptovací nástroj na Windows
 
-**Programovani pro WEB:**
+**Programování pro WEB:**
   [http](http.html)
   [html](html.html)
   [css](css.html)
   [php](php.html)
   [javascript](javascript.html)
-  [mobilni aplikace](mobilap.html)
+  [mobilní aplikace](mobilap.html)
   [j2ee aplikace](../www/j2ee.html)
-  [Java programovani pro web - tutorial na linux zone](http://www.linuxzone.cz/index.phtml?ids=2&amp;idc=179)
+  [Java programování pro web - tutorial na linux zone](http://www.linuxzone.cz/index.phtml?ids=2&amp;idc=179)
 
-## Infrastruktura pro vyvoj produktu
+## Infrastruktura pro vývoj produktu
 
-[Amalgam8](https://developer.ibm.com/open/amalgam8/) - Opensource platforma - integruje a loadbalancuje mikrosluzby  
-[Apache Toree](https://developer.ibm.com/open/apache-toree/) - prostrednik pro komunikaci s Apache Spark nabizejici API pro interaktivni komunikaci s vypoctama  
-[Apache Spark](http://www.spark.tc/spark-kernel-architecture/?cm_mc_uid=41539605277314736978328&cm_mc_sid_50200000=1473833868) - rychly clusterovaci software pro large-scale zpracovani dat  
+[Amalgam8](https://developer.ibm.com/open/amalgam8/) - Opensource platforma - integruje a loadbalancuje mikroslužby  
+[Apache Toree](https://developer.ibm.com/open/apache-toree/) - prostředník pro komunikaci s Apache Spark nabízející API pro interaktivní komunikaci s výpočty  
+[Apache Spark](http://www.spark.tc/spark-kernel-architecture/?cm_mc_uid=41539605277314736978328&cm_mc_sid_50200000=1473833868) - rychlý clusterovací software pro large-scale zpracování dat  

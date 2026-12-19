@@ -4,33 +4,33 @@ title: C#
 
 apt install dotnet-runtime-3.1  
 apt install dotnet-sdk-3.1  
-dotnet new console ... vytvory Hello world program  
-[dotnet new classlib](https://docs.microsoft.com/cs-cz/dotnet/core/tutorials/library-with-visual-studio-code) -n "MyTestNuGetLibrary" ... vytvori prazdnou knihovnu  
-dotnet build ... zkompiluje projekt definovany v csproj\
-dotnet pack --interactive ... Vytvori NuGet balicek, interactive je pro nahrani do Artefakt repozitare pro autorizaci  
+dotnet new console ... vytvoří Hello world program  
+[dotnet new classlib](https://docs.microsoft.com/cs-cz/dotnet/core/tutorials/library-with-visual-studio-code) -n "MyTestNuGetLibrary" ... vytvoří prázdnou knihovnu  
+dotnet build ... zkompiluje projekt definovaný v csproj\
+dotnet pack --interactive ... Vytvoří NuGet balíček, interactive je pro nahrání do Artefakt repozitáře pro autorizaci  
 
 ## Kompilace
 
-### Kompilace s pouzitim staticke knihovny
+### Kompilace s použitím statické knihovny
 
-gcc -c knih1.c; gcc -c knih2.c ... kompilace knih1 a knih2. Vytvori se objektove soubory knih1.o a knih2.o ve formatu ELF  
-ar rcs libkinh.a knih1.o knih2.o ... zabali staticke knihovny (objektove soubory) do archivu knihoven  
-export LIBRARY_PATH=~/lib;$LIBRARY_PATH ... nastavi cesty k objektum, ktere se hledaji behem kompilace  
-export CPATH=~/include;$CPATH ... nastavy cesty k hlavickovym souborum, ktere se hledaji behem kompilace  
+gcc -c knih1.c; gcc -c knih2.c ... kompilace knih1 a knih2. Vytvoří se objektové soubory knih1.o a knih2.o ve formátu ELF  
+ar rcs libkinh.a knih1.o knih2.o ... zabalí statické knihovny (objektové soubory) do archivu knihoven  
+export LIBRARY_PATH=~/lib;$LIBRARY_PATH ... nastaví cesty k objektům, které se hledají během kompilace  
+export CPATH=~/include;$CPATH ... nastaví cesty k hlavičkovým souborům, které se hledají během kompilace  
 export C_INCLUDE_PATH=~/include;$C_INCLUDE_PATH ... jako CPATH  
 export CPLUS_INCLUDE_PATH=~/include;$C_INCLUDE_PATH ... jako CPATH, ale pro C++  
-#include "knih" ... deklarace knihovny libknih.a v kodu aplikace app.c  
-gcc -o app app.c -lknih ... kompilace aplikace app.c, vystupni soubor app, prilinkuje se knihovna libknih (dynamicke knihovny maji prednost)  
-gcc -o app app.c -L~/lib -I~/include -lknih ... kompilace, kde zadavam cesty k objektum (pokud neni zadana cesta v LIBRARY_PATH) a k hlavickam (pokud neni zadana v CPATH)  
+#include "knih" ... deklarace knihovny libknih.a v kódu aplikace app.c  
+gcc -o app app.c -lknih ... kompilace aplikace app.c, výstupní soubor app, přilinkuje se knihovna libknih (dynamické knihovny mají přednost)  
+gcc -o app app.c -L~/lib -I~/include -lknih ... kompilace, kde zadávám cesty k objektům (pokud není zadána cesta v LIBRARY_PATH) a k hlavičkám (pokud není zadána v CPATH)  
 
-### Kompilace s pouzitim dynamicke knihovny
+### Kompilace s použitím dynamické knihovny
 
-gcc -fPIC -g -Wall -c knih3.c ... kompilace knihovny do objektu (knih3.o), s dynamickym adresovanim pameti (fPIC - Position Independent Code), ukaze Warningy (Wall) a debugovani informace (g)  
-gcc -shared -W1,-soname,libknih.so.1 -o libknih.so.1.0.1 knih3.o knih4.o ... vytvori dybamickou knihovnu (Shared Objects), se SOName libknih.so.1, obsahujici objekty knih3.o a knih4.o  
-gcc -o app app.c -l knih ... kompilace aplikace app s prilinkovanim dynamicke knihovny  
-gcc -o app app.c ./libknih.so.1 ... kompilace aplikace app s prilinkovanim dynamicke knihovny, cesta ke knihovne zadana z prikazu  
+gcc -fPIC -g -Wall -c knih3.c ... kompilace knihovny do objektu (knih3.o), s dynamickým adresováním paměti (fPIC - Position Independent Code), ukáže Warningy (Wall) a ladící informace (g)  
+gcc -shared -W1,-soname,libknih.so.1 -o libknih.so.1.0.1 knih3.o knih4.o ... vytvoří dynamickou knihovnu (Shared Objects), se SOName libknih.so.1, obsahující objekty knih3.o a knih4.o  
+gcc -o app app.c -l knih ... kompilace aplikace app s přilinkováním dynamické knihovny  
+gcc -o app app.c ./libknih.so.1 ... kompilace aplikace app s přilinkováním dynamické knihovny, cesta ke knihovně zadaná z příkazu  
 
-prace s knihovnama na Unixu/Linuxu, viz. [Unixovy prikazy - knihovny](../os/unix-commands.html).
+Práce s knihovnami na Unixu/Linuxu, viz. [Unixové příkazy - knihovny](../os/unix-commands.html).
 
 ### Kompilace na AIXu
 
@@ -40,11 +40,11 @@ Kompilace C programu na AIXu neni primocara v tom, ze AIX se standartne nedodava
 * zakoupit vyvojove prostredi obsahujici original cc_r
 * stahnou evaluation verzi vyvojoveho prostredi [XL C/C++](https://www14.software.ibm.com/webapp/iwm/web/reg/download.do?source=swg-xlcaix101&S_PKG=aix&lang=en_US&cp=UTF-8) nebo Visualage C, jejiz soucasti je i balicek s cc_r, viz [info](http://www.ibm.com/developerworks/forums/thread.jspa?threadID=166589)
 
-### Programovaci jazyk C
+### Programovací jazyk C
 
-Odkaz na ucebni texty [Ing. Jana Kucery](http://www.fi.muni.cz/usr/jkucera) (FI) na C a C++  
+Odkaz na učební texty [Ing. Jana Kučery](http://www.fi.muni.cz/usr/jkucera) (FI) na C a C++  
 
-### Navrh algoritmu
+### Návrh algoritmů
 
 <!--blud1.c+blud1.h+bl.tbl
 blud3.c+dynamic.h+bl.tbl

@@ -1,17 +1,17 @@
 ---
-title: Perl
+title: PHP
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [uk3.php.ne](uk3.php.ne)  
 [http://www.w3schools.com/php/default.asp](http://www.w3schools.com/php/default.asp) ... PHP na w3schools  
 
-## Promenne
+## Proměnné
 
-$A=1; ... definice a prirazeni promenne  
-strlen($str); ... vrati delku znaku  
+$A=1; ... definice a přiřazení proměnné  
+strlen($str); ... vrátí délku znaku  
 
-## Bezpecnost
+## Bezpečnost
 
-mysql_escape_string($item); ... prevede retezec na bezpecny retezec pro SQL (vyescapuje uvozovky)
+mysql_escape_string($item); ... převede řetězec na bezpečný řetězec pro SQL (vyescapuje uvozovky)

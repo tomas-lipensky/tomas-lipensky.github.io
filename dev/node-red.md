@@ -5,7 +5,7 @@ title: Node-Red
 ## Externí odkazy
 
 [Seznam příkazů a objektů](http://ss64.com/vb/)  
-[Scriptovani na MS](http://technet.microsoft.com/en-us/library/ee198844.aspx)  
+[Skriptování na MS](http://technet.microsoft.com/en-us/library/ee198844.aspx)  
 
 ## Instalace offline (na intranetu)
 

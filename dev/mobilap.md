@@ -1,19 +1,19 @@
 ---
-title: Mobilni aplikace
+title: Mobilní aplikace
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[Linuxjournal.com - Developing Portable Mobile Web Applications](http://www.linuxjournal.com/article/10789?page=0,1), [Zdrojovy kod](ftp://ftp.linuxjournal.com/pub/lj/listings/issue197/10789.tgz)  
+[Linuxjournal.com - Developing Portable Mobile Web Applications](http://www.linuxjournal.com/article/10789?page=0,1), [Zdrojový kód](ftp://ftp.linuxjournal.com/pub/lj/listings/issue197/10789.tgz)  
 
-## Jednoducha webova aplikace z Linuxjournalu, viz Externi odkazy
+## Jednoduché webové aplikace z Linuxjournalu, viz Externí odkazy
 
-napsani prenosne javove aplikace mezi systemy (iPhone, iTab, Android) neni snadne. Pro kazdy typ prenosneho zarizeni se aplikace musi vyvijep pod zvym vlastnim vyvojovym prostredi - SDK.
-Lze vsak vytvorit monilni aplikace jako HTML stranky + Javaskriptovy ovladaci prvek (MVC - Model View Controler koncept), jelikoz HTML5 jiz podporuje mnoho funkci, jako treba zapis dat,
-geolokace, stav baterie atd. Jednotlive mobilni zarizeni pouzivji ruzny engine ve webovem prohlizeci, ale oboji - iPhone/iTab a Android uzivaji [WebKit](http://iwebkit.net) (i kdyz ruznych verzi). Jednotny vzhled zajisti
-knihovna [jQTouch](http://www.jqtouch.com), zapis se provadi pomoci SQLite.  
-Vysledna aplikace se bud zabali SDKckem do formy aplikacniho balicku, nebo se z aplikace udela tzv. HTML5 Offline Application a to tak, ze se prida do znacky &lt;html&gt; atribut **manifest="webnotes.manifest"**.
-Pokud se umisti aplikace na Web, pak se do nastaveni Apache Httpd serveru prida **AddType text/cache-manifest .manifest**.
+Napsání přenosné javové aplikace mezi systémy (iPhone, iTab, Android) není snadné. Pro každý typ přenosného zařízení se aplikace musí vyvíjet pod svým vlastním vývojovým prostředím - SDK.
+Lze však vytvořit mobilní aplikace jako HTML stránky + Javaskriptový ovládací prvek (MVC - Model View Controler koncept), jelikož HTML5 již podporuje mnoho funkcí, jako třeba zápis dat,
+geolokace, stav baterie atd. Jednotlivé mobilní zařízení používají různý engine ve webovém prohlížeči, ale oboje - iPhone/iTab a Android používají [WebKit](http://iwebkit.net) (i když různých verzí). Jednotný vzhled zajistí
+knihovna [jQTouch](http://www.jqtouch.com), zápis se provádí pomocí SQLite.  
+Výsledná aplikace se buď zabalí SDKkem do formy aplikačního balíčku, nebo se z aplikace udělá tzv. HTML5 Offline Application a to tak, že se přidá do značky &lt;html&gt; atribut **manifest="webnotes.manifest"**.
+Pokud se umístí aplikace na Web, pak se do nastavení Apache Httpd serveru přidá **AddType text/cache-manifest .manifest**.
 
 [index.html](mobilap1/index.html)  
 [javascript/webnotes.js](mobilap1/webnotes.js)

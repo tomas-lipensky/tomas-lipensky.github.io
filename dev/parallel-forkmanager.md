@@ -10,7 +10,7 @@ $pm->set_max_procs($max_processes);
 for(1..100)
   {
       $pm->start and next;
-      ## veci, ktere se delaji paralelne
+      ## věci, které se dělají paralelně
       $pm->finish;
   }
 ```

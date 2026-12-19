@@ -2,51 +2,51 @@
 title: Java
 ---
 
-[java virtual machine (JVM)](../sw/java.html) obecne  
-[J2EE](../www/j2ee.html) vyvoj  
+[Java Virtual Machine (JVM)](../sw/java.html) obecně  
+[J2EE](../www/j2ee.html) vývoj  
 
-## Externi odkazy:
+## Externí odkazy:
 
-[Jave 1.5 API](http://download.oracle.com/javase/1.5.0/docs/api/)  
+[Java 1.5 API](http://download.oracle.com/javase/1.5.0/docs/api/)  
 [java.cz](http://java.cz)  
 
-## Typy souboru
+## Typy souborů
 
 ### .java
 
-javac hello.java ... zkompiluje zdrojovy kod hello.java do hello.class  
+javac hello.java ... zkompiluje zdrojový kód hello.java do hello.class  
 
-`javadoc` ... dokumentace k jave  
+`javadoc` ... dokumentace k Javě  
 
 ### .class
 
-`java hello` ... spusti hello.class v JVM (Java Virtual Machine)  
-`appletviewer apHello.htm` ... prohlizec appletu  
+`java hello` ... spustí hello.class v JVM (Java Virtual Machine)  
+`appletviewer apHello.htm` ... prohlížeč appletů  
 `javap hello.class` ... dekompilace .class do .java  
 `jdb` ... debugger  
 
 ### .jar
 
-`java -jar Archiv.jar` ... spusti program v archivu Archiv.jar  
+`java -jar Archiv.jar` ... spustí program v archivu Archiv.jar  
 
-`jar cvf Archiv.jar *.class` ... vytvori jar archiv (Java Archiv)  
+`jar cvf Archiv.jar *.class` ... vytvoří jar archiv (Java Archiv)  
 `jar tvf Archiv.jar` ... otestuje jar archiv (Java Archiv)  
-`jar xvf Archiv.jar` ... rozbali Archiv.jar  
-`unzip -t Archiv.jar` ... oteztuje JAR zabaleny zipem  
+`jar xvf Archiv.jar` ... rozbalí Archiv.jar  
+`unzip -t Archiv.jar` ... otestuje JAR zabalený zipem  
 
-## Promenne
+## Proměnné
 
-char x; ... (Character) unicode znak, 2 bajty  
+char x; ... (Character) Unicode znak, 2 bajty  
 byte znak='a'; ... (Byte) bajt, -128 - 127  
-short x; ... kratke cislo, 2 baty -32768 - 32767  
+short x; ... krátké číslo, 2 bajty -32768 - 32767  
 
-int x; ... integer, cele cislo, 4 bajty -2.147.483.648 - 2.147.483.647  
-long x; ... cele velike cislo, 8 bajtu, -9.223.372.036.854.775.808 &#341; 9.223.372.036.854.775.807  
-float r = 125.36f; ... realne cislo, 4 bajty, -1.4*10^-45 - 3.4*10^38  
-double r; ... realne dvojnasobne cislo, 8 bajtu, 4.9*10^-324 - 1.7*10^308  
-boolean	b; ... 0, 1 - lez pravda  
-x = (int)8.2 ... konverze na cele cislo  
-final float Pi=3.14; ... definice konstanty (nelze menit)  
+int x; ... integer, celé číslo, 4 bajty -2.147.483.648 - 2.147.483.647  
+long x; ... celé velké číslo, 8 bajtů, -9.223.372.036.854.775.808 &#341; 9.223.372.036.854.775.807  
+float r = 125.36f; ... reálné číslo, 4 bajty, -1.4*10^-45 - 3.4*10^38  
+double r; ... reálné dvojnásobné číslo, 8 bajtů, 4.9*10^-324 - 1.7*10^308  
+boolean	b; ... 0, 1 - lež/pravda  
+x = (int)8.2 ... konverze na celé číslo  
+final float Pi=3.14; ... definice konstanty (nelze měnit)  
 
 ## Operatory
 

@@ -7,7 +7,7 @@ title: term-ansicolor
 ```perl
 use Term::ANSIColor;
 
-printf "sede a %4.4s\n", colored( 'barevne', 'magenta' );
-$Term::ANSIColor::AUTORESET = 1; ... po kazdem barevnek tiksku reset barvy
-print BOLD BLUE "Modry text.\n"; ... barevny text
+printf "šedě a %4.4s\n", colored( 'barevně', 'magenta' );
+$Term::ANSIColor::AUTORESET = 1; ... po každém barevném tisku reset barvy
+print BOLD BLUE "Modrý text.\n"; ... barevný text
 ```
