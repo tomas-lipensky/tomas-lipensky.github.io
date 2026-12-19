@@ -1,74 +1,74 @@
 ---
-title: PgSQL (Postgre SQL)
+title: PgSQL (PostgreSQL)
 ---
 
 ## Odkazy
 
-[Clanek na linuxsoft](http://www.linuxsoft.cz/article.php?id_article=1398)  
+[Článek na linuxsoft](http://www.linuxsoft.cz/article.php?id_article=1398)
 
-## Příkazová řádla
+## Příkazová řádka
 
-### zaloha / obnoveni zalohy databaze
+### Zálaha / obnovení zálohy databáze
 
 pg_dump dbname > outfile  
-pg_dump -h db_server -U db_user -W db_name > db.20070725.dump  
+pg_dump -h db_server -U db_user -W db_name > db.20070725.dump
 
-psql dbname > infile  
-pg_dumpall > vse.sql ... zazalohuje vse do txt souboru vse.sql  
-psql -f vse.sql postgres ... obnovi vse z txt soubotu vse.txt  
+psql dbname < infile  
+pg_dumpall > všechny.sql ... zazálohuje vše do txt souboru všechny.sql  
+psql -f všechny.sql postgres ... obnoví vše z txt souboru všechny.sql
 
-### klient
+### Klient
 
-psql -h HOSTNAME -p 5432 -U UZIVATEL DATABAZE ... připojení klientem do databáze  
+psql -h HOSTNAME -p 5432 -U UŽIVATEL DATABÁZE ... připojení klientem do databáze
 
-## Postgre SQL příkazy a SQL jazyk
+## PostgreSQL příkazy a SQL jazyk
 
-### Uzivatele/skupiny
+### Uživatelé/skupiny
 
-SYSID skupina USER uzivatel1, uzivatel 2 ... bytvori skupinu skupina s uzivateli uzivatel1, uzivatel2  
-ALTER GROUP skupina ADD USER uzivatel3 , uzivatel4 ... prida uzivatele uzivatel3, uzivatel4  
-ALTER GROUP skupina DROP USER uzivatel3, uzivatel4 ... odebere uzivatele uzivatel3, uzivatel4  
-ALTER GROUP skupina RENAME TO skupinaa ... prejmenuje skupinu skupina na skupnaa  
-createuser --help ... konzolovy prikaz  
-SYSID uzivatel1 CREATEUSER ... vytvori uzivatele uzivatel1 pomoci SQL prikazu  
+CREATE GROUP skupina WITH USER uživatel1, uživatel2 ... vytvoří skupinu skupina s uživateli uživatel1, uživatel2  
+ALTER GROUP skupina ADD USER uživatel3, uživatel4 ... přidá uživatele uživatel3, uživatel4  
+ALTER GROUP skupina DROP USER uživatel3, uživatel4 ... odebere uživatele uživatel3, uživatel4  
+ALTER GROUP skupina RENAME TO skupinaa ... přejmenuje skupinu skupina na skupinaa  
+createuser --help ... konzolový příkaz  
+CREATE USER uživatel1 CREATEUSER ... vytvoří uživatele uživatel1 pomocí SQL příkazu
 
-### Prava
+### Práva
 
-\z mytable ... vylistuje prava mytable  
-GRANT INSERT ON uzivatele TO PUBLIC; ... prida funkce INSERT na tabulku insert vsem uzivatelum  
-GRANT ALL PRIVILEGES ON uzivatele TO tomas; ... prida vsechny prava na tabuklu uzivatele uzivateli tomas  
-GRANT SELECT, UPDATE, INSERT ON uzivatele TO GROUP admins; ... prida SELECT, UPDATE, INSERT do tabulky uzivatele skupine admins  
+\z mytable ... vylistuje práva mytable  
+GRANT INSERT ON uživatelé TO PUBLIC; ... přidá funkce INSERT na tabulku insert všem uživatelům  
+GRANT ALL PRIVILEGES ON uživatelé TO tomas; ... přidá všechny práva na tabulku uživatelé uživateli tomas  
+GRANT SELECT, UPDATE, INSERT ON uživatelé TO GROUP admins; ... přidá SELECT, UPDATE, INSERT do tabulky uživatelé skupině admins  
 CREATE ROLE role1 NOLOGIN ENCRYPTED PASSWORD '123mzdy';  
 ALTER ROLE role1 WITH LOGIN; ... povolí uživateli role1 se připojovat  
-GRANT SELECT, INSERT, UPDATE, DELETE ON uzivatele TO role1;  
-GRANT role1 TO petr; ... prida uzivatele petr ke clenum role role1  
+GRANT SELECT, INSERT, UPDATE, DELETE ON uživatelé TO role1;  
+GRANT role1 TO petr; ... přidá uživatele petr ke členům role role1
 
 ### Tabulky
 
-\d ... seznam vsech tabulek  
-\d uzivatele ... popis tabukly uzivatele  
-CREATE TABLE uzivatele (id bigserial NOT NULL, name char(50),  pwd char(32));... vytvoří tabulku uzivatele s hodnotami id, name, password  
-CREATE TABLE tabulka1 OWNER vlastnik1; ... vytvoří tabulku tabulka1, kterou vlastní vlastnik1  
-ALTER TABLE uzivatele ADD COLUMN preznivka character varying(50) DEFAULT 'bez prezdivky'; ... prida sloupec do tabulky  
-ALTER TABLE uzivatele ALTER COLUMN prezdivka SET NOT NULL; ... zmodifikyje sloupec  
-ALTER TABLE uzivatele ALTER COLUMN prezdivka DROP DEFAULT; ... odebere sloupec z tabulky  
-alter table changes ALTER COLUMN owner set data type varchar(40); ... zmeni datovy typ sloupce  
+\d ... seznam všech tabulek  
+\d uživatelé ... popis tabulky uživatelé  
+CREATE TABLE uživatelé (id bigserial NOT NULL, name char(50),  pwd char(32));... vytvoří tabulku uživatelé s hodnotami id, name, password  
+CREATE TABLE tabulka1 OWNER vlastník1; ... vytvoří tabulku tabulka1, kterou vlastní vlastník1  
+ALTER TABLE uživatelé ADD COLUMN přezdívka character varying(50) DEFAULT 'bez přezdívky'; ... přidá sloupec do tabulky  
+ALTER TABLE uživatelé ALTER COLUMN přezdívka SET NOT NULL; ... zmodifikuje sloupec  
+ALTER TABLE uživatelé ALTER COLUMN přezdívka DROP DEFAULT; ... odebere sloupec z tabulky  
+alter table changes ALTER COLUMN owner set data type varchar(40); ... změní datový typ sloupce
 
-### Data v tabulkach
+### Data v tabulkách
 
-INSERT INTO uzivatele VALUES(0,'marek', `) ... vlozi radek 0,marek,` do tabulky uzivatele  
-UPDATE uzivatele SET id=1, pwd='123' WHERE login='marek'; ... zmeni radek 0,marek,'' na 1,marek,123  
-UPDATE table SET email = title; ... zkopiruje hodnoty sloupre title do sloupce email  
-DELETE FROM uzivatele WHERE id=1 ... zmaze radek v tabulce, u ktereho je id=1  
-SELECT * FROM uzivatele; ... vylistuje radky z tabulky uzivatele  
-SELECT DISTINCT name FROM uzivatele; ... vylistuje jen sloupec name ze vsech radku v tabulce uzivatele, ukaze jen unikatni hodnoty (pokud 2 hodnoty jsou stejne, ukaze jen jedu)  
-SELECT ud, name FROM uzivatele where id&gt;3; ... vylistuje jen hodnoty id a name ze vsech radku v tabulce uzivatele, u kterych je id&gt;3  
-SELECT ud, name FROM uzivatele where id&gt;3 ORDER BY id DESC; ... jako v predchozim, seradi hodnoty sestupne (ASC - vzestupne)  
-UPDATE tickets set owner=sub.email from ( select email, user_id from users ) as sub where tickets.admin_id=sub.user_id;  ; ... slozeny update ze sekeltu  
+INSERT INTO uživatelé VALUES(0,'marek', '') ... vloží řádek 0,marek,'' do tabulky uživatelé  
+UPDATE uživatelé SET id=1, pwd='123' WHERE login='marek'; ... změní řádek 0,marek,'' na 1,marek,123  
+UPDATE table SET email = title; ... zkopíruje hodnoty sloupce title do sloupce email  
+DELETE FROM uživatelé WHERE id=1 ... smaže řádek v tabulce, u kterého je id=1  
+SELECT * FROM uživatelé; ... vylistuje řádky z tabulky uživatelé  
+SELECT DISTINCT name FROM uživatelé; ... vylistuje jen sloupec name ze všech řádků v tabulce uživatelé, ukáže jen unikátní hodnoty (pokud 2 hodnoty jsou stejné, ukáže jen jednu)  
+SELECT id, name FROM uživatelé where id>3; ... vylistuje jen hodnoty id a name ze všech řádků v tabulce uživatelé, u kterých je id>3  
+SELECT id, name FROM uživatelé where id>3 ORDER BY id DESC; ... jako v předchozím, seřadí hodnoty sestupně (ASC - vzestupně)  
+UPDATE tickets set owner=sub.email from ( select email, user_id from users ) as sub where tickets.admin_id=sub.user_id; ... složitý update ze selektu
 
-### Vnitrni funkce psql
+### Vnitřní funkce psql
 
-timeofday(); ... dnesni den  
+timeofday(); ... dnešní den
 
 ## SQL
 

@@ -2,80 +2,80 @@
 title: MySQL/MariaDB
 ---
 
-MariaDB je komunitni verze MySQL, ktera vznikla po prevzeni projekty MySQL firmou Oracle. Zachovava si prikazovou kompatibilitu.
+MariaDB je komunitní verze MySQL, která vznikla po převzetí projektu MySQL firmou Oracle. Zachovává si příkazovou kompatibilitu.
 
-## Externi odkazy
+## Externí odkazy
 
 [Tutorial na linuxsoft](http://www.linuxsoft.cz/article.php?id_article=298)  
 Pozor na [SQL injection](http://en.wikipedia.org/wiki/SQL_injection)  
-[Zmanda](http;//zmanda.com/backup-mysql.html) - zalohovani MySQL  
-[http://www.w3schools.com/sql/default.asp](http://www.w3schools.com/sql/default.asp) ... SQL na w3schools  
+[Zmanda](http://zmanda.com/backup-mysql.html) - zálohování MySQL  
+[http://www.w3schools.com/sql/default.asp](http://www.w3schools.com/sql/default.asp) ... SQL na w3schools
 
-## Pripojeni se do databaze a jeji status
+## Připojení se do databáze a její status
 
-mysql -u root -pheslo ... vstup do databaze  
-\u mysql ... vstup do DB  
+mysql -u root -pheslo ... vstup do databáze  
+\u mysql ... vstup do DB
 
-show engines ... ukaze seznam enginu. Napr. NDBCLUSTER pro clustering  
+show engines ... ukáže seznam engineů. Např. NDBCLUSTER pro clustering
 
-## Databaze
+## Databáze
 
-create database DB; ... vytvori datavazi DB  
-show databases; ... ukaze seznam databazi  
-use DB; ... nastavi, ze se bude momentalne pracovat s databazi DB  
-drop database DB; ... smaze databazi DB  
+create database DB; ... vytvoří datavází DB  
+show databases; ... ukáže seznam databází  
+use DB; ... nastaví, že se bude momentálně pracovat s databází DB  
+drop database DB; ... smaže databázi DB
 
 ## Tabulky
 
-Definice sloupcu v tabulce je : NAZEV_SLOUPCE PROMENNA VLASTNOSTI, kde:  
-PROMENNA muze byt: INT, VARCHAR(10), TIMESTAMP, TIME, DATE  
-VLASTNOST muze byt: NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK (ID>1000) - podminka, DEFAULT 'Brno' - specifikuje vychozi hodnotu
+Definice sloupců v tabulce je : NÁZEV_SLOUPCE PROMĚNNÁ VLASTNOSTI, kde:  
+PROMĚNNÁ může být: INT, VARCHAR(10), TIMESTAMP, TIME, DATE  
+VLASTNOST může být: NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK (ID>1000) - podmínka, DEFAULT 'Brno' - specifikuje výchozí hodnotu
 
-show tables; ... ukaze tabulky  
-ALTER TABLE aaa ADD INDEX (status, typ, vytvoreno) ... vytvoreni indexu pro rychlejsi hledani  
-ALTER TABLE changes ADD (CREATED DATE DEFAULT GETDATE()); ... prida sloupec CREATED do tabulky s aktualnim datem  
-ALTER TABLE changes ADD CONSTRAINT ChangeID UNIQUE (Type,Id) ... prida sloupec Change, ktery se sklada z hodnoty Type a Id, napr CH1234  
-CREATE TABLE CHANGES (ID int NOT NULL, TICKET VARCHAR(10), CREATED TIMESTAMP, UNIQUE (ID) ); ... vytvoreni tabulky  
-CREATE TABLE WO_BACKUP like ipc.WO; ... zkopirovani definice tabulky;
+show tables; ... ukáže tabulky  
+ALTER TABLE aaa ADD INDEX (status, typ, vytvořeno) ... vytvoření indexu pro rychlejší hledání  
+ALTER TABLE changes ADD (CREATED DATE DEFAULT GETDATE()); ... přidá sloupec CREATED do tabulky s aktuálním datem  
+ALTER TABLE changes ADD CONSTRAINT ChangeID UNIQUE (Type,Id) ... přidá sloupec Change, který se skládá z hodnoty Type a Id, např. CH1234  
+CREATE TABLE CHANGES (ID int NOT NULL, TICKET VARCHAR(10), CREATED TIMESTAMP, UNIQUE (ID) ); ... vytvoření tabulky  
+CREATE TABLE WO_BACKUP like ipc.WO; ... zkopírování definice tabulky;
 
-## Zaznamy v tabulce
+## Záznamy v tabulce
 
-delete from CHANGES where TICKET="aaa"; smaze zaznamy z tabulky ... smaze zaznamy z tabukly  
-insert into CHANGES (TICKET,CREATED) VALUES("BBB", "2014/01/15 20:00:00"); ... vlozi zaznam do tabukly  
-insert into T2 select (MESTO,JMENO) select BYDLISTE,ZAKAZNIK from T1; ... prida do sloupci MESTO,JMENO v tabulce T1 zaznamy z T1  
-update CHANGES set CREATED="2009/01/14 20:00:00" where TICKET="CH50034486" ... zmeni zaznam CREATED u zaznamu, kde ticket danemu retezci;  
-select * from tabulka1 ... vylistuje vse z tabulky  
-select ID,NUMBER from TABULKA where NUMBER is NULL and ID like "ID_[012]%"; ... zobrazi hodnoty ID a NUMBER, kde NUMBER neni definovane a ID zacina na "ID, pak jakykoli znam, pak cislo 0-2 a potom cokoli. [^abc] je jakykoli znak krome abc."  
-select DATE,MESTO from TABULKA where MESTO in ('Brno','Praha') or DATE between #07/04/1996# AND #07/09/1996# ... jine typy podminek  
-select JMENO,PRIJMENI from TABULKA order by PRIJMENI,JMENO desc; ... zobrazi setridene zaznamy JMENO a PRIJMENI v klesavem poradi, trideno podle PRIJMENI a pak JMENO  
-select distinct MESTO from TABULKA; ... zobrazi vsechny unikatni zaznamy ve sloupci MESTO z tabulky TABULKA  
-select JMENO from TABULKA limit 10; ... zobrazi prvnich 10 zaznamu JMENO z tabulky  
-select JMENOZAKAZNIKA as ZAKAZNIK from TABULKA; ... zobrazi sloupec JMENOZAKAZNIKA a zobrazi hlavicku "ZAKAZNIK"  
-select T1.JMENO,T1.PRIJMENI,T2.BYDLISTE from LIDE as T1, ADRESAR as T2 where T1.ID=T2.ID; ... pouziti aliasu pro tabukly pro lepsi zobrazeni zaznamu z vice tabulek  
-select T1.JMENO,T2.CISLO from T1 full outer join T2.ID=T1.ID; zobrazi jen ty JMENA a CISLA, kde ID v T1 a T2 je slouceni (vsechny hodnoty ID v T1 a T2). Dalsi moznosti LEFT JOIN (vsehny hodnoty z leve tabulky), RIGHT JOIN, INNER JOIN - prunik  
-select MESTO from T1 union select MESTO T2; ... vylistuje vsechna mesta (neduplicitni) z T1 a T2. UNION ALL = i duplicitni  
+delete from CHANGES where TICKET="aaa"; ... smaže záznamy z tabulky  
+insert into CHANGES (TICKET,CREATED) VALUES("BBB", "2014/01/15 20:00:00"); ... vloží záznam do tabulky  
+insert into T2 select (MĚSTO,JMÉNO) from T1; ... přidá do sloupců MĚSTO,JMÉNO v tabulce T2 záznamy z T1  
+update CHANGES set CREATED="2009/01/14 20:00:00" where TICKET="CH50034486" ... změní záznam CREATED u záznamu, kde ticket odpovídá danému řetězci;  
+select * from tabulka1 ... vylistuje vše z tabulky  
+select ID,NUMBER from TABULKA where NUMBER is NULL and ID like "ID_[012]%"; ... zobrazí hodnoty ID a NUMBER, kde NUMBER není definováno a ID začíná na "ID, pak jakýkoli znak, pak číslo 0-2 a potom cokoliv. [^abc] je jakýkoli znak kromě abc."  
+select DATE,MĚSTO from TABULKA where MĚSTO in ('Brno','Praha') or DATE between #07/04/1996# AND #07/09/1996# ... jiné typy podmínek  
+select JMÉNO,PŘÍJMENÍ from TABULKA order by PŘÍJMENÍ,JMÉNO desc; ... zobrazí setřídené záznamy JMÉNO a PŘÍJMENÍ v klesajícím pořadí, třídění podle PŘÍJMENÍ a pak JMÉNO  
+select distinct MĚSTO from TABULKA; ... zobrazí všechny unikátní záznamy ve sloupci MĚSTO z tabulky TABULKA  
+select JMÉNO from TABULKA limit 10; ... zobrazí prvních 10 záznamů JMÉNO z tabulky  
+select JMÉNO_ZÁKAZNÍKA as ZÁKAZNÍK from TABULKA; ... zobrazí sloupec JMÉNO_ZÁKAZNÍKA a zobrazí hlavičku "ZÁKAZNÍK"  
+select T1.JMÉNO,T1.PŘÍJMENÍ,T2.BYDLIŠTĚ from LIDÉ as T1, ADRESÁŘ as T2 where T1.ID=T2.ID; ... použití aliasu pro tabulky pro lepší zobrazení záznamů z více tabulek  
+select T1.JMÉNO,T2.ČÍSLO from T1 full outer join T2 on T2.ID=T1.ID; ... zobrazí jen ta JMÉNA a ČÍSLA, kde ID v T1 a T2 se shodují (všechny hodnoty ID v T1 a T2). Další možnosti LEFT JOIN (všechny hodnoty z levé tabulky), RIGHT JOIN, INNER JOIN - průnik  
+select MĚSTO from T1 union select MĚSTO from T2; ... vylistuje všechna města (neduplicitní) z T1 a T2. UNION ALL = i duplikátní
 
-## Uzivatele, Prava
+## Uživatelé, Práva
 
 select * from mysql.user;  
-GRANT ALL WITH GRANT OPTION ON *.* TO user1@'%' IDENTIFIED BY 'tajne';  ... (vytvori a) da uzivateli user1, ktery se muze pripojit odkudkoli prava na vsechny prikazy i grant  
-GRANT INSERT,SELECT,UPDATE,DELETE,CREATE,DROP ON db1.* TO user2@'localhost' IDENTIFIED BY 'tajne'; ... da prava uzivateli user2 na vypsane prikazy na basechny tabulky databaze db1, ktery se pripojuje z localhostu  
-REVOKE DROP,DELETE ON db1 FROM user2; ... odebere uzivateli user2 prava na DROP a DELETE  
-SET PASSWORD FOR 'user1'@'localhost' = PASSSWORD('heslo'); ... nastavi uzivateli user1 heslo heslo  
+GRANT ALL WITH GRANT OPTION ON *.* TO user1@'%' IDENTIFIED BY 'tajné';  ... (vytvoří a) dá uživateli user1, který se může připojit odkudkoli práva na všechny příkazy i grant  
+GRANT INSERT,SELECT,UPDATE,DELETE,CREATE,DROP ON db1.* TO user2@'localhost' IDENTIFIED BY 'tajné'; ... dá práva uživateli user2 na vypsané příkazy na všechny tabulky databáze db1, který se připojuje z localhostu  
+REVOKE DROP,DELETE ON db1 FROM user2; ... odebere uživateli user2 práva na DROP a DELETE  
+SET PASSWORD FOR 'user1'@'localhost' = PASSWORD('heslo'); ... nastaví uživateli user1 heslo heslo
 
 ## Parametry, optimalizace
 
-[mysqld] query_cache_size=32M ... vyrovnavaci pamet pro query dotazy  
-log-sloq-queries = /var/log/slow_query.log ... logovani pomalych dotazu  
-log_query_time = 5 ... definice toho, co je pomaly dotaz (delsi jak 5 sekund)  
+[mysqld] query_cache_size=32M ... vyrovnávací paměť pro query dotazy  
+log-slow-queries = /var/log/slow_query.log ... logování pomalých dotazů  
+long_query_time = 5 ... definice toho, co je pomalý dotaz (delší jak 5 sekund)
 
-## Zaloha a obnova ze zalohy
+## Zálaha a obnova ze zálohy
 
-mysqldump -u uzivatel -pheslo db1 db2 &gt; backup.sql ... zaloha databazi db1 a db2 do souboru backup.sql  
-mysqldump -u root -pheslo --all-databases &gt; alldb.sql zaloha vsech databazi do txt souboru alldb.sql  
-mysql -u root -pheslo db1 &lt; db1.sql ... obnova ze zalohy backup databaze db1  
-mysqlimport -u root -pheslo db1 db1.sql ... obnova existujici databaze  
-[Zmanda](mysql-zmanda.html) backup  
+mysqldump -u uživatel -pheslo db1 db2 > backup.sql ... zálaha databází db1 a db2 do souboru backup.sql  
+mysqldump -u root -pheslo --all-databases > alldb.sql ... zálaha všech databází do txt souboru alldb.sql  
+mysql -u root -pheslo db1 < db1.sql ... obnova ze zálohy backup databáze db1  
+mysqlimport -u root -pheslo db1 db1.sql ... obnova existující databáze  
+[Zmanda](mysql-zmanda.html) backup
 
 ## Clustering - NDB (Network DataBase)
 

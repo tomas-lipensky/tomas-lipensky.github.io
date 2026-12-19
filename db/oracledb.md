@@ -49,22 +49,22 @@ opatch lsinventory ... vypise vsechny nainstalovane soucasti
 ## Stop/start/status
 
 Start:  
-su - oracle  
-. oraenv  
-sqlplus / as sysdba; startup;  .... (nebo startup nomount) (spusti se mimo jine smon)  
-sqlplus / as sysdba; tartup pfile=/opt/oracle/product/11.2.0/dbhome_BI/dbs/initorcl.ora ... spusti se Ora s jinym specifikacnim souborem  
-lsnrctl start ... start listeneru  
-lsnrctl status LISTENER_ABC ... stav listeneru (portu  
+`su - oracle`  
+`. oraenv`  
+`sqlplus / as sysdba; startup;` ... (nebo startup nomount) (spusti se mimo jine smon)  
+`sqlplus / as sysdba; tartup pfile=/opt/oracle/product/11.2.0/dbhome_BI/dbs/initorcl.ora` ... spusti se Ora s jinym specifikacnim souborem  
+`lsnrctl start` ... start listeneru  
+`lsnrctl status LISTENER_ABC` ... stav listeneru (portu  
 
 Status:  
-ps -ef | grep smon  
-ps -ef | grep tns ... zda jede listener  
-lsnrctl status  
-tnsping orcl ... ping na instanci orcl  
+`ps -ef | grep smon`  
+`ps -ef | grep tns` ... zda jede listener  
+`lsnrctl status`  
+`tnsping orcl` ... ping na instanci orcl  
 
 Stop:  
-sqlplus / as sysdba; shutown immediate;  
-lsnrctl stop ... stop listeneru  
+`sqlplus / as sysdba; shutown immediate;`  
+`lsnrctl stop` ... stop listeneru  
 
 ## Konfigurace
 

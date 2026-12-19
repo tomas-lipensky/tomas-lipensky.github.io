@@ -2,14 +2,14 @@
 title: MSSQL
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[SQL Server 2005 Waiting and Blocking Issues](http://www.informit.com/articles/article.aspx?p=686168&seqNum=5)  
+[SQL Server 2005 Waiting and Blocking Issues](http://www.informit.com/articles/article.aspx?p=686168&seqNum=5)
 
 ## Powershell
 
 Import-Module Az.Sql -Force  
- Install-Module -Name SqlServer  
+Install-Module -Name SqlServer  
 $Params = @{  
 'ServerInstance' = 'atademo.database.windows.net';  
 'Database' = 'ata-demo';  
@@ -18,24 +18,25 @@ $Params = @{
 'Query' = 'select name from sys.database_principals;;'  
 }  
 Invoke-Sqlcmd @Params  
-## Databaze
 
-## Prikazy - database master
+## Databáze
 
-select name,log_reuse_wait_desc from sys.databases ... seznam databazi a pocet ???  
-alter login glob with password='HESLO123'; ... nastaveni hesla pro login na SQL server  
-alter DATABASE [puvodni.nazev.databaze] modify name=[novy.nazev.databaze]; ... prejmenovani databaze  
-DENY CONNECT TO account_name; ... zakaze pripojeni danemu uzivateli  
-alter login USER disable; ... zakaze login daneho uzivatele  
+## Příkazy - database master
 
-## Prikazy - hostovane databaze
+select name,log_reuse_wait_desc from sys.databases ... seznam databází a počet ???  
+alter login glob with password='HESLO123'; ... nastavení hesla pro login na SQL server  
+alter DATABASE [původní.název.databáze] modify name=[nový.název.databáze]; ... přejmenování databáze  
+DENY CONNECT TO account_name; ... zakáže připojení danému uživateli  
+alter login USER disable; ... zakáže login daného uživatele
 
-select name from sys.database_principals; ... seznam uzivatelu v databazi  
-alter user glob with login=glob;  ... propojeni uzivatele glob v databazi s loginem na SQL server - uprava SIDu  
+## Příkazy - hostované databáze
 
-## Scenare
+select name from sys.database_principals; ... seznam uživatelů v databázi  
+alter user glob with login=glob;  ... propojení uživatele glob v databázi s loginem na SQL server - úprava SIDu
 
-== Obsah aktualniho transakcniho logu: ==
+## Scénáře
+
+== Obsah aktuálního transakčního logu: ==
 
 ```sql
     SELECT RTRIM(name) AS [Segment Name], groupid AS [Group Id], filename AS [File Name],

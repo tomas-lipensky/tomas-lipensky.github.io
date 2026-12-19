@@ -1,10 +1,10 @@
 ---
-title: azuredb
+title: Azure DB
 ---
 
 ## Azure DB
 
-### Uzivatele
+### Uživatelé
 
-CREATE USER uzivatel FOR LOGIN uzivatel WITH DEFAULT SCHEMA [schema]  
+CREATE USER uživatel FOR LOGIN uživatel WITH DEFAULT SCHEMA [schema]  
 GO

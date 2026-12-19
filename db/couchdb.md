@@ -2,27 +2,27 @@
 title: Couch DB
 ---
 
-Couch DB patri mezi nerelacni (NoSQL) natabaze, tedy databaze dvojic - (klic, hodnota). Couch DB je databaze, ktera bezi jako sluzba, tedy typu Server - Klient.
-Vychozi port pro Couch DB je 5984. CouchDB komunikuje pres HTTP/JSON, tedy HTTP je ramec, ve kterem je uzacrena zprava v [JSON](http://json.org) specifikaci.
+Couch DB patří mezi nerelační (NoSQL) databáze, tedy databáze dvojic - (klíč, hodnota). Couch DB je databáze, která běží jako služba, tedy typu Server - Klient.
+Výchozí port pro Couch DB je 5984. CouchDB komunikuje přes HTTP/JSON, tedy HTTP je rámec, ve kterém je uzavřena zpráva ve specifikaci [JSON](http://json.org).
 
-## Externi odkazy
+## Externí odkazy
 
-[couchdb.apache.org](http://couchdb.apache.org/) - domovske stranky  
+[couchdb.apache.org](http://couchdb.apache.org/) - domovské stránky
 
 ## Start/stop/status
 
-/etc/init.d/couchdb start/stop ... start/stop databaze  
+/etc/init.d/couchdb start/stop ... start/stop databáze
 
 ## Konfigurace
 
 /etc/couchdb/default.ini
 
-## JSON, Ovladani, atd
+## JSON, Ovládání, atd
 
-http://localhost:5984/ - {"couchdb":"Welcome","version":"0.10.0"} ... uvodni JSON zprava  
-http://localhost:5984/_utils ... administracni interfejs  
-http://localhost:5984/atf ... informace o databazi atf  
-http://localhost:5984/atf/05123432fd1234123a41234123d - {"_id":"05123432fd1234123a41234123d","_rev":"4-bea1234123412","first_name":"Tomas","last-name":"Lipensky","prefered_dbs":["couchdb","berkleydb"]} ... vypise prvek o zadanem klici  
-curl -X PUT http://localhost:5984/atf/05123432fd1234123a41234123d -d '{"_rev":"4-bea1234123412","first_name":"Tom","last_name":"Mot"} ... zmena polozky, revize je povinna polozka, po updatu se zmeni cislo revize  
-curl -X POST http://localhost:5984/atf -d '{"first_name":"Petr","last_name":"Pan"}' ... vytvori novy zaznam  
-curl -X GET http://localhost:5984/atf ... ukaze opet informace o databazi atf
+http://localhost:5984/ - {"couchdb":"Welcome","version":"0.10.0"} ... úvodní JSON zpráva  
+http://localhost:5984/_utils ... administrační interface  
+http://localhost:5984/atf ... informace o databázi atf  
+http://localhost:5984/atf/05123432fd1234123a41234123d - {"_id":"05123432fd1234123a41234123d","_rev":"4-bea1234123412","first_name":"Tomas","last-name":"Lipensky","prefered_dbs":["couchdb","berkleydb"]} ... vypíše prvek o zadaném klíči  
+curl -X PUT http://localhost:5984/atf/05123432fd1234123a41234123d -d '{"_rev":"4-bea1234123412","first_name":"Tom","last_name":"Mot"} ... změna položky, revize je povinná položka, po updatu se změní číslo revize  
+curl -X POST http://localhost:5984/atf -d '{"first_name":"Petr","last_name":"Pan"}' ... vytvoří nový záznam  
+curl -X GET http://localhost:5984/atf ... ukáže opět informace o databázi atf

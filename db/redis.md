@@ -2,45 +2,45 @@
 title: Redis
 ---
 
-Redis patri mezi nerelacni (NoSQL) natabaze, tedy databaze dvojic - (klic, hodnota). Couch DB je databaze, ktera bezi jako sluzba, tedy typu Server - Klient.
-Vychozi port pro Couch DB je 6349. Redis komunikuje pres Redis klienta, nebo pomoci knihoven (napr. pro Ruby). Redis ma silnou stranku v RAM cachingu, tedy dosahuje velmi dobre rychlosti. Diky cachovani zapisu je to rychla DB i na zapis, hrozi vsak riziko ztraty dat havarii.
+Redis patří mezi nerelační (NoSQL) databáze, tedy databáze dvojic - (klíč, hodnota). Couch DB je databáze, která běží jako služba, tedy typu Server - Klient.
+Výchozí port pro Couch DB je 6349. Redis komunikuje přes Redis klienta, nebo pomocí knihoven (např. pro Ruby). Redis má silnou stránku v RAM cachingu, tedy dosahuje velmi dobré rychlosti. Díky cachování zápisu je to rychlá DB i na zápis, hrozí však riziko ztráty dat havárií.
 
 ## Externi odkazy
 
-[code.google.com/p/redis](http://code.google.com/p/redis) - domovske stranky  
+[code.google.com/p/redis](http://code.google.com/p/redis) - domovské stránky  
 
 ## Start/stop/status
 
-/usr/local/bin/resis-server /etc/redis.conf ... start/stop databaze  
+/usr/local/bin/redis-server /etc/redis.conf ... start/stop databáze  
 redis-cli ... redis klient  
 
 ## Konfigurace
 
 /etc/redis.conf:  
-save 900 1 ... ulozi po 900 sekundach na disk, pokud je 1 ci vice zmen  
+save 900 1 ... uloží po 900 sekundách na disk, pokud je 1 či více změn  
 
 ## redis-cli
 
-SET name Tomas ... ulozi do klice name text Tomas  
-GET name ... zobrazi hodnotu textu u klice name  
-GET Name ... case sensitive, pokud nenajde, vrani (nil)  
-setnx Name Tomas ... pokud klic neexistuje, vytvori jej a priradi hodnotu, jinak zadna akce  
+SET name Tomas ... uloží do klíče name text Tomas  
+GET name ... zobrazí hodnotu textu u klíče name  
+GET Name ... case sensitive, pokud nenajde, vrání (nil)  
+setnx Name Tomas ... pokud klíč neexistuje, vytvoří jej a přiřadí hodnotu, jinak žádná akce  
 
-set counter 10 ... priradi cislo do klice counter  
-inct counter ... zvysi cislo o 1  
-dect counter ... snizi cislo o 1  
+set counter 10 ... přiřadí číslo do klíče counter  
+incr counter ... zvýší číslo o 1  
+decr counter ... sníží číslo o 1  
 
-lpush seznam Chleba ... prida z leva do seznamu text Chleba  
-rpush seznam Rohlik ... prida z prave do seznamu text Rohlik  
-lrange seznam 0 -1 ... vypise seznam od 1. prvku do posledniho  
-lindex seznam 1 ... ukaze druhy prvek  
-lpop seznam ... vrati a smaze prvek zleva  
-rpop seznam ... vrati a smaze prvek zprava  
+lpush seznam Chleba ... přidá zleva do seznamu text Chleba  
+rpush seznam Rohlík ... přidá zprava do seznamu text Rohlík  
+lrange seznam 0 -1 ... vypíše seznam od 1. prvku do posledního  
+lindex seznam 1 ... ukáže druhý prvek  
+lpop seznam ... vrátí a smaže prvek zleva  
+rpop seznam ... vrátí a smaže prvek zprava  
 
-sadd mnozina prvekA ... prida do klice mnozina prvekA  
-sadd mnozina prvekA ... neprida do klice mnozina prvekA, protoze tam uz je  
-smembers monzina ... ukaze mnozinu vsech prvku klice mnozina  
-scard monzuna ... (cardinality) pocet prvku v mozine  
+sadd množina prvekA ... přidá do klíče množina prvekA  
+sadd množina prvekA ... nepřidá do klíče množina prvekA, protože tam už je  
+smembers množina ... ukáže množinu všech prvků klíče množina  
+scard množina ... (cardinality) počet prvků v množině  
 
 ## Analyza exportu Redis
 
@@ -49,4 +49,4 @@ git clone https://github.com/sripathikrishnan/redis-rdb-tools ## Download rdb-to
 cd redis-rdb-tools; python setup.py install ## install rdb-tools  
 choco install vcbuildtools ## Install Microsoft Visual C++ 14.0/build tools (required by python-lzf)  
 pip install python-lzf   ## Install python-lzf  
-rdb --command json soubor.rdb > soubor.json ... prevede rdb na json
+rdb --command json soubor.rdb > soubor.json ... převede rdb na json

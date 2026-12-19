@@ -1,19 +1,19 @@
---- 
+---
 title: Databáze
 ---
 
-## Druhy databazi
+## Druhy databází
 
-SQL databaze splnuji tzv. ACID:  
-ACID - Atomicity - transkace bud probehne v poradku, nebo se neprovede vubec, Consistency - Dobry stav pred transakci => dobry stav po transakci, Isolation - transakce jsou nezavisle, operace cekaji, az jine operace jsou zcela aplikovany na stejnych datech, Durability - provedene zmeny v DB preckaji pad systemu (log).  
+SQL databáze splňují tzv. ACID:  
+ACID - Atomicity - transakce buď proběhne v pořádku, nebo se neprovede vůbec, Consistency - Dobrý stav před transakcí => dobrý stav po transakci, Isolation - transakce jsou nezávislé, operace čekají, až jiné operace jsou zcela aplikovány na stejných datech, Durability - provedené změny v DB překvapí pád systému (log).
 
-Nerelacni databaze splnuji tzv. BASE:  
-Basically Available, Soft-state Eventual consistency)  
+Nerelační databáze splňují tzv. BASE:  
+Basically Available, Soft-state, Eventual consistency)
 
-## Relacni (SQL) databaze
+## Relační (SQL) databáze
 
 [MariaDB/MySQL](mysql.html)
-[postgresql.html](postgresql.html)
+[PostgreSQL](postgresql.html)
 [IBM DB2](db2.html)
 [Oracle](oracle.html), [Oracle SQL](oraclesql.html)
 [MSSQL](mssql.html)
@@ -24,9 +24,9 @@ Informix
 Sybase IQ
 Sybase
 
-## Nerelacni (NoSQL) databaze
+## Nerelační (NoSQL) databáze
 
-[Berklye DB](bdb.html)
+[Berkeley DB](bdb.html)
 [CouchDB](couchdb.html)
 Cassandra
 HBase
@@ -34,20 +34,20 @@ HBase
 Voldemort
 MongoDB
 Hypertable
-Dynnomite
+Dynomite
 BigTable
 
-## Data explorery
+## Data explorem
 
-[SQuirrel SQL](http://squirrel-sql.sourceforge.net/) - java datovy explorer  
+[SQuirrel SQL](http://squirrel-sql.sourceforge.net/) - Java datový explorer
 
-## Drivery
+## Ovladače
 
-Aplikace vyuzivajici data z databaze potrebuji pro komunikace s databazi drivery, ktere ji umoznuji komunikovat s danym typem databaze. Seznam zakladnich typu ovladacu:
+Aplikace využívající data z databáze potřebují pro komunikaci s databází ovladače, které jí umožňují komunikovat s daným typem databáze. Seznam základních typů ovladačů:
 
-ODBC ... Open DataBase Connectivity - MS vytvorene standardizovane API pro siroke spektrum OS  
-JDBC typ 1 ... Java Database Connectivity - znamy tez jako JDBC-ODBC most - vyuziva pro komunikaci existujici ODBC ovladac. Potrebuje tez nativni ovladace pro dany OS aby mohl komunikovat s ODBC.  
-JDBC typ 2 ... Javovy ovladac vyuzivajici nativni-API ovladac - Plne javovsky ovladac ktery vyuziva knihovny lokalne nainstalovaneho DB klienta. Ovladac konvertuje JDBC metody na nativni volani DB API. Nevhodne pro applety.  
-JDBC typ 3 ... Plne javovsky Sitovy protokol pro Middleware mezivrtvu - Plne javovsky ovladac komunikuje s middlewarem, posila JDBC API volani, Middleware je prevadi na DB specificke volani a preposila do DB.  
-JDBC typ 4 ... Plne javovsky ovladac implementujici Databazovy protokol - Ovladac prevadejici JDBC volani primo na DB specificky protokol.  
-JDBC typ 5 ... Specialni vysokofunkcni ovladace pro extra vykon (napr. DataDirect Connect pro JDBC ovladace
+ODBC ... Open DataBase Connectivity - MS vytvořené standardizované API pro široké spektrum OS  
+JDBC typ 1 ... Java Database Connectivity - známý také jako JDBC-ODBC most - využívá pro komunikaci existující ODBC ovladač. Potřebuje také nativní ovladače pro daný OS aby mohl komunikovat s ODBC.  
+JDBC typ 2 ... Javový ovladač využívající nativní API ovladač - Plně javovský ovladač, který využívá knihovny lokálně nainstalovaného DB klienta. Ovladač konvertuje JDBC metody na nativní volání DB API. Nevhodné pro applety.  
+JDBC typ 3 ... Plně javovský síťový protokol pro Middleware mezivrstvu - Plně javovský ovladač komunikuje s middlewarem, posílá JDBC API volání, Middleware je převádí na DB specifické volání a prepošílá do DB.  
+JDBC typ 4 ... Plně javovský ovladač implementující Databázový protokol - Ovladač převádějící JDBC volání přímo na DB specifický protokol.  
+JDBC typ 5 ... Speciální vysoko-funkční ovladače pro extra výkon (např. DataDirect Connect pro JDBC ovladače)

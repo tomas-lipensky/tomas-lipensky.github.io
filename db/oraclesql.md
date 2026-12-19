@@ -1,14 +1,14 @@
 ---
-title: oraclesql
+title: Oracle SQL
 ---
 
-Administrace Oracle se nachazi na strankach [Oracle](oracle.html).
+Administrace Oracle se nachází na stránkách [Oracle](oracle.html).
 
-## Externi odkazy
+## Externí odkazy
 
-[Uvod](http://www.abclinuxu.cz/clanky/navody/oracle-1-uvod-distribuce-oraclexe) na abc linuxu  
-[Rychlejsi aplikace](http://www.dbsvet.cz/view.php?cisloclanku=2008112101) na db svete  
-[Oracle Database Performance Tuning Guide](http://download.oracle.com/docs/cd/B19306_01/server.102/b14211/toc.htm)  
+[Úvod](http://www.abclinuxu.cz/clanky/navody/oracle-1-uvod-distribuce-oraclexe) na abc linuxu  
+[Rychlejší aplikace](http://www.dbsvet.cz/view.php?cisloclanku=2008112101) na db světě  
+[Oracle Database Performance Tuning Guide](http://download.oracle.com/docs/cd/B19306_01/server.102/b14211/toc.htm)
 
 [Oracle Database Backup and Recovery Basics](http://download.oracle.com/docs/cd/B19306_01/backup.102/b14192.pdf)  
 [Oracle Database Backup and Recovery Advanced User's Guide](http://download.oracle.com/docs/cd/B19306_01/backup.102/b14191/toc.htm)  
@@ -18,88 +18,89 @@ Administrace Oracle se nachazi na strankach [Oracle](oracle.html).
 [Oracle Database Performance Tuning Guide](http://download.oracle.com/docs/cd/B19306_01/server.102/b14211/toc.htm)  
 [Oracle 2 Day DBA](http://www.stanford.edu/dept/itss/docs/oracle/10g/server.101/b10742.pdf)  
 [Oracle Database Utilities](http://www.stanford.edu/dept/itss/docs/oracle/10g/server.101/b10825.pdf)  
-[Oracle Real Application Clusters Installation and Configuration](http://download.oracle.com/docs/html/B10766_08/toc.htm)  
+[Oracle Real Application Clusters Installation and Configuration](http://download.oracle.com/docs/html/B10766_08/toc.htm)
 
 [Oracle Database Upgrade Guide](http://www.oracle.com/pls/db102/homepage)  
 [Oracle Database Globalization Support Guide](http://download.oracle.com/docs/cd/B19306_01/server.102/b14225/toc.htm)  
-[Pekny strucny navod na Oracle vcetne RMANu](http://www.cuddletech.com/articles/oracle/node1.html)  
-[Obrazek](http://a5.sphotos.ak.fbcdn.net/hphotos-ak-snc3/11039_104638359549190_100000090807855_123129_1238581_n.jpg) - jak hezke mohou byt sql dotazy  
+[Pěkný stručný návod na Oracle včetně RMANu](http://www.cuddletech.com/articles/oracle/node1.html)  
+[Obrázek](http://a5.sphotos.ak.fbcdn.net/hphotos-ak-snc3/11039_104638359549190_100000090807855_123129_1238581_n.jpg) - jak hezké mohou být SQL dotazy
 
-### Spusteni SQL skriptu v sqlplus
+### Spuštění SQL skriptu v sqlplus
 
-@/tmp/createtable.sql  
+@/tmp/createtable.sql
 
 ## Tabulky
 
-### Datove typy pro tabulky
+### Datové typy pro tabulky
 
 <dl>
-	CHAR(20) ... pole pro retezec dlouhy 20 znaku
-	VARCHAR(20) ... pole pro retezec dlouhy az 20 znaku
-	DATE ... datum a cas
-	INTEGER ... cele cislo
-	NUMBER ... Realne cislo, az 38 znaku dlouhe. NUMBER(6,2) je omezeni cisla na max delku xxxx.xx
-	BINARY_FLOAT ... (Oracle >= 10) binarni reprezentace realneho cisla - 32-bitu - uspornejsi a rychlejsi nez NUMBER. Hodnoty napr. 96.56f, BINARY_FLOAT_NAN, BINARY_FLOAT_INFINITY
-	BINARY_DOUBLE ... (Oracle >= 10) binarni reprezentace realneho cisla - 64-bitu - uspornejsi a rychlejsi nez NUMBER. Hodnoty napr. 96.56D, BINARY_DOUBLE_NAN, BINARY_DOUBLE_INFINITY
+	CHAR(20) ... pole pro řetězec dlouhý 20 znaků
+	VARCHAR(20) ... pole pro řetězec dlouhý až 20 znaků
+	DATE ... datum a čas
+	INTEGER ... celé číslo
+	NUMBER ... Reálné číslo, až 38 znaků dlouhé. NUMBER(6,2) je omezení čísla na max délku xxxx.xx
+	BINARY_FLOAT ... (Oracle >= 10) binární reprezentace reálného čísla - 32-bitu - úspornější a rychlejší než NUMBER. Hodnoty např. 96.56f, BINARY_FLOAT_NAN, BINARY_FLOAT_INFINITY
+	BINARY_DOUBLE ... (Oracle >= 10) binární reprezentace reálného čísla - 64-bitu - úspornější a rychlejší než NUMBER. Hodnoty např. 96.56D, BINARY_DOUBLE_NAN, BINARY_DOUBLE_INFINITY
 </dl>
 
-### Vytvareni tabulek
+### Vytváření tabulek
 
-CREATE TABLE zakaznici (  
-  id_zakaznika INTEGER CONSTRAINT zakaznicky_pk PRIMARY KEY ... cislo pro id zakaznika - primarni klic (PRIMARY KEY - musi byt unikatni cislo, nesmi existovat stejne)  
-  jmeno VARCHAR(10) NOT NULL ... neprazdny udaj pro jmeno - az 10 znaku  
-  prijmeni VARCHAR(10) NOT NULL  
-  narozeni DATE  
+CREATE TABLE zákazníci (  
+  id_zákazníka INTEGER CONSTRAINT zákaznický_pk PRIMARY KEY ... číslo pro id zákazníka - primární klíč (PRIMARY KEY - musí být unikátní číslo, nesmí existovat stejné)  
+  jméno VARCHAR(10) NOT NULL ... neprázdný údaj pro jméno - až 10 znaků  
+  příjmení VARCHAR(10) NOT NULL  
+  narození DATE  
   telefon VARCHAR(20)  
-); ... vytvoreni tabulky  
-id_zakaznika INTEGER CONSTRAINT zakaznicky_pk PRIMARY KEY ... cislo pro id zakaznika - primarni klic (PRIMARY KEY - musi byt unikatni cislo, nesmi existovat stejne)  
+); ... vytvoření tabulky  
+id_zákazníka INTEGER CONSTRAINT zákaznický_pk PRIMARY KEY ... číslo pro id zákazníka - primární klíč (PRIMARY KEY - musí být unikátní číslo, nesmí existovat stejné)
 
-CREATE TABLE nakupy (  
-  id_zakaznika INTEGER CONSTRAINT zakaznicky_pk PRIMARY KEY  
+CREATE TABLE nákupy (  
+  id_zákazníka INTEGER CONSTRAINT zákaznický_pk PRIMARY KEY  
   datum DATE
-  zakaznik INTEGER CONSTRAINT zakanik_fk REFERENCES ZAKAZNICI(id_zakaznika) ... vzdaleny klic (froreign key) - odkaz na zaznam jine tabukly (na primarni klic id_zakaznika)  
+  zákazník INTEGER CONSTRAINT zákazník_fk REFERENCES ZÁKAZNÍCI(id_zákazníka) ... vzdálený klíč (foreign key) - odkaz na záznam jiné tabulky (na primární klíč id_zákazníka)  
   zaplaceno NUMBER(8,2)
-);  
+);
 
 ### Popis tabulky
 
-DESCRIBE zakaznici; popise sloupce, promenne a podminky nenulovosti tabulky zakaznici  
+DESCRIBE zákazníci; popíše sloupce, proměnné a podmínky nenulovosti tabulky zákazníci
 
-## Zaznamy v tabulce
+## Záznamy v tabulce
 
-### Vkladani
+### Vkládání
 
-INSERT INTO zakaznici (id_zakaznika, jmeno, prijmeni) VALUES (1, 'Alois', 'Skrivanek');  
+INSERT INTO zákazníci (id_zákazníka, jméno, příjmení) VALUES (1, 'Alois', 'Skřivánek');
 
-### mazani
+### Mazání
 
-DELETE FROM zakaznici WHERE id_zakaznika = 1; ... smaze cely radek s polozkou id_zakaznika 1  
+DELETE FROM zákazníci WHERE id_zákazníka = 1; ... smaže celý řádek s položkou id_zákazníka 1
 
-### modifikace
+### Modifikace
 
-UPDATE zakaznici SET jmeno = 'Albert' WHERE id_zakaznika = 1; ... modifikuje zaznam jmeno u radku s id_zakaznika 1  
+UPDATE zákazníci SET jméno = 'Albert' WHERE id_zákazníka = 1; ... modifikuje záznam jméno u řádku s id_zákazníka 1
 
-### vypis
+### Výpis
 
-SELECT * FROM zakaznici;  
+SELECT * FROM zákazníci;
 
 ## PL/SQL
 
-PL/SQL (Procedural Laguage) rozsiruje moznosti SQL o bloky, deklarace promennych, podminky, smycky, kursory a definice procedur a funkci
+PL/SQL (Procedural Language) rozšiřuje možnosti SQL o bloky, deklarace proměnných, podmínky, smyčky, kurzory a definice procedur a funkcí
 
-```CREATE OR REPLACE PROCEDURE update_zakaznika (
- p_id_zakaznika IN zakaznici.id_zakaznika%TYPE
+```
+CREATE OR REPLACE PROCEDURE update_zákazníka (
+ p_id_zákazníka IN zákazníci.id_zákazníka%TYPE
  p_faktor IN NUMBER
-) AS pocet_nakupu INTEGER;
+) AS počet_nákupů INTEGER;
 BEGIN
-1.- popis
- SELECT COUNT(*) INTO pocet_nakupu FROM nakupy WHERE zakaznik=p_id_zakaznika;
- IF pocet_nakupu &lt; p_faktor THEN
-  UPDATE zakaznici SET popis = "malo nakupuje" WHERE id_zakaznika = p_id_zakaznika;
-  COMMIT
+ -- popis
+ SELECT COUNT(*) INTO počet_nákupů FROM nákupy WHERE zákazník=p_id_zákazníka;
+ IF počet_nákupů < p_faktor THEN
+  UPDATE zákazníci SET popis = "málo nakupuje" WHERE id_zákazníka = p_id_zákazníka;
+  COMMIT;
  END IF;
 EXCEPTION
  WHEN OTHERS THEN
   ROLLBACK;
-END update_zakaznika;
+END update_zákazníka;
 ```

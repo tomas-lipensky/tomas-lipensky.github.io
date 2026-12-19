@@ -2,16 +2,16 @@
 title: Mongo DB
 ---
 
-Mongo DB patri mezi nerelacni (NoSQL) natabaze, tedy databaze dvojic - (klic, hodnota). Couch DB je databaze, ktera bezi jako sluzba, tedy typu Server - Klient.
-Vychozi port pro Couch DB je 27017.
+Mongo DB patří mezi nerelační (NoSQL) databáze, tedy databáze dvojic - (klíč, hodnota). Couch DB je databáze, která běží jako služba, tedy typu Server - Klient.
+Výchozí port pro Couch DB je 27017.
 
-## Externi odkazy
+## Externí odkazy
 
-[Inside MongoDB: the Internals of an Open-Source Database](https://www.slideshare.net/mdirolf/inside-mongodb-the-internals-of-an-opensource-database) - prezentace o vnitrni architekture mongodb  
+[Inside MongoDB: the Internals of an Open-Source Database](https://www.slideshare.net/mdirolf/inside-mongodb-the-internals-of-an-opensource-database) - prezentace o vnitřní architektuře mongodb
 
 ## Start/stop/status
 
-service couchdb start/stop ... start/stop databaze  
+service couchdb start/stop ... start/stop databáze
 
 ## Konfigurace
 
@@ -19,40 +19,40 @@ dig SRV _mongodb._tcp.hk-prod.h8dkbpg.mongodb.net ... informace o serverech, kte
 dig TXT  dxl-cz-pre.hr9bm.mongodb.net ... informace o replice na mongodb.com  
 nslookup -type=srv dxl-cz-pre.hr9bm.mongodb.net  
 nslookup -type=txt dxl-cz-pre.hr9bm.mongodb.net  
-nslookup -type=srv _mongodb._tcp.dxl-cz-pre.hr9bm.mongodb.net  
+nslookup -type=srv _mongodb._tcp.dxl-cz-pre.hr9bm.mongodb.net
 
-## JSON, Ovladani, atd
+## JSON, Ovládání, atd
 
-`mongo --quiet dhsreport --eval "db.getCollectionNames().join('\n')"` ... spusti mongo prikaz z prikazove radky  
-`mongo "mongodb+srv://SERVER" --username USER -p HESLO` ... pripojeni do interaktivniho modu  
+`mongo --quiet dhsreport --eval "db.getCollectionNames().join('\n')"` ... spustí mongo příkaz z příkazové řádky  
+`mongo "mongodb+srv://SERVER" --username USER -p HESLO` ... připojení do interaktivního modu
 
-## prikazy v mongo klientovi
+## Příkazy v mongo klientovi
 
-`show dbs` ... seznam databazi  
-`use testdb` ... prepne se do databaze testdb, i kdyz neexituje (vytvori se prvnim zaznamem)  
-`db.dropDatabase()` ... smaze databazi  
+`show dbs` ... seznam databází  
+`use testdb` ... přepne se do databáze testdb, i když neexistuje (vytvoří se prvním záznamem)  
+`db.dropDatabase()` ... smaže databázi  
 `show collections` ... seznam collection - tabulek  
-`db.system.namespaces.find()` ... jiny zpusob listovani collections  
+`db.system.namespaces.find()` ... jiný způsob listování collections  
 `db.createCollection("COLLECTION")`  
-`db.COLLECTION.count()` ... pocet radku v tabulce COLLECTION  
+`db.COLLECTION.count()` ... počet řádků v tabulce COLLECTION  
 `db.COLLECTION.deleteMany({})` ... smaže všechny řádky  
 `db.COLLECTION.deleteOne( { _id: "563237a41a4d68582c2509da" } )` ... smazání řádku  
-`db.COLLECTION.insert({"name":"tutorials point"})` ... vlozi zaznam do collection COLLECTION  
-`db.COLLECTION.explain("executionStats").find[^1]
-
-[^1]:  { $and: [ { "userRrole":"owner", "userId":"10022"} ] } ` ... ukáže jak se zpracoval dotaz, kolik času zabral atd.  
+`db.COLLECTION.insert({"name":"tutorials point"})` ... vloží záznam do collection COLLECTION  
+`db.COLLECTION.explain("executionStats").find(  { $and: [ { "userRole":"owner", "userId":"10022"} ] } )` ... ukáže jak se zpracoval dotaz, kolik času zabral atd.  
 `db.COLLECTION.find().pretty()` ... vylistuje všechny dokumenty (záznamy) v databázi COLLECTION v pěkném json zápisu  
-`db.COLLECTION.find({"item.updated_iso": "2018-03-13T15:54:44+0100"}, {href: 1, "item.updated_iso": 1})` ... filtr: jen zaznamy, kde je item.updated_iso rovno danemu retezci, uaze jen "href" zaznam a _id  
-`db.COLLECTION.find({"item.created": { $gt: 1512054095781 }}).hint( "INDEX1" )` ... filtr za pouziti vetsi nez, vynutí hledání pomocí indexu INDEX1  
+`db.COLLECTION.find({"item.updated_iso": "2018-03-13T15:54:44+0100"}, {href: 1, "item.updated_iso": 1})` ... filtr: jen záznamy, kde je item.updated_iso rovno danému řetězci, ukazuje jen "href" záznam a _id  
+`db.COLLECTION.find({"item.created": { $gt: 1512054095781 }}).hint( "INDEX1" )` ... filtr za použití "větší než", vynucuje hledání pomocí indexu INDEX1  
 db.COLLECTION.updateMany({}, {$set: {pozdrav: "Ahoj"}}) ... nastaví na všech záznamech vlastnost pozdrav na Ahoj  
 db.COLLECTION.update({}, {$set: {pozdrav: "Ahoj"}}) ... nastaví na prvnímu záznamu vlastnost pozdrav na Ahoj  
-db.COLLECTION.update({_id: "127893142751892"},{$set: {pozdrav: "Ahoj"}}) ... uprava záznamu s _id=127893142751892  
-`db.COLLECTION.drop()` ... smaze collection  
+db.COLLECTION.update({_id: "127893142751892"},{$set: {pozdrav: "Ahoj"}}) ... úprava záznamu s _id=127893142751892  
+`db.COLLECTION.drop()` ... smaže collection
 `db.collection.createIndex({ "userId": 1 }, { unique: true, name: "mujIndex"})` ... vytvoří index setříděný podle userId, unikátní záznamy, index se bude jmenovat mujIndex  
 `db.COLLECTION.getIndexes()` ... seznam indexu pro tabulku COLLECTION  
 `db.COLLECTION.hideIndex("INDEX")` ... skryje index - nebude se používat  
 `db.COLLECTION.unhideIndex("INDEX")` ... znovu aktivuje index  
 `db.COLLECTION.dropIndex("INDEX")` ... smaze index INDEX v tabulce COLLECTION  
+
+```sql
 db.post.insert([
    {
       title: 'MongoDB Overview',
@@ -79,15 +79,14 @@ db.post.insert([
          }
       ]
    }
-])  
+])
+```
 
 ## Bezpecnost
 
-'db.getUsers()' ... seznam uzivatelu  
-db.createUser({user: "reportsUser", pwd: "abcdefgh", roles: [
-       { role: "read", db: "reporting" },
-       { role: "readWrite", db: "accounts" ]}) ... vytvori uzivatele  
-'db.dropUser("reportsUser")' ... smaze uzivatele  
+`db.getUsers()` ... seznam uzivatelu  
+`db.createUser({user: "reportsUser", pwd: "abcdefgh", roles: [{ role: "read", db: "reporting" },{ role: "readWrite", db: "accounts" ]})` ... vytvori uzivatele  
+`db.dropUser("reportsUser")` ... smaze uzivatele  
 
 ## Backup
 
