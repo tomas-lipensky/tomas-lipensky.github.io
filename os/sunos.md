@@ -2,17 +2,17 @@
 title: sunos
 ---
 
-## Interni odkazy
+## Interní odkazy
 
-[Sprava systemu - uzivatele, balicky, jadro, logy...](sol-manage)  
-[Souborove systemy a data](sol-fs)  
+[Správa systému – uživatele, balíčky, jádro, logy...](sol-manage)  
+[Souborové systémy a data](sol-fs)  
 [clustering](sol-cluster)  
-[ostatni prikazy](sol-prikazy)  
-[Sitove veci](sol-net)  
+[ostatní příkazy](sol-prikazy)  
+[Síťové věci](sol-net)  
 [Tisk](sol-print)  
-[Sluzby](sol-services)  
+[Služby](sol-services)  
 
-## Externi odkazy
+## Externí odkazy
 
 [rootvg.net](http://archive.rootvg.net/)  
-crossbow project - virtualizace
+crossbow project – virtualizace

@@ -4,20 +4,21 @@ title: lin-konfigurace
 
 ## Ubuntu
 
-[Ubuntu](Ubuntu) - apt remove example-content #… odebere zbytecny balik - pisnicka a video
+[Ubuntu](Ubuntu) - apt remove example-content #… odebere zbytečný balíček - písničku a video
 
-LVM sifrovane na urovni PV nebo [LV](https://petrnosek.cz/lvm-a-sifrovani-dat-na-hdd-pomoci-dm-crypt-luks/)? LV, protoze si muzeme vybrat, jake LV nesifrovat a ktere sifrovat. Lepe se prenasi mezi PV, bezpecnejsi, chranene proti prenosu na nechranene PV  
+LVM šifrované na úrovni PV nebo [LV](https://petrnosek.cz/lvm-a-sifrovani-dat-na-hdd-pomoci-dm-crypt-luks/)? LV, protože si můžeme vybrat, jaké LV nešifrovat a které šifrovat. Lépe se přenášejí mezi PV, bezpečnější, chráněné proti přenosu na nechráněné PV  
 
-root LV - sifrovat ci nesifrovat? Sifrovat = chrani proti nabootovani z docasneho media a podstrceni uzivatele se sudo pravy, ktery pri behu rozsifrovaneho disku pristoupi na pocitac i proti jinym zmenam konfigurace  
-## Pravidelne cisteni Snap balicku
+root LV - šifrovat či nešifrovat? Šifrovat = chrání proti nabootování z dočasného media a podstrčení uživatele se sudo právy, který při běhu rozšifrovaného disku přistoupí na počítač i proti jiným změnám konfigurace  
+
+## Pravidelné čištění Snap balíčků
 
 `snap list | grep disabled`  
-`snap remove &&--revision=45 nazev_balicku`  
+`snap remove &&--revision=45 název_balíčku`  
 
-## update balicku
+## update balíčků
 
-Update muze zpusobit nefunkcnost, lepe provadet update kontrolovanou cestou (1x tydne/14 dni/mesic/pri problemech)  
+Update může způsobit nefunkčnost, lépe provádět update kontrolovanou cestou (1x týdně/14 dní/měsíc/při problémech)  
 
-## bezpecnost
+## bezpečnost
 
-## Historie, autid
+## Historie, audit

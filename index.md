@@ -8,7 +8,7 @@ Na stránkách se nachází především stručný průřez mými znalostmi a zk
 
 ## Sítě a operační systémy
 
-[OS](os/index): [AIX](os/aix), [Linux](os/linux), [bsd](os/bsd), [hpux](os/hpux), [Solaris/SunOS](os/sunos), [Unix obecně](os/unix), [MacOS](os/macos), [Windows](os/Windows)/[PowerShell](os/powershell)  
+[OS](os/index): [AIX](os/aix), [Linux](os/linux), [bsd](os/bsd), [hpux](os/hpux), [Solaris/SunOS](os/sunos), [Unix obecně](os/unix), [MacOS](os/macos), [Windows](os/Windows)/[PowerShell](os/win-ps)  
 [Sítě](net/networking): [DNS](net/dns), [Cisco](net/Cisco), [OpenWRT](net/OpenWRT), [F5 Big-IP – WAF](net/f5), [mitmproxy](net/mitmproxy), pfSense – open-source bezpečnostní řešení  
 Operační systémy pro telefony: [Android](os/android)  
 

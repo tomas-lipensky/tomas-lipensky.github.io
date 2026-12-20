@@ -2,18 +2,19 @@
 title: linux
 ---
 
-## Linuxove distribuce
+## Linuxové distribuce
 
-[Seznam Linux distribuci na Wikipedii](https://cs.wikipedia.org/wiki/Seznam_distribuc%C3%AD_Linuxu)
-. "Live" Linux (OS na vyndavacim mediu "CD/DVD/USB", nepotrebuje harddisk) existuje pro vsechny zname distribuce, nektere jsou vytovorene pouze pro tento ucel..
+[Seznam Linux distribucí na Wikipedii](https://cs.wikipedia.org/wiki/Seznam_distribuc%C3%AD_Linuxu)
 
-[Best practice nastaveni](lin-konfigurace)  
-[Linux pracovni stanice](lin-workstation)  
+„Live" Linux (OS na vyjímacím médiu „CD/DVD/USB", nepotřebuje pevný disk) existuje pro všechny známé distribuce, některé jsou vytvořeny pouze pro tento účel.
 
-## Unixové príkazy
+[Best practice nastavení](lin-konfigurace)  
+[Linux pracovní stanice](lin-workstation)  
 
-[unixové príkazy](unix-commands)  
-[Sluzby](daemons)  
+## Unixové příkazy
+
+[unixové příkazy](unix-commands)  
+[Služby](daemons)  
 [emacs](emacs)  
 [VI](vi)  
 [C](clib)  
@@ -22,17 +23,17 @@ title: linux
 [bash](bash)  
 [nc](nc) ... netcat, ncat  
 
-## Linuxové príkazy
+## Linuxové příkazy
 
 [Správa systému](lin-manage)  
 [Souborové systémy, LVM, ...](lin-fs)  
-[Sít](lin-net)  
-[Sluzby](lin-services)  
+[Síť](lin-net)  
+[Služby](lin-services)  
 [X server](lin-xserver)  
-[Virtuální pocitace, kontejnery, emlulace OS](lin-vpars)  
-[Nezarazené príkazy](lin-commands)  
+[Virtuální počítače, kontejnery, emulace OS](lin-vpars)  
+[Nezařazené příkazy](lin-commands)  
 [Cluster](lin-cluster)  
-[Media](lin-media) - zvuk, video, obrazky, scanner, kamera  
+[Média](lin-media) – zvuk, video, obrázky, skener, kamera  
 [manpage](manpage)  
 [lin-pilotage.spec](lin-pilotage.spec)  
 [etc-asoundrc](etc-asoundrc)  
@@ -56,10 +57,10 @@ title: linux
 [InformIT](http://www.informit.com/)  
 [Linux by examples](http://linux.byexamples.com/)  
 [linuxjournal.com/](http://www.linuxjournal.com/)  
-[www.linux.cz](http://www.linux.cz) - cesky linuxovy portal  
+[www.linux.cz](http://www.linux.cz) – český linuxový portál  
 [docs.linux.cz](http://docs.linux.cz)  
-[www.linux.cz/noviny](http://www.linux.cz/noviny)   - Linuxové noviny  
-[www.cpress.cz/knihy/linux](http://www.cpress.cz/knihy/linux) - Dokumentace k linuxu /tlusta kniha -> pdf/  
+[www.linux.cz/noviny](http://www.linux.cz/noviny) – Linuxové noviny  
+[www.cpress.cz/knihy/linux](http://www.cpress.cz/knihy/linux) – Dokumentace k Linuxu (tlusté knihy → PDF)  
 [Linux clanky - linux.tosovsky.info](http://linux.tosovsky.info/)  
 [Red Hat dokumentace](http://www.redhat.com/docs/manuals/)  
 [http://www.troubleshooters.com/linux/](http://www.troubleshooters.com/linux/)  

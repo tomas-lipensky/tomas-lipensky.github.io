@@ -166,170 +166,170 @@ wget http://www.seznam.cz ... stáhne html stránku do souboru
 `curl -u username: --key ~/.ssh/id_dsa --pubkey ~/.ssh/id_dsa.pub scp://shell.example.com/~/personal.txt` ... stáhne soubor přes ssh  
 `curl --cert cert.pfx --cert-type P12 -v https://server/` ... použije vlastní TLS klíč ke spojení, když se používá mTLS  
 `curl --cert cert.crt --key cert.key -v https://server/` ... použije vlastní TLS klíč ke spojení, když se používá mTLS, akorát v PEM formátu  
-`curl --ftp-ssl ftp://files.are.secure.com/secrets.txt` ... stahovani pres sftp  
-`curl -u user:passwd -x my-proxy:888 http://www.get.this/` ... stahovani pres proxy  
-`curl -o aaa.html http://mypage.org/bbb.html` ... ukozi stranku do souboru aaa.html
-`curl -O http://www.seznam.cz` ... stahne stranku do souboru  
-`curl -T - http://www.upload.com/myfile` ... nahraje standartni vstup na stranku (Musti tam byt "PUT" znacka)  
-`curl -d "name=Rafael%20Sagula&phone=3320780" http://www.where.com/guest.cgi` ... Posle metodou POST data  
-`curl -X POST -H "Content-Type: application/json" -d {name=a; password=b}` ... posilani JSONu  
-`curl -F "file=@cooltext.txt" -F "yourname=Daniel" -F "filedescription=Cool text file with cool text inside" http://www.post.com/postit.cgi` ... odesle soubor a vyplni pole na strance  
-`curl -A 'Mozilla/3.0 (Win95; I)' http://www.nationsbank.com/` ... tvari se jako mozilla  
-`curl --verbose --header 'Host: www.example.com' 'http://10.1.1.36:8000/the_url_to_test'` … Pouziti virtualni domeny na IP adrese  
-`curl -w "$i: %{time_total} %{http_code} %{size_download} %{url_effective}\n" -o "/dev/null" -s http://address.cz/test.html` ... vypis custom informaci k requestu (cas odezvy, http kod, velikost) - dobre pro performance testy  
+`curl --ftp-ssl ftp://files.are.secure.com/secrets.txt` ... stahování přes sftp  
+`curl -u user:passwd -x my-proxy:888 http://www.get.this/` ... stahování přes proxy  
+`curl -o aaa.html http://mypage.org/bbb.html` ... uložit stránku do souboru aaa.html
+`curl -O http://www.seznam.cz` ... stáhne stránku do souboru  
+`curl -T - http://www.upload.com/myfile` ... nahraje standardní vstup na stránku (Musí tam být "PUT" značka)  
+`curl -d "name=Rafael%20Sagula&phone=3320780" http://www.where.com/guest.cgi` ... Pošle metodou POST data  
+`curl -X POST -H "Content-Type: application/json" -d {name=a; password=b}` ... posílání JSONu  
+`curl -F "file=@cooltext.txt" -F "yourname=Daniel" -F "filedescription=Cool text file with cool text inside" http://www.post.com/postit.cgi` ... odešle soubor a vyplní pole na stránce  
+`curl -A 'Mozilla/3.0 (Win95; I)' http://www.nationsbank.com/` ... tváří se jako mozilla  
+`curl --verbose --header 'Host: www.example.com' 'http://10.1.1.36:8000/the_url_to_test'` … Použití virtuální domény na IP adrese  
+`curl -w "$i: %{time_total} %{http_code} %{size_download} %{url_effective}\n" -o "/dev/null" -s http://address.cz/test.html` ... výpis custom informací k requestu (čas odezvy, http kód, velikost) – dobré pro performance testy  
 
-## vstup/vystup
+## vstup/výstup
 
-[awk](awk.html) ... programovatelny editor textu z stdin do stdout  
-`du -smx .[!.]* | awk '{if( $1 > 10){print $2}}` ... pokud prvni slovo je > 10, vypis drue slovo  
-`du -h . |awk '{if(index($1,"G") > 0){print $0}}'` ... vypise radky, kde prvni promenna s pismenem G je vetsi nez nula  
-`cat rc.tcpip | awk '{if ($2 ~ /xntpd/) sub(/^#/,"",$1)}1' > rc.tcpip` ... odkomentuje # xntmp  
-`{ rm rc.tcpip && awk '{if ($2 ~ /xntpd/) sub(/^#/,"",$1)}1' > rc.tcpip; } < rc.tcpip` ... to same  
-`cut` ... z kazdeho radku ukaze pouze urcite sloupce  
-`cut -c 1-8 aaa.txt`   ... napise prvnich 8 znaku z radku
-`cut -d ' ' -f 1,2,5`  ... Vypise 1., 2. a 5. pole odeelene mezerou
-`egrep` ... (enhanced grep) umi funkci OG  
-`fgrep` ... (fast grep) rychlejsi grep - vyhledava jen slova  
-[grep](http://www.techonthenet.com/unix/basic/grep.php) ... filtruje ze vstupu radky, ktere obsahuji nejaky text zadany [regularnimy](http://www.robelle.com/smugbook/regexpr.html) [vyrazy](http://www.panix.com/~elflord/unix/grep.html)  
-`grep -l "ABC" *.txt` ... zesnam všech textových souborů, které obsahují řetězec ABC  
-`head` ... prvnich 10 (nekolik) radku z vstupu  
-`printf` ... tisk formatovanych textu  
-`LEN=20 ; printf -v char  "%${LEN}s" ""; echo ${char// /-}` ... napise 20x pomlcku  
-`printf "%5sahoj"` ... 20xmezera + ahoj  
-`rew` ... vypise pozpatku, co se do nej posle  
+[awk](awk.html) ... programovatelný editor textu z stdin do stdout  
+`du -smx .[!.]* | awk '{if( $1 > 10){print $2}}` ... pokud první slovo je > 10, vypíše druhé slovo  
+`du -h . |awk '{if(index($1,"G") > 0){print $0}}'` ... vypíše řádky, kde první proměnná s písmenem G je větší než nula  
+`cat rc.tcpip | awk '{if ($2 ~ /xntpd/) sub(/^#/,"",$1)}1' > rc.tcpip` ... odkomentuje # xntpd  
+`{ rm rc.tcpip && awk '{if ($2 ~ /xntpd/) sub(/^#/,"",$1)}1' > rc.tcpip; } < rc.tcpip` ... totéž  
+`cut` ... z každého řádku ukáže pouze určité sloupce  
+`cut -c 1-8 aaa.txt`   ... napíše prvních 8 znaků z řádku
+`cut -d ' ' -f 1,2,5`  ... Vypíše 1., 2. a 5. pole oddělené mezerou
+`egrep` ... (enhanced grep) umí funkci RegExp  
+`fgrep` ... (fast grep) rychlejší grep – vyhledává jen slova  
+[grep](http://www.techonthenet.com/unix/basic/grep.php) ... filtruje ze vstupu řádky, které obsahují nějaký text zadaný [regulárními](http://www.robelle.com/smugbook/regexpr.html) [výrazy](http://www.panix.com/~elflord/unix/grep.html)  
+`grep -l "ABC" *.txt` ... seznam všech textových souborů, které obsahují řetězec ABC  
+`head` ... prvních 10 (několik) řádků ze vstupu  
+`printf` ... tisk formátovaných textů  
+`LEN=20 ; printf -v char  "%${LEN}s" ""; echo ${char// /-}` ... napíše 20x pomlčku  
+`printf "%5sahoj"` ... 20x mezera + ahoj  
+`rew` ... vypíše pozpátku, co se do něj pošle  
 [sed](http://4bcad.com/doc/notes/sed) ... (stream editor) edituje tok textu  
-`sed -e 'rozsah1PRIKAZ1;rozsah2PRIKAZ2'` ... provede posloupnost prikazu na posloupnosti rozsahu  
-`sed -ne '/TOM!/s/kde je TOM? /;1,5p'` ... na radcich, kde neni retezec TOM, napis na zacatek "kde je TOM", vytiskni jen prvich 5 radku  
-`sed 's:$:\r:' -i soubor` ... prevede unixovy soubor na dosovy  
-`sed 's/\s\{2,\}/ /g;s/^ //g;' -i soubor` ... Provede 2 substituce - smaze vicenasobne bile znaky a mezery na zacatku radku  
-`sed '/^$/d'` ... smaze prazdne radky  
-`sed -i '/Windows/d' /tmp/data.txt` ... Smaze radky se slovem Windows primo v souboru data.txt  
-`sed '/WORD1/,/WORD2/d'` ... smaze vsechny radky mezi slovem WORD1 a WORD2 vcetne techto 2 radku  
-`sed -n 22p` ... vypise 22. radek  
-`sed '1iaaa' soubor` ... vlozi radek pred prvni radek a napise text aaa  
-`sed '/^{/,/^}/!d'` ... vytiskne vse mezi prvni slozenou a posledni slozenou zavorkou (pred a po smaze) - Vyselektuje JSON  
-`sort` ... tridi radky ve vypisu  
-`sort -k 3` ... pridi podle tretiho slova  
-`sort -t : -k 2 -n` ... numericky tridi podle druheho slova oddeleneho znakem :  
-`string /etc/fstab` ... ukaze soubor /etc/fstab, netisknutelne znaky neukaze  
-`tail (-f)` ... poslednich 10 (+- nekolik) radku z vstupu (pernamentne)  
-`tee` ... sandartni vstup vstup posle na st. vystup i do souboru  
-`tr` ... prevede/smaze nektere znaky  
-`tr '[A-Z]' '[a-z]'` ... prevede velka pismena na mala  
-`tr ";" "\n"` ... zameni strednik za novy radek  
-`tr -d '\r' &gt; input.file &lt; output.file` ... prevede dosovy textovy soubor na unixovy  
-`uniq` ... maze duplicitni radky  
-`wc` ... pocita radky, slova
-`ls >/tmp/ls 2> &1` ... vystup, i vystup chyb jde do /tmp/ls  
-`script -c bash vystup.txt` ... presmeruje veskery vystup i do souboru. -t jsou casove znamky  
+`sed -e 'rozsah1PRIKAZ1;rozsah2PRIKAZ2'` ... provede posloupnost příkazů na posloupnosti rozsahů  
+`sed -ne '/TOM!/s/kde je TOM? /;1,5p'` ... na řádcích, kde není řetězec TOM, napis na začátek "kde je TOM", vytiskni jen prvních 5 řádků  
+`sed 's:$:\r:' -i soubor` ... převede unixový soubor na dosový  
+`sed 's/\s\{2,\}/ /g;s/^ //g;' -i soubor` ... Provede 2 substituce – smaže vícenásobné bílé znaky a mezery na začátku řádku  
+`sed '/^$/d'` ... smaže prázdné řádky  
+`sed -i '/Windows/d' /tmp/data.txt` ... Smaže řádky se slovem Windows přímo v souboru data.txt  
+`sed '/WORD1/,/WORD2/d'` ... smaže všechny řádky mezi slovem WORD1 a WORD2 včetně těchto 2 řádků  
+`sed -n 22p` ... vypíše 22. řádek  
+`sed '1iaaa' soubor` ... vloží řádek před první řádek a napíše text aaa  
+`sed '/^{/,/^}/!d'` ... vytiskne vše mezi první složenou a poslední složenou závorkou (před a po smaže) – Vyselektuje JSON  
+`sort` ... třídí řádky ve výpisu  
+`sort -k 3` ... třídí podle třetího slova  
+`sort -t : -k 2 -n` ... numericky třídí podle druhého slova odděleného znakem :  
+`string /etc/fstab` ... ukáže soubor /etc/fstab, netisknutelné znaky neukáže  
+`tail (-f)` ... posledních 10 (± několik) řádků ze vstupu (permanentně)  
+`tee` ... standardní vstup vstup pošle na st. výstup i do souboru  
+`tr` ... převede/smaže některé znaky  
+`tr '[A-Z]' '[a-z]'` ... převede velká písmena na malá  
+`tr ";" "\n"` ... zamění středník za nový řádek  
+`tr -d '\r' &gt; input.file &lt; output.file` ... převede dosový textový soubor na unixový  
+`uniq` ... maže duplicitní řádky  
+`wc` ... počítá řádky, slova
+`ls >/tmp/ls 2> &1` ... výstup, i výstup chyb jde do /tmp/ls  
+`script -c bash vystup.txt` ... přesměruje veškerý výstup i do souboru. -t jsou časové značky  
 
 ## shell
 
-`alias l='ls -l'` ... prezdivka l je misto ls -l  
-`echo $$ $_ $(date + &quot;%m&quot;)` ... napise PID procesu, posledni prikaz(vystup) a minutu  
-`echo $(( 10+10 ))` ... soucet 10+10  
-`echo ${AAA}` ... vypise promennou AAA  
-`M=aa;aa=5;eval echo \${$M}` ... vyhodnoceni promenne odkazujici na promennou  
-`typeset l AAA`... zmeni pismena v promenne AAA na mala  
-`echo ${#AAA}` ... vypise delku promenne AAA  
-`echo $0 $# $*` ... napise jmeno aplikace, pocet parametru, vsechny parametry  
-`echo $? $! $1` ... napise posledni exit hodnotu, pid posledni bg aplikace, prvni argument  
-`(sleep 6000) & sleep 2 ; kill $!` ... timeout pro prikaz - ukonci prikaz po 2 sekundach, pokud se nedokonci  
-echo [${num:5:7}](http://www.softpanorama.org/Scripting/Shellorama/Reference/string_operations_in_shell.shtml) ... vypise 5 az 7 znak z promenne $num  
-`${promenna/CO/ZACO}` ... zameni prvni retezec CO za ZACO  
-`${promenna//CO/ZACO}` .. zameni vsechny retezce CO za ZACO  
-`B=1;A=B;C=${!A}` ... neprimy odkaz. Udela jakoby C=$($A) (to same co eval C=\$$A)  
-`aaa="ahoj"; echo $aaa; echo ${aaa}` ... prirazeni a vypis promenne  
-`pole[0]="cau"; echo ${pole[0]}` ... definovani prvku pole, vypis  
-`set A X 1 2 3 d e f` ... nadefinuje pole X skladajici se z prvku 1 2 3 d e f  
-`set +A X a b c` ... prepise prvni 3 prvky pole X na a b c  
-`unset X` ... zrusi pole  
+`alias l='ls -l'` ... přezdívka l je místo ls -l
+`echo $$ $_ $(date + &quot;%m&quot;)` ... napíše PID procesu, poslední příkaz(výstup) a minutu  
+`echo $(( 10+10 ))` ... součet 10+10  
+`echo ${AAA}` ... vypíše proměnnou AAA  
+`M=aa;aa=5;eval echo \${$M}` ... vyhodnocení proměnné odkazující na proměnnou  
+`typeset l AAA`... změní písmena v proměnné AAA na malá
+`echo ${#AAA}` ... vypíše délku proměnné AAA  
+`echo $0 $# $*` ... napíše jméno aplikace, počet parametrů, všechny parametry  
+`echo $? $! $1` ... napíše poslední exit hodnotu, pid poslední bg aplikace, první argument  
+`(sleep 6000) & sleep 2 ; kill $!` ... timeout pro příkaz – ukončí příkaz po 2 sekundách, pokud se nedokončí  
+echo [${num:5:7}](http://www.softpanorama.org/Scripting/Shellorama/Reference/string_operations_in_shell.shtml) ... vypíše 5 až 7 znaků z proměnné $num  
+`${promenna/CO/ZACO}` ... zamění první řetězec CO za ZACO  
+`${promenna//CO/ZACO}` ... zamění všechny řetězce CO za ZACO  
+`B=1;A=B;C=${!A}` ... nepřímý odkaz. Udělá jakoby C=$($A) (to samé co eval C=\$$A)  
+`aaa="ahoj"; echo $aaa; echo ${aaa}` ... přiřazení a výpis proměnné  
+`pole[0]="cau"; echo ${pole[0]}` ... definování prvku pole, výpis  
+`set A X 1 2 3 d e f` ... nadefinuje pole X skládající se z prvků 1 2 3 d e f
+`set +A X a b c` ... přepíše prvních 3 prvky pole X na a b c
+`unset X` ... zruší pole  
 `typeset X[0]="1" X[1]="2" X[2]="a"` ... dalsi definice pole X  
-`typeset -u X` ... prevede vsechny prvky z pole X do velkych pismen  
-`typeset -L2 X` ... vsechny prvky orizne na 2 znaky  
-`typeset -A Y[A]=a Y[B]=b` ... definice asociativniho pole  
-`echo "${pole[*]), ${#arrname[*]}"` ... vypise vsechny prvky pole a jejich pocet, kornshel dovoluje max.4096 prvku  
+`typeset -u X` ... převede všechny prvky z pole X do velkých písmen  
+`typeset -L2 X` ... všechny prvky ořízneme na 2 znaky  
+`typeset -A Y[A]=a Y[B]=b` ... definice asociativního pole  
+`echo "${pole[*]), ${#arrname[*]}"` ... vypíše všechny prvky pole a jejich počet, kornshel dovoluje max.4096 prvků  
 `${array}`, `$array` ... prvek 0 z pole array  
 `${array[n]}` ... prvek n z pole array  
 `${array[n+2]}` ... prvek n+2 z pole  
 `${array[$i]}` ... prvek $i z pole  
-`${array[*]}`, `${array[@]}` ... Vsechny prvky z pole  
-`${#array[*]}`, `${#array[@]}` ... Pocet prvku v poli  
-`${#array[n]}` ... Delka prvku n z pole array  
-`${!array[*]}`, `${!array[@]}` ... vsechny indexy inicializovanych prvku pole  
-`${!array[*]:n:x}` ... x prvku pole pocinaje prvkem n  
-`${!array[@]:n}` ... Vsechny prvky z pole zacinaje prvkem n  
-`echo ${aaa:-"ahoj"}` ... vypise promennou aaa pokud existuje, pokud ne tak "ahoj"  
+`${array[*]}`, `${array[@]}` ... Všechny prvky z pole  
+`${#array[*]}`, `${#array[@]}` ... Počet prvků v poli  
+`${#array[n]}` ... Délka prvku n z pole array  
+`${!array[*]}`, `${!array[@]}` ... všechny indexy inicializovaných prvků pole  
+`${!array[*]:n:x}` ... x prvků pole počínaje prvkem n  
+`${!array[@]:n}` ... Všechny prvky z pole začínaje prvkem n  
+`echo ${aaa:-"ahoj"}` ... vypíše proměnnou aaa pokud existuje, pokud ne tak "ahoj"  
 `echo ${aaa:+"ahoj"}` ... vypise "ahoj", pokud promenna aaa existuje  
-`echo ${aaa:?"aaa not defined"}` ... vypise ahoj, nebo vyskoci s hlaskou "aaa not defined"  
-`echo ${aaa:="ahoj"}` ... vypise aaa, pokud existuje. Pokud ne, tak se aaa priradi ahoj a pak se vypise  
-`echo ${aaa:%.*}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od konce  
-`echo ${aaa:.*}` ... v promenne smaze nejvetsi mozny vyskyt regularniho vyrazu .* od konce  
-`echo ${aaa:#.*}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od zacatku  
-`echo ${aaa:bbb:##*:}` ... v promenne smaze nejmensi mozny vyskyt regularniho vyrazu .* od zaáatku (nechá jen :)  
-`IFS=":"; for i in "a:b:c"; do echo $i; done` ... nastavi oddelovac :  
-`${variable//pattern1/pattern2}` ... Nahradi vsechny vyskyty vyrazu pattern1 za pattern2 v promenne  
-`${variable/pattern1/pattern2}` ... Nahrani prvni vyskyt vyrazu pattern1 za pattern2 v promenne  
-`${variable/#pattern1/pattern2}` ... Nahradi prvni vyskyt  vyrazu pattern1 za pattern2 v promenne, jestlize promenna zacina vyrazem pattern1  
-`${variable/%pattern1/pattern2}` ... Nahradi posledni vyskyt  vyrazu pattern1 za pattern2 v promenne, jestlize promenna konci vyrazem pattern1  
-`${variable:start}` ... Vrati promennou zacinajicim na pozici start az do konce promenne  
-`${variable:start:length}` ... Vypise z promenne lenght znaku zacinajicich na pozici start  
-`env` ... zobrazi promenne prostredi  
+`echo ${aaa:?"aaa not defined"}` ... vypíše ahoj, nebo vyskočí s hláškou "aaa not defined"  
+`echo ${aaa:="ahoj"}` ... vypíše aaa, pokud existuje. Pokud ne, tak se aaa přiřadí ahoj a pak se vypíše  
+`echo ${aaa:%.*}` ... v proměnné smaže nejmenší možný výskyt regulárního výrazu .* od konce  
+`echo ${aaa:.*}` ... v proměnné smaže největší možný výskyt regulárního výrazu .* od konce  
+`echo ${aaa:#.*}` ... v proměnné smaže nejmenší možný výskyt regulárního výrazu .* od začátku  
+`echo ${aaa:bbb:##*:}` ... v proměnné smaže nejmenší možný výskyt regulárního výrazu .* od začátku (nechá jen :)  
+`IFS=":"; for i in "a:b:c"; do echo $i; done` ... nastaví oddělovač :  
+`${variable//pattern1/pattern2}` ... Nahradí všechny výskyty výrazu pattern1 za pattern2 v proměnné  
+`${variable/pattern1/pattern2}` ... Nahradí první výskyt výrazu pattern1 za pattern2 v proměnné  
+`${variable/#pattern1/pattern2}` ... Nahradí první výskyt  výrazu pattern1 za pattern2 v proměnné, jestliže proměnná začíná výrazem pattern1  
+`${variable/%pattern1/pattern2}` ... Nahradí poslední výskyt  výrazu pattern1 za pattern2 v proměnné, jestliže proměnná končí výrazem pattern1  
+`${variable:start}` ... Vrátí proměnnou začínající na pozici start až do konce proměnné  
+`${variable:start:length}` ... Vypíše z proměnné lenght znaků začínajících na pozici start  
+`env` ... zobrazí proměnné prostředí  
 `envsubst <vstup.txt >vystup.txt` ... vysubstituuje text $X a ${X} za hodnoty systémových proměnných  
-`export AAA` ... promennou AAA vyexportuje pro potomky  
-`exit 0` ... ukonci skript/shell s return codem 0  
+`export AAA` ... proměnnou AAA vyexportuje pro potomky  
+`exit 0` ... ukončí skript/shell s return codem 0  
 `fc` ... (fix command) prace s historii shellu  
 `fc -c` ... r ... posledni prikaz  
-`fc -l 1` ... seznam vsech prikazu od prvinho  
-`help` ... hapoveda k vestavenym prikazum  
-`history` ... vypis cele historie prikazu  
-`let "SOUCET = $AAA + 1"` ... Pricte k promenne AAA 1 a priradi vysledek promenne SOUCET  
-`logout` ... odhlaseni z shellu  
+`fc -l 1` ... seznam všech příkazů od prvního  
+`help` ... nápověda k vestavěným příkazům  
+`history` ... výpis celé historie příkazů  
+`let "SOUCET = $AAA + 1"` ... Přičte k proměnné AAA 1 a přiřadí výsledek proměnné SOUCET  
+`logout` ... odhlášení z shellu  
 `pwd` ... vypise aktualni adresar  
-`read` ... precte vstup ze standartniho vstupu  
-`while read line; do echo $line; done &lt; a.txt` ... cte soubor radek po radce  
-`while read line; do echo $line; done &lt; &lt;(ls)` ... cte vystup z prikazu radek po radku (bash)  
-`return 1` ... ukonci funkci a vrati RC=1  
-`shift` ... presune $n na $n-1  
-`set -o` ... zobrazi mod editace prikazove radky  
+`read` ... přečte vstup ze standardního vstupu  
+`while read line; do echo $line; done &lt; a.txt` ... čte soubor řádek po řádce  
+`while read line; do echo $line; done &lt; &lt;(ls)` ... čte výstup z příkazu řádek po řádku (bash)  
+`return 1` ... ukončí funkci a vrátí RC=1  
+`shift` ... přesune $n na $n-1  
+`set -o` ... zobrazí mód editace příkazové řádky  
 `set` ... vypise promenne  
-`shopt` ... zobrazuje nastaveni shelu  
-`sleep 2` ... shell pocka 2 sekundy  
-`test $a -eq 100` ... porovnavani a testovani promennych a souboru - vrat 0 pokud promenna a je rovan 100  
+`shopt` ... zobrazuje nastavení shellu  
+`sleep 2` ... shell počká 2 sekundy  
+`test $a -eq 100` ... porovnávání a testování proměnných a souborů – vrátí 0 pokud proměnná a je rovna 100  
 `[ $test = a@(123 ]( $test = a@(123 )` ... zavorky misto test  
 `[ $date =~ ^[0-9]{8}$ ](  $date =~ ^[0-9]{8}$ )` ... regularni byrazy  
 `timeout 60s wait 3000` ... timeout pro prikazy - ukonci po 60 sekundach pokud prikaz neskonci  
 `type sh` ... napise, jako jako co shell interpretuje sh  
 `ulimit` ... nastaveni a zobrazeni omezeni shellu  
-`unalias` ... zrusi prezdivku  
-`unset` ... zrusi promennou  
+`unalias` ... zruší přezdívku  
+`unset` ... zruší proměnnou  
 [promenne prostredi shellu](http://www.kingcomputerservices.com/unix_101/understanding_unix_shells_and_environment_variables_part_2.htm)  
-`xargs prg` ... Precte radky z stdin preda je jako argumenty programu prg  
-`ls | xargs -t -I {} mv {} {}.old` ... priklad :-)  
-[set -o emacs](http://www.unixwerk.de/unix/ksh_emacs.html) ... prepne ksh do emacs ovladani  
+`xargs prg` ... Přečte řádky z stdin předá je jako argumenty programu prg  
+`ls | xargs -t -I {} mv {} {}.old` ... příklad :-)  
+[set -o emacs](http://www.unixwerk.de/unix/ksh_emacs.html) ... přepne ksh do emacs ovládání  
 
-## programovani (podminky)
+## programování (podmínky)
 
-`cd a &amp;&amp; echo jsem v a` ... pokud se povede cd a, pak udelej druhy prikaz  
-`cd a || echo nejsem v a` ... pokud se nepovede cd a, pak udelej druhy prikaz  
+`cd a &amp;&amp; echo jsem v a` ... pokud se povede cd a, pak udělej druhý příkaz  
+`cd a || echo nejsem v a` ... pokud se nepovede cd a, pak udělej druhý příkaz  
 [test](http://wiki.bash-hackers.org/commands/classictest) ... otestovani podminky  
 `if x then y else z fi` ... pokud x, potom y, jinak z  
-`read x` ... nacte z klavesnice radek a priradi jej promenne x  
-`for x in y do z done` ... promenne x prirad postupne prvky z y a vzdy proved z  
-`while x; do y done` ... dokud je pravda x pak delej y  
-until [ podminka ]( podminka ); do prikaz; done ... delej, dokud nenastane podminka  
-`exit n` ... ukonci davku a vrati vystupni kod n  
+`read x` ... načte z klávesnice řádek a přiřadí jej proměnné x  
+`for x in y do z done` ... proměnné x přiřad postupně prvky z y a vždy proveď z  
+`while x; do y done` ... dokud je pravda x pak dělej y  
+until [ podminka ]( podminka ); do příkaz; done ... dělej, dokud nenastane podmínka  
+`exit n` ... ukončí dávku a vrátí výstupní kód n  
 `shift` ... posune argumenty doleva  
 `prikaz1 && prikaz2` ... pokud se provede prikaz1, pak vykonej prikaz2 a vrat nula, pokud vystup obou je 0  
 `prikaz1 || prikaz2` ... pokud se provede prikaz1, pak vykonej prikaz2 a vrat nula, pokud vystup aspon jednoho je 0  
-`continue` ... skoc na konec cyklu  
-`break` ... ukonci cyklus  
-`function aaa { }` ... definovani funkce  
-`aaa () {}` ... definovani funkce  
+`continue` ... skočí na konec cyklu  
+`break` ... ukončí cyklus  
+`function aaa { }` ... definování funkce  
+`aaa () {}` ... definování funkce  
 
 #### Parametry skriptu
 
-`getopts ":s:a:" PARAMETR` ... vrati parametr, se kterym byl volan prikaz (-XXX), kde povolene parametry jsou a a s
+`getopts ":s:a:" PARAMETR` ... vrátí parametr, se kterým byl volán příkaz (-XXX), kde povolené parametry jsou a a s
 
 ``` bash
 while getopts ":s:ab" PARAMETR; do
@@ -342,67 +342,67 @@ done
 shift $(($OPTIND - 1)) # pote prvni parametr skriptu bude prvni text bez minuska
 ```
 
-`$@` parametry v uvozovkach, oddelene mezerou  
-`$*` parametry oddelene mezerou  
-`$#` pocet parametru  
-`$0`, `$1`, ... nulty, prvni parametr  
+`$@` parametry v uvozovkách, oddělené mezerou  
+`$*` parametry oddělené mezerou  
+`$#` počet parametrů  
+`$0`, `$1`, ... nultý, první parametr  
 
-## samorozbalovaci skripty
+## samorozbalovací skripty
 
-clanek [Bash Self-Extracting Script](http://www.linuxjournal.com/node/1005818) na Linuxjournal  
-[Jak rozbalit soubor ze samorozbalovaciho skriptu](http://stackoverflow.com/questions/20758981/self-extracting-script-in-sh-shell)  
+článek [Bash Self-Extracting Script](http://www.linuxjournal.com/node/1005818) na Linuxjournal  
+[Jak rozbalit soubor ze samorozbalovacího skriptu](http://stackoverflow.com/questions/20758981/self-extracting-script-in-sh-shell)  
 
-## kodovani, kryptovani, komprese
+## kódování, kryptování, komprese
 
 `echo -n 'Ahoj' | base64` ... enkryptuje text do base64  
 `echo -n c2NvdHRsaW51eC5jb20gcm9ja3MK | base64 -d` ... dekryptuje base64 text  
-`compress` ... komprese a rozbaleni .Z souboru  
-`gzip` ... komprese a rozbaleni .gz souboru  
-`gpg` ... gpg kryptovani  
+`compress` ... komprese a rozbalení .Z souboru  
+`gzip` ... komprese a rozbalení .gz souboru  
+`gpg` ... gpg kryptování  
 `openssl`  
 
-## ostatni
+## ostatní
 
-`basename /a/b/c` ... vrati jmeno souboru, tedy c  
-`dirname /a/b/c` ... vraátí cestu, tedy /a/b  
-`expr 1 + 2` ... vypocita 1 + 1  
-`$(( 1 + 2 ))` ... to same  
-`let 1 + $cislo` ... to same
-`bc` ... kalkulacka  
-`$result=$(print "n=1;for(i=1;i<8;i++)n=i*n;n"|bc)` ... vypocita 8 faktorial  
+`basename /a/b/c` ... vrátí jméno souboru, tedy c  
+`dirname /a/b/c` ... vrátí cestu, tedy /a/b  
+`expr 1 + 2` ... vypočítá 1 + 1  
+`$(( 1 + 2 ))` ... to samé  
+`let 1 + $cislo` ... to samé
+`bc` ... kalkulačka  
+`$result=$(print "n=1;for(i=1;i<8;i++)n=i*n;n"|bc)` ... vypočítá 8 faktoriál  
 `man`  
 `info`  
-`telinit n` ... prepne runlevel na cislo n  
-`telinit -q` ... ukonci init, napr. pro odzkouseni syntaxe  
-`shutdown` ... vypnuti, restartovani, upozorneni na vypnuti  
-`uptime` ... Ukaze, jak dlouhu system bezi od minuleho vypnuti/restartu  
-`who -r` ... ukaze momentalni runlevel  
-`hostname` ... jmeno pocitace  
-`hostname aaa` ... zmeni jmeno pocitace na aaa  
-`host aaa` ... prevede aaa na numerickou adresu a opacne  
+`telinit n` ... přepne runlevel na číslo n  
+`telinit -q` ... ukončí init, např. pro ozkoušení syntaxe  
+`shutdown` ... vypnutí, restartování, upozornění na vypnutí  
+`uptime` ... Ukáže, jak dlouho systém běží od minulého vypnutí/restartu  
+`who -r` ... ukáže momentální runlevel  
+`hostname` ... jméno počítače  
+`hostname aaa` ... změní jméno počítače na aaa  
+`host aaa` ... převede aaa na numerickou adresu a opačně  
 `nolookup www.seznam.cz`  
 `dig www.seznam.cz`  
 `lpc` ... Check and control the printer  
-`lpq` ... ukaze obsah tiskove fronty  
-`lprm` ... maze z tiskove frony  
-`logger -ip auth.notice -t sshd "Alois se pripojil a provadi $SSH_ORIGINAL_COMMAND"` ... zapise "Alois se pripojil a provadi prikaz" do logu udalosti ve /var/log/*  
-`rup` ... ukaze, jak dlouho bezi pocitace na siti  
-`uname` ... informace o systemu a jadru  
+`lpq` ... ukáže obsah tiskové fronty  
+`lprm` ... maže z tiskové fronty  
+`logger -ip auth.notice -t sshd "Alois se připojil a provádí $SSH_ORIGINAL_COMMAND"` ... zapíše "Alois se připojil a provádí příkaz" do logu událostí ve /var/log/*  
+`rup` ... ukáže, jak dlouho běží počítače na síti  
+`uname` ... informace o systému a jádru  
 `cat /etc/issue` ... informace o OS  
-`watch -n 60 ls` ... spusti ls kazdych 60 sekund  
+`watch -n 60 ls` ... spustí ls každých 60 sekund  
 
-`ftpwho` ... kdo je pripojeny na ftp  
+`ftpwho` ... kdo je připojený na ftp  
 
 ## Konverze
 
-`catdoc` ... prevod MS Word .doc do txt a tex  
+`catdoc` ... převod MS Word .doc do txt a tex  
 
-## sitove nastroje
+## síťové nástroje
 
 [nc](http://www.g-loaded.eu/2006/11/06/netcat-a-couple-of-useful-examples/) ... netcat  
-`nc -vz  -w3 -n 129.39.133.239 9497` ... otestuje, zda je na adrese 129.39.133.239 otevreny port 9495, timeou 3 sec  
-`nc -l 3333` ... posloucha na portu 3333  
-`nc 1.2.3.4 3333` ... posila na port 3333  
+`nc -vz  -w3 -n 129.39.133.239 9497` ... otestuje, zda je na adrese 129.39.133.239 otevřený port 9495, timeout 3 sec  
+`nc -l 3333` ... poslouchá na portu 3333  
+`nc 1.2.3.4 3333` ... posílá na port 3333  
 
 #### Transfering files
 
@@ -411,14 +411,14 @@ cat backup.iso | nc -l 3333
 nc 192.168.0.1 3333 > backup.iso  
 ```
 
-#### Transfering - pkazuje progress
+#### Transfering – ukazuje progress
 
 ``` bash
 cat backup.iso | pv -b | nc -l 3333  
 nc 192.168.0.1 3333 | pv -b > backup.iso
 ```
 
-#### Zalohovani
+#### Zálohování
 
 ``` bash
 dd if=/dev/hdb5 | gzip -9 | nc -l 3333  
@@ -427,7 +427,7 @@ tar -czf - /etc/ | nc -l 3333
 nc 192.168.0.1 3333 | pv -b > mybackup.tar.gz  
 ```
 
-#### Bezpecnost
+#### Bezpečnost
 
 cat backup.iso | nc -l 3333  
 ssh -f -L 23333:127.0.0.1:3333 me@192.168.0.1 sleep 10;  
@@ -435,21 +435,21 @@ nc 127.0.0.1 23333 | pv -b > backup.iso
 
 `nc abc.cz 22 ` ... jako telnet  
 `nc -z 192.168.0.1 80-90` #... Port scanner  
-`nc -l -p 12345 -e /bin/bash`  #... Presmerovani shellu na port  
-`nc -l -p 12345 | nc tomas.lipensky.cz 80 | nc -l 123456`  #... nc jako proxy - port worwarder  
-`nc -X 4 -x 129.39.133.102:1080 192.168.13.44 22` #... Otevre tunel pres proxy  
+`nc -l -p 12345 -e /bin/bash`  #... Přesměrování shellu na port  
+`nc -l -p 12345 | nc tomas.lipensky.cz 80 | nc -l 123456`  #... nc jako proxy – port forwarder  
+`nc -X 4 -x 129.39.133.102:1080 192.168.13.44 22` #... Otevře tunel přes proxy  
 
-`ssh-keygen -t rsa -b 2048 -f ~/.ssh/id_muj` ... vyganeruje RSA klic pro SSH  
-`ssh-keygen -lf ~/.ssh/id_muj.pub` ... ukaze fingerprint klice - ukazuje se pri veborse loging v auth.log  
-`ssh-keygen -R SERVERNAME` ... smaže s known_hosts  
-`ssh-agent bash` ... spust bash s ssh-agentem, ktery umi nahrat do pameti hesla ke klicum  
-`ssh-add ~/.ssh/id_muj` ... po zadani hesla umozni pouzivat certifikat bez hesla  
-`ssh-add -l` ... vylistuje klice v pameti  
-`ssh-add -L` ... ukaze verejny klic ke klicum v pameti  
-[Nastaveni sftp a logovani sftp udalosti](http://www.the-art-of-web.com/system/sftp-logging-chroot/)  
-[/etc/sshd/sshd_config](http://linux.die.net/man/5/sshd_config) ... nastaveni ssh daemona, uzitecne prikazy = LogLevel, ForceCommand, Match User aaa pravidla,  
-`~/.ssh/authorized_keys` ... nastaveni klicu, pred klicem muze byt omezeni, jako treba command="/`bin/ls", from="192.*.*.*", environment="REMOTEUSER=jrhacker"` ...  
-`ssh serverA "bash -s" &lt; ./skript.sh` ... spusti lokalni skript na vzdalenem pocitaci  
-`ssh -X server` ... povoli X11 forwarding, nastavi DISPALY a xauth. X11Forwarding musi byt povoleno v /etc/ssh/sshd_config. Pri sudo se musi pouzit xauth  
-xauth add $(xauth -f ~USER/.Xauthority list|tail -1) ... nastavi xauth pro forwardovani X11 packetu  
+`ssh-keygen -t rsa -b 2048 -f ~/.ssh/id_muj` ... vygeneruje RSA klíč pro SSH  
+`ssh-keygen -lf ~/.ssh/id_muj.pub` ... ukáže fingerprint klíče – ukazuje se při verbózním loginování v auth.log  
+`ssh-keygen -R SERVERNAME` ... smaže se known_hosts  
+`ssh-agent bash` ... spustí bash s ssh-agentem, který umí nahrát do paměti hesla ke klíčům  
+`ssh-add ~/.ssh/id_muj` ... po zadání hesla umožní používat certifikát bez hesla  
+`ssh-add -l` ... vylistuje klíče v paměti  
+`ssh-add -L` ... ukáže veřejný klíč ke klíčům v paměti  
+[Nastavení sftp a logování sftp událostí](http://www.the-art-of-web.com/system/sftp-logging-chroot/)  
+[/etc/sshd/sshd_config](http://linux.die.net/man/5/sshd_config) ... nastavení ssh daemona, užitečné příkazy = LogLevel, ForceCommand, Match User aaa pravidla,  
+`~/.ssh/authorized_keys` ... nastavení klíčů, před klíčem může být omezení, jako třeba command="/bin/ls", from="192.*.*.*", environment="REMOTEUSER=jrhacker"`  
+`ssh serverA "bash -s" &lt; ./skript.sh` ... spustí lokální skript na vzdáleném počítači  
+`ssh -X server` ... povolí X11 forwarding, nastaví DISPLAY a xauth. X11Forwarding musí být povoleno v /etc/ssh/sshd_config. Při sudo se musí použít xauth  
+xauth add $(xauth -f ~USER/.Xauthority list|tail -1) ... nastaví xauth pro forwardování X11 paketů  
 `autossh -X -L 5432:remote_DB_server:5432 -R 873:local_RSYNC_server:873 user@remote_ssh_server` ... jako ssh -L -R (socks proxy), ale obnovuje tunel po skončení sezení

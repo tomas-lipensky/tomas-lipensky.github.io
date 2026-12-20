@@ -68,7 +68,7 @@ title: Operační systémy
 * [Sprava systemu](bsd-manage.html)
 
 **[Windows](windows.html)**  
-* [.bat soubory](bat.html)
+* [.bat soubory](win-bat.html)
 * [Citrix klient](citrix.html)
 * [PowerShell](win-ps.html)
 * [.vbs soubory](../dev/vbs.html)

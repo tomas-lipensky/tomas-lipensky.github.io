@@ -1,91 +1,91 @@
 ---
-title: Sprava systemu - uzivatele, balicky, jadro, logy...
+title: Správa systému – uživatele, balíčky, jádro, logy...
 ---
 
-admintool ... manazer nastaveni systemu
-boot ... poradi bootovacich medii
-luxadm ... administrace diskovych poli
+admintool ... manažer nastavení systému  
+boot ... pořadí bootovacích médií  
+luxadm ... administrace diskových polí  
 luxadm -v display
 luxadm -v port
-dmesg ... zpravy z jadra
+dmesg ... zprávy z jádra  
 /usr/platform/`uname -i`/sbin/prtdiag -v ... informace o hardware
-modinfo ... informace o nactenych modulech v jadru
-modload ... nacte modul do jadra
-modunload ... odstrani modul z pameti v jadre
-prtconf ... ukaze nastaveni systemu
-psrinfo ... informace o procesoru
-sar ... (System acrivity report)
-showrev ... ukaze informace o OS
-top
-vmstat ... (virtual memory statistics)
-swap -l ... ukaze informace o swapu
-echo '$c' | adb -k /var/crash/`hostname`/vmunix.0 ... analyza system dumpu
-pstack core.2580 ... analyza dumpu
-[Explorer Data Collector](http://uk.sun.com/service/stb/index.jsp) ... sberac dat o systemu
+modinfo ... informace o načtených modulech v jádru  
+modload ... načte modul do jádra  
+modunload ... odstraní modul z paměti v jádře  
+prtconf ... ukáže nastavení systému  
+psrinfo ... informace o procesoru  
+sar ... (System activity report)  
+showrev ... ukáže informace o OS  
+top  
+vmstat ... (virtual memory statistics)  
+swap -l ... ukáže informace o swapu  
+echo '$c' | adb -k /var/crash/`hostname`/vmunix.0 ... analýza system dumpu  
+pstack core.2580 ... analýza dumpu  
+[Explorer Data Collector](http://uk.sun.com/service/stb/index.jsp) ... sběrač dat o systému  
 
-## Zarizeni
+## Zařízení
 
-admintool ... graficky manazer nastaveni systemu (uzivatele, tiskarny, hosts atd.)
+admintool ... grafický manažer nastavení systému (uživatele, tiskárny, hosts atd.)  
 iostat -ne ... statistika chub v tabulce
-iostat -En ... upovidana statistika I/O zarizeni
-prtvtoc /dev/rdsk/c0t1d0s0 ... informace o fyzickem disku - oddily, velikost atd.
-drvconfig ... vytvari zarizeni v /devices
-devfsadm ... udela vsechny prikazy: disks, tapes, atd.
-devlinks ... vytvori /dev/ zarizeni pro pseudo zarizeni a doplnkove zarizeni
-disks ... vytvori /dev/ zarizeni pro disky
-tapes ... vytvori /dev/ zarizeni pro paskove mechaniky
-ports ... vytvori /dev/ zarizeni pro seriove porty
-rem_drv ... odinstalovani ovladace zarizeni
-sysdef ... seznam nainstalovanych zarizeni
-/etc/minor_perm ... prava nove vytvarenych zarizeni
+iostat -En ... upovídaná statistika I/O zařízení  
+prtvtoc /dev/rdsk/c0t1d0s0 ... informace o fyzickém disku – oddíly, velikost atd.  
+drvconfig ... vytváří zařízení v /devices  
+devfsadm ... udělá všechny příkazy: disks, tapes, atd.  
+devlinks ... vytvoří /dev/ zařízení pro pseudo zařízení a doplňkové zařízení  
+disks ... vytvoří /dev/ zařízení pro disky  
+tapes ... vytvoří /dev/ zařízení pro páskové mechaniky  
+ports ... vytvoří /dev/ zařízení pro sériové porty  
+rem_drv ... odinstalování ovladače zařízení  
+sysdef ... seznam nainstalovaných zařízení  
+/etc/minor_perm ... práva nově vytvářených zařízení  
 
-## Balicky, programy, software
+## Balíčky, programy, software
 
-pkgadd ... pridani balicku
-pkgadd -d /patch nmap-4.76-sol9-intel-local ... nainstaluje balicek /patch/nmap-4.76-sol9-intel-local
-pkgadd -d . -s spool SMCnmap ... presune balicek SMCnmap z aktualniho adresare do /var/spool/pgk
-pkgchk ... otestuje nainstalovany balicek
-pkgchk -l -P /usr/bin/showrev ... napise, zda je nainstalovany tento soubor, pod jakym balickem atd.
-pkginfo ... vylistovani nainstalovanych balicku
-pkginfo -l ... vylistovani podrobnych informaci o nainstalovanych baliccich
-pkgparam ... informace o baliccich
-find /usr/package | pkgproto > Prototype ... vytvareni definice balicku pro pkgmk  
-pkgrm ... odebere balicek
-pkgtrans -s Product /var/tmp stream.pkg SUNWzlib SUNWftpr ... Prevede balicek, ktery je adresar, na stream balicek
-pkgmk ... vytvoreni balicku. [Postup na tvorbu balicku](http://www.ibiblio.org/pub/packages/solaris/sparc/html/creating.solaris.packages.html)  
-patchadd 114568-24 ... Nainstaluje patch 114568-24
-patchadd -p ... ukaze nainstalovane patche
-patchrm 114568-24 ... odinstaluje patch 114568-24
-showrev -p ... ukaze nainstalovane patche
-/var/sadm/install/contents ... vsechny nainstalovane balicky, soubory zmeny
-/var/sadm/patch ... seznam patchu
-/var/sadm/pkg ... seznam nainstalovanych balicku
-[sunsolve.sun.com](http://sunsolve.sun.com) ... patche pro Solaris
+pkgadd ... přidání balíčku  
+pkgadd -d /patch nmap-4.76-sol9-intel-local ... nainstaluje balíček /patch/nmap-4.76-sol9-intel-local  
+pkgadd -d . -s spool SMCnmap ... přesune balíček SMCnmap z aktuálního adresáře do /var/spool/pgk  
+pkgchk ... otestuje nainstalovaný balíček  
+pkgchk -l -P /usr/bin/showrev ... napíše, zda je nainstalovaný tento soubor, pod jakým balíčkem atd.  
+pkginfo ... vylistování nainstalovaných balíčků  
+pkginfo -l ... vylistování podrobných informací o nainstalovaných balíčcích  
+pkgparam ... informace o balíčcích  
+find /usr/package | pkgproto > Prototype ... vytváření definice balíčku pro pkgmk  
+pkgrm ... odebere balíček  
+pkgtrans -s Product /var/tmp stream.pkg SUNWzlib SUNWftpr ... Převede balíček, který je adresář, na stream balíček  
+pkgmk ... vytvoření balíčku. [Postup na tvorbu balíčku](http://www.ibiblio.org/pub/packages/solaris/sparc/html/creating.solaris.packages.html)  
+patchadd 114568-24 ... Nainstaluje patch 114568-24  
+patchadd -p ... ukáže nainstalované patche  
+patchrm 114568-24 ... odinstaluje patch 114568-24  
+showrev -p ... ukáže nainstalované patche  
+/var/sadm/install/contents ... všechny nainstalované balíčky, soubory změny  
+/var/sadm/patch ... seznam patchů  
+/var/sadm/pkg ... seznam nainstalovaných balíčků  
+[sunsolve.sun.com](http://sunsolve.sun.com) ... patche pro Solaris 
 
-## Uzivatele
+## Uživatele
 
-passwd -x -1 user ... nastavi maxage na -1 pro usivatele user
-useradd
-userdel
-usermod
-modprpw -k user ... vynuluje pocitadlo neuspesnych backupu
-listusers, logins
+`passwd -x -1 user` ... nastaví maxage na -1 pro uživatele user  
+`useradd`  
+`userdel`  
+`usermod` 
+`modprpw -k user` ... vynuluje počítadlo neúspěšných backupů 
+`listusers`, `logins`  
 /etc/passwd, /etc/shadow, /etc/group, /etc/pam.conf, /etc/skel/local.profile
 
 ## Procesy
 
-ptree ... ukaze strom procesu
-pfiles 232... ukaze ktere soubory ma otevrene proces 232
-pgreg tmp ... ukaze, ktere cislo procesu ma v nazvu tmp
-pldd 232 ... ukaze ktere knihovny uziva proces 232
-prun ... spusti job
-pstop ... zastavi job
-pwdx .. vypise aktualni cestu, ve ktere je proces
+`ptree` ... ukáže strom procesů
+`pfiles 232`... ukáže které soubory má otevřené proces 232
+`pgreg tmp` ... ukáže, které číslo procesu má v názvu tmp
+`pldd 232` ... ukáže které knihovny používá proces 232
+`prun` ... spustí job
+`pstop` ... zastaví job
+`pwdx` .. vypíše aktuální cestu, ve které je proces
 
-## Parametry jadra
+## Parametry jádra
 
 vi /etc/systemfile
-ndd ... vytvori bootovaci skript s parametry z predchoziho souboru
+ndd ... vytvoří bootovací skript s parametry z předchozího souboru
 
 [[http://uk.sun.com/download/index.jsp?cat=Operating%20Systems&tab=3&subcat=Solaris%20Operating%20Systems|
 SUN Software for download]]

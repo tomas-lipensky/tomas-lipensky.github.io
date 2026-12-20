@@ -1,10 +1,10 @@
 ---
-title: LINUX - Sluzby
+title: LINUX – Služby
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[Seznam a popis sluzeb ve Fedore 13](http://www.mjmwired.net/resources/mjm-services-f13.html)  
+[Seznam a popis služeb ve Fedore 13](http://www.mjmwired.net/resources/mjm-services-f13.html)  
 [cgconfig](http://docs.redhat.com/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Resource_Management_Guide/ch-Using_Control_Groups.html)  
 [dmks_autoinstaller](http://lists.us.dell.com/pipermail/dkms-devel/2003-September/000007.html)  
 
@@ -17,27 +17,27 @@ title: LINUX - Sluzby
 `service dhcpd start/stop/status/configtest`  
 `/etc/dhcpd.conf`  
 `/etc/sysconfig/dhcpd`  
-`/var/lib/dhcpd/dhcpd.leases` .. historie pridelenych adres  
+`/var/lib/dhcpd/dhcpd.leases` .. historie přidělených adres  
 
-## DNS - Domain Name Server - named - BIND
+## DNS – Domain Name Server – named – BIND
 
-[DNS](http://interperson.ic.cz/dns.php) -  BIND (berkley Internet Name Domain)
+[DNS](http://interperson.ic.cz/dns.php) – BIND (berkley Internet Name Domain)
 
 rpm -i bind system-config-bind  
-`iptables -t udp,tcp --dports 53,921,953` ... port pro preklad adres, pro lightwight resolving a pro ovladani Bindu pomoci rndc  
+`iptables -t udp,tcp --dports 53,921,953` ... port pro překlad adres, pro lightweight resolving a pro ovládání Bindu pomocí rndc  
 `service named start/stop/status/restart/reload`  
 `/etc/sysconfig/named`  
 `/etc/named.conf`  
 `/etc/rndc.conf`  
-`dig a.b.c` ... otestuje dotaz - podrobny vypis  
-`host a.c.v` ... dotaz na server uvedeny v /etc/resolv.conf  
+`dig a.b.c` ... otestuje dotaz – podrobný výpis  
+`host a.c.v` ... dotaz na server uvedený v /etc/resolv.conf  
 `nslookup a.b.c` ... dotaz na DNS server  
-`rndc-confgen > rndc.conf` ... generovani klice pro rnd  
-`rndc reload` ... povi Bindu, ze ma znovu nacist konfiguracni soubory  
+`rndc-confgen > rndc.conf` ... generování klíče pro rnd  
+`rndc reload` ... poví Bindu, že má znovu načíst konfigurační soubory  
 
 ## NTP - Network Time Protocol
 
-r`pm -i ntp ntpd`  
+`rpm -i ntp ntpd`  
 iptables -p udp --dport 123  
 service ntp start/stop/status  
 /etc/ntp.conf  
@@ -47,61 +47,61 @@ ntpq -c peer ... ukaze prehled synchronizace
 rdate tik.cesnet.cz ... zjisti rozdil casu  
 rdate -s tik.cesnet.cz ... provede zmenu  
 
-## loadbalancer - pulse
+## loadbalancer – pulse
 
-[service pulse start/stop](http://docs.redhat.com/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Load_Balancer_Administration/s1-lvs-block-diagram-VSA.html)  
+[service pulse start/stop](http://docs.redhat.com/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Load_Balancer_Administration/s1-lvs-block-diagram-VSA.html)
 
-## Apache2 - httpd
+## Apache2 – httpd
 
 service httpd|apache2 start/stop/status  
 /etc/httpd|apache2/conf/httpd.conf  
 /etc/httpd|apache2/conf.d  
-htpasswd -nb aaa bbb ... ukaze radek, jez je treba pro passwd soubor pro uzivatele aaa a heslo bbb pro .htaccess  
-htpasswd ~/htpasswd ccc ... zepta se na heslo pro uzivatele ccc a prida novy radek do ~/htpasswd  
-openssl genrsa -des3 -out server.key 1024 ... vytvori ssl key  
-openssl req -new -key server.key -out server.csr ... vytvori ssl csr  
-cp server.key server.key.org;openssl rsa -in server.key.org -out server.key ... odstrani passphrase  
-openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt ... vytvori ssl crt  
-openssl s_client -connect localhost:403 ... pripoji se na port 403 jako klient SSL a otestuje SSL sluzbu  
+htpasswd -nb aaa bbb ... ukáže řádek, který je třeba pro passwd soubor pro uživatele aaa a heslo bbb pro .htaccess  
+htpasswd ~/htpasswd ccc ... zeptá se na heslo pro uživatele ccc a přidá nový řádek do ~/htpasswd  
+openssl genrsa -des3 -out server.key 1024 ... vytvoří ssl key  
+openssl req -new -key server.key -out server.csr ... vytvoří ssl csr  
+cp server.key server.key.org;openssl rsa -in server.key.org -out server.key ... odstraní passphrase  
+openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt ... vytvoří ssl crt  
+openssl s_client -connect localhost:403 ... připojí se na port 403 jako klient SSL a otestuje SSL službu  
 
 ## squid
 
 service squid start/stop/service  
-/etc/squit/squid.conf  
+/etc/squit/squid.conf
 
 ## sshd
 
 rpm -i openssh-server  
 iptables -p tcp --dports 22 -j ACCEPT  
 service sshd start/stop/status  
-/etc/ssh/sshd_config ... nastaveni serveru sshd  
-/etc/ssh/ssh_config ... nastaveni klienta ssh  
-[~/.ssh/config](config.txt) ... individualni nastaveni pro uzivatele  
-eval `[ssh-agent](http://mah.everybody.org/docs/ssh) -s` ... spusti ssh agenta, pote je mozne naimportovat klic  
-ssd-add ~/.ssh/id_abc ... naimportuje do pameti klic abc  
-ssh-keygen -t dsa ... vygeneruje dsa klic  
+/etc/ssh/sshd_config ... nastavení serveru sshd  
+/etc/ssh/ssh_config ... nastavení klienta ssh  
+[~/.ssh/config](config.txt) ... individuální nastavení pro uživatele  
+eval `[ssh-agent](http://mah.everybody.org/docs/ssh) -s` ... spustí ssh agenta, poté je možné naimportovat klíč  
+ssd-add ~/.ssh/id_abc ... naimportuje do paměti klíč abc  
+ssh-keygen -t dsa ... vygeneruje dsa klíč  
 ssh-keyscan  
-ssh-copy-id -i ~/.ssh/id_das a@b.c ... nakopiruje dsa klic na vzdaleny server do authorized_keys  
+ssh-copy-id -i ~/.ssh/id_das a@b.c ... nakopíruje dsa klíč na vzdálený server do authorized_keys  
 scp  
 ssh, slogin, sftp  
-ssh -Y aaa.cz ... Prepinac -Y zapne X11 forwarding. Musi byt zapnuty i na serveru (X11Forwarding)  
+ssh -Y aaa.cz ... Přepínač -Y zapne X11 forwarding. Musí být zapnutý i na serveru (X11Forwarding)  
 xhost +;ssh -R6000:localhost:6000 aaa; export DISPLAY=localhost:0 ... zapne forwarding portu 6000->6000, jedou X aplikace  
-ssh -R1234:localhost:22 aaa; ssh -R1234:localhost:1234 bbb; scp -P 1234 a.txt localhost:. ... kopirovani souboru pres ine servery  
-ssh -L23:aaa.cz:123 a@aaa.cz; telnet localhost 123 ... sifrovane telnet spojeni  
-ssh ... klavesy ~C - moznost psat dalsi volby, treba -R 10101:localhost:10102 pro reverzni tunel  
-[ssh](http://linux.byexamples.com/archives/115/ssh-dynamic-tunneling/) -p8332 -D4445 -N mysurface@1.2.3.4 ... Pripoji se na na 1.2.3.4:8332 a na portu 4445 udela socks5 proxy  
+ssh -R1234:localhost:22 aaa; ssh -R1234:localhost:1234 bbb; scp -P 1234 a.txt localhost:. ... kopírování souborů přes jiné servery  
+ssh -L23:aaa.cz:123 a@aaa.cz; telnet localhost 123 ... šifrované telnet spojení  
+ssh ... klávesy ~C – možnost psát další volby, třeba -R 10101:localhost:10102 pro reverzní tunel  
+[ssh](http://linux.byexamples.com/archives/115/ssh-dynamic-tunneling/) -p8332 -D4445 -N mysurface@1.2.3.4 ... Připojí se na 1.2.3.4:8332 a na portu 4445 udělá socks5 proxy  
 
-## SMTP - odchozi posta
+## SMTP – odchozí pošta
 
-SMTP (simple message transfer protocol) - odchozi posta
+SMTP (simple message transfer protocol) – odchozí pošta
 
-mail -vs "pozdrav" a@b.c ... odesle zpravu s nadpisem Pozdrav na adresu a@b.c, ukaze komunikaci  
-mailq ... ukaze maily ve fronte na doruceni (muze jich byt hodne, kdyz vzdaleny MTA odmita spojeni)  
-mailq -Ac ... ukaze maily ve fronte na doruceni do na lokalni server  
-alternatives --display mta ... ukaze, ktery program obsluhuje MTA (Mail transport agent)  
-alternatives --config mta ... vyber programu, ktery obsluhuje mta  
-alternatives --set mta /usr/sbin/sendmail.postfix ... nastavi jako vychozi MTA postfic  
-telnet 1.2.3.4 25 ... odeslani zpravy pomoci telnetu:
+mail -vs "pozdrav" a@b.c ... odešle zprávu s nadpisem Pozdrav na adresu a@b.c, ukáže komunikaci  
+mailq ... ukáže maily ve frontě na doručení (může jich být hodně, když vzdálený MTA odmítá spojení)  
+mailq -Ac ... ukáže maily ve frontě na doručení do na lokální server  
+alternatives --display mta ... ukáže, který program obsluhuje MTA (Mail transport agent)  
+alternatives --config mta ... výběr programu, který obsluhuje mta  
+alternatives --set mta /usr/sbin/sendmail.postfix ... nastaví jako výchozí MTA postfix  
+telnet 1.2.3.4 25 ... odeslání zprávy pomocí telnetu:
 
 ```
 HELO mynet.com
@@ -120,39 +120,39 @@ iptables -p tcp --dport 25 -j ACCEPT ... smtp
 iptables -p tcp --dport 465 -j ACCEPT ... smtps  
 service start/stop/status/restart/reload  
 /usr/sbin/sendmail  
-/usr/sbin/sendmail -d0</dev/null ... ukaze verzi sendmailu a zakladni informace  
-sendmail -q ... znovu projede maily ve fronte  
-/etc/mail/sendmail.cf ... konfiguracni soubor - nesrozumitelny  
-/etc/mail/sendmail.mc ... konfiguracni soubor - srozumitelny  
-/etc/mail/access ... nastaveni, od jakeho pocitace se zpravy prijmaji a od jakeho ne  
+/usr/sbin/sendmail -d0</dev/null ... ukáže verzi sendmailu a základní informace  
+sendmail -q ... znovu projede maily ve frontě  
+/etc/mail/sendmail.cf ... konfigurační soubor – nesrozumitelný  
+/etc/mail/sendmail.mc ... konfigurační soubor – srozumitelný  
+/etc/mail/access ... nastavení, od jakého počítače se zprávy přijímají a od jakého ne  
 /etc/aliases ... aliasy  
-/etc/mail/local-host-names ... vsechny nazvy mistniho serveru, pro doruceni mistnim uzivatelum  
-cd /etc/mail; make ... znovu nacte konfiguracni soubory  
-newaliases ... znovu nacte aliasy ze souboru /etc/aliases  
-mailstats -f /var/log/mail/statistics ... statistika o poctu mailu  
-makemap ... znovu nacte konfiguracni soubory v /etc/mail/  
-/etx/pki/tls/certs: make sendmail.pem ... vytvori klic pro smtps a zbytek se nastavi v sendmail.mc  
+/etc/mail/local-host-names ... všechny názvy místního serveru, pro doručení místním uživatelům  
+cd /etc/mail; make ... znovu načte konfigurační soubory  
+newaliases ... znovu načte aliasy ze souboru /etc/aliases  
+mailstats -f /var/log/mail/statistics ... statistika o počtu mailů  
+makemap ... znovu načte konfigurační soubory v /etc/mail/  
+/etx/pki/tls/certs: make sendmail.pem ... vytvoří klíč pro smtps a zbytek se nastaví v sendmail.mc  
 
 #### postfix
 
 service postfix start/stop/status  
 /usr/libexec/postfix/master  
 /etc/postfix/mail.cf  
-/etc/postfix/generic ... preklad adres obdrzenych zprav na jiny nazev, ktery se odesila dal  
-/etc/postfix/access ... urcuje, od ktereho serveru zpravy prijma a od jakeho ne  
+/etc/postfix/generic ... překlad adres obdržených zpráv na jiný název, který se odesílá dál  
+/etc/postfix/access ... určuje, od kterého serveru zprávy přijímá a od jakého ne  
 /etc/aliases ... aliasy pro postfix  
-newaliases ... nacte deficnice z /etc/aliases  
-postmap ... nacitani a ukazani definic  
-postmap -s /etc/postfix/access ... ukaze vsechny pristupy  
-postmap -q aaa /etc/postfix/access ... ukaze aaa v pristupech  
-postmap /etc/postfix/generic ... znovu nacte generic definice  
-postconf ... vypis nastaveni postfixu  
-postqueue -p ... ukaze maily ve fronte  
-postqueue -f ... Vycisti frontu  
-postsuper ... prace s frontou  
-postsuper -r ALL ... vycisti frontu  
+newaliases ... načte definice z /etc/aliases  
+postmap ... načítání a ukazování definic  
+postmap -s /etc/postfix/access ... ukáže všechny přístupy  
+postmap -q aaa /etc/postfix/access ... ukáže aaa v přístupech  
+postmap /etc/postfix/generic ... znovu načte generic definice  
+postconf ... výpis nastavení postfixu  
+postqueue -p ... ukáže maily ve frontě  
+postqueue -f ... Vyčistí frontu  
+postsuper ... práce s frontou  
+postsuper -r ALL ... vyčistí frontu  
 
-## POP3/IMAP - prichozi posta
+## POP3/IMAP – příchozí pošta
 
 POP3 = Post Office Protocol, IMAP=Internet Mail Access Protocol
 
@@ -161,8 +161,8 @@ iptables -p tcp --dports 110,143,993,995 -j ACCEPT ... pop, imap, imaps, pop3s
 service dovecot start/stop/status/restart/reload  
 /usr/sbin/dovecot  
 /etc/dovecot.conf  
-/usr/share/doc/dovecot-*/examples/mkcert.sh ... skript na vytvoreni certifikatu (Nastaveni je v /etc/pli/dovecot/dovecot-openssl.cnf)  
-make -C /etc/pkt/tls/certs dovecot.pem ... vytvori ssl klic  
+/usr/share/doc/dovecot-*/examples/mkcert.sh ... skript na vytvoření certifikátu (Nastavení je v /etc/pli/dovecot/dovecot-openssl.cnf)  
+make -C /etc/pkt/tls/certs dovecot.pem ... vytvoří ssl klíč  
 
 ## FTP
 
@@ -174,182 +174,182 @@ service vsftpd status
 ## NFS
 
 service nfs start/stop/status  
-service nfslock status ... lock demon (lockd) - automaticky se spusti s nfs  
-service portmap status ... portmaper - automatiky se spusti s nfs  
+service nfslock status ... lock démon (lockd) – automaticky se spustí s nfs  
+service portmap status ... portmapper – automaticky se spustí s nfs  
 procesy: statd, mountd, rquotad, nlockmgr (lockd)  
-/etc/sysconfig/nfs ... nastaveni portu atd.  
-/etc/exports ... konfigurace sdilenych FS  
-exportfs ... nacteni konfigurace z konf. souboru  
-rpcinfo -p ... seznam protokolu, ktere jedou v portmapu  
-showmount -d server1 ... ukaze vsechny exportovane adresare na serveru server1  
-showmount --all ... ukaze kdo ma naexportovany jaky adresar  
-man nfs ... napoveda k parametrum FS nfs  
+/etc/sysconfig/nfs ... nastavení portů atd.  
+/etc/exports ... konfigurace sdílených FS  
+exportfs ... načtení konfigurace z konfiguračního souboru  
+rpcinfo -p ... seznam protokolů, které jedou v portmaperu  
+showmount -d server1 ... ukáže všechny exportované adresáře na serveru server1  
+showmount --all ... ukáže kdo má naexportovaný jaký adresář  
+man nfs ... nápověda k parametrům FS nfs  
 
 ## Samba
 
 rpm -i samba samba-common smbclient  
-iptables -A INPUT -p udp --dport 137,139 -j ACCEPT ... povoleni Netbios Name service a Netbios Datagram Service (Klient)  
-iptables -A INPUT -p tcp --dport 139,445 -j ACCEPT ... povoleni Netbios session service a Microsoft Domain Service, navic pro server  
+iptables -A INPUT -p udp --dport 137,139 -j ACCEPT ... povolení Netbios Name service a Netbios Datagram Service (Klient)  
+iptables -A INPUT -p tcp --dport 139,445 -j ACCEPT ... povolení Netbios session service a Microsoft Domain Service, navíc pro server  
 service smb start/stop/status  
-service nmb start/stop/status ... spusti Netbios  
+service nmb start/stop/status ... spustí Netbios  
 /etc/samba/smb.conf  
-/etc/samba/smbusers ... nastaveni samba uzivatelu jako lokalni uzivatele  
+/etc/samba/smbusers ... nastavení samba uživatelů jako lokální uživatelů  
 /etc/samba/passdb.tdb  
-winbind ... vyuziti uctu z WIndows domeny na siti  
-findsmb ... projde okolni netbiosy a vypise seznam serveru  
-mount -t cifs //station/share /mnt -o user=user,dom=dom,uid=500,file_mode=644 ... FS k pripojeni Samba/Windows FS  
+winbind ... využití účtů z Windows domény na síti  
+findsmb ... projde okolní netbiosy a vypíše seznam serverů  
+mount -t cifs //station/share /mnt -o user=user,dom=dom,uid=500,file_mode=644 ... FS k připojení Samba/Windows FS  
 mount -t smbfs //station/share /mnt -o creditials=/etc/samba/cred.txt ... autentifikace ze souboru (username=XXX\npassword=YYY)  
-net ... utilita pro praci s WINS a NETBIOS protokoly  
-net -l user -S server -U user ... ukaze vsechny uzivatele na serveru server  
-net -l share -S server ... ukaze sdilene polozky  
-nmblookup IDC01 ... pripoji se k nmbd IDC01 a zjisti IP adresu Netbios serveru IDC01  
-pdbedit -L ... seznam uzivatelu samby  
-rpcclient ... prace s windows rpc  
-smbcacl ... prace s pristupovymi pravy (ACL  
-smbpasswd -a joe .. prida uzivatele joe do /etx/samba/passdb.tdb  
-smbclient ... klient na vyuzivani sluzeb Windows a Samba serveru smbd  
-smbclient -L server -U 'bob' ... pripoji se k serveru server uzivatelskym jmenem bob  
+net ... utilita pro práci s WINS a NETBIOS protokoly  
+net -l user -S server -U user ... ukáže všechny uživatele na serveru server  
+net -l share -S server ... ukáže sdílené položky  
+nmblookup IDC01 ... připojí se k nmbd IDC01 a zjistí IP adresu Netbios serveru IDC01  
+pdbedit -L ... seznam uživatelů samby  
+rpcclient ... práce s windows rpc  
+smbcacl ... práce s přístupovými právy (ACL  
+smbpasswd -a joe .. přidá uživatele joe do /etx/samba/passdb.tdb  
+smbclient ... klient na využívání služeb Windows a Samba serveru smbd  
+smbclient -L server -U 'bob' ... připojí se k serveru server uživatelským jménem bob  
 smbclient //hostname/share  
-smbmount //192.168.1.2/Music /home/dbott/music -o username=dbott,password=mysecretpassword,uid=1000,mask=000 ... namountuje samba disk  
-smbumount /home/dbott/music ... odmountuje disk  
-smbspool ... prace s windows tiskarnami  
-smbstatus ... vypise, kdo vyuziva jake samba sluzby  
-smbtree ... prozkouma celou Windwos skupinu a napise cleny  
-tdbdump ... prohlizeni /etc/samba/passdb/tdb  
-testparam smb.conf ... otestuje spravnost konfiguracniho souboru  
-wbinfo ... informace o bezicim winbind demonu  
+smbmount //192.168.1.2/Music /home/dbott/music -o username=dbott,password=mysecretpassword,uid=1000,mask=000 ... namontuje samba disk  
+smbumount /home/dbott/music ... odmontuje disk  
+smbspool ... práce s windows tiskárnami  
+smbstatus ... vypíše, kdo využívá jaké samba služby  
+smbtree ... prozkoumá celou Windows skupinu a napíše členy  
+tdbdump ... prohlížení /etc/samba/passdb/tdb  
+testparam smb.conf ... otestuje správnost konfiguračního souboru  
+wbinfo ... informace o běžícím winbind démonu  
 Dokumentace: /usr/share/doc/samba-*/*  
 
-## CUPS - tisk
+## CUPS – tisk
 
-cupd - Common Unix Printing System (IPP: port 631)
+cupd – Common Unix Printing System (IPP: port 631)
 
 iptables -p tcp --dport 631 -j ACCEPT  
 service cups start/stop/status ... cups klient  
 service cups-lpd start/stop/status ... cups server  
-#### konfiguracni soubory
+#### Konfigurační soubory
 
 /etc/cups/cups.conf  
 /etc/cups/printers.conf  
-#### tiskove fronty
+#### Tiskové fronty
 
 lpadmin ... konfigurace cups  
-lpadmin -d lj4 ... nastavi tiskarnu lj4 jako vychozi  
-lpadmin -x lj4 ... zmaze tiskovou frontu (tiskarnu)  
-lpadmin -p lj4 -v parallel:/dev/lp0 -m laserjet.ppd.gz ... prida mistni tiskarnu  
-lpadmin -p DeskJet -E -v socket://11.22.33.44 -m deskjet.ppd ... prida sitovou tiskarnu, prenos sifrovany  
-lpadmin -p Tiskarna1 -v "lpd://localhost/dummy" -m textonly.ppd ... vytvori falesnou tiskarnu - text only  
-lpadmin -P Tiskarna -E ... povoli tiskovou frontu  
-lpoptions ...ukaze a meni parametry tiskarny  
-lpoptions -d PRINTER ... nastavi tiskovou frontu PRINTER jako vychozi  
-lpstat -a ... informace o vsech frontach  
-lpinfo -l ... ukaze dostupne zarizeni a ovladace  
-cupsenable lj4 ... povoli tisk uloh z tiskove fronty  
-accept ... povoli prijmani uloh do tiskove fronty  
-reject ... zakaze prijmani uloh do tiskove fronty  
-#### tiskove ulohy
+lpadmin -d lj4 ... nastaví tiskárnu lj4 jako výchozí  
+lpadmin -x lj4 ... zmáže tiskovou frontu (tiskárnu)  
+lpadmin -p lj4 -v parallel:/dev/lp0 -m laserjet.ppd.gz ... přidá místní tiskárnu  
+lpadmin -p DeskJet -E -v socket://11.22.33.44 -m deskjet.ppd ... přidá síťovou tiskárnu, přenos šifrovaný  
+lpadmin -p Tiskarna1 -v "lpd://localhost/dummy" -m textonly.ppd ... vytvoří falešnou tiskárnu – text only  
+lpadmin -P Tiskarna -E ... povolí tiskovou frontu  
+lpoptions ...ukáže a mění parametry tiskárny  
+lpoptions -d PRINTER ... nastaví tiskovou frontu PRINTER jako výchozí  
+lpstat -a ... informace o všech frontách  
+lpinfo -l ... ukáže dostupné zařízení a ovladače  
+cupsenable lj4 ... povolí tisk úloh z tiskové fronty  
+accept ... povolí přijímání úloh do tiskové fronty  
+reject ... zakáže přijímání úloh do tiskové fronty  
+#### Tiskové úlohy
 
-ls | lp -d lj4 -n ... posle vystup ls do fronjy lj4, a.ps se vytiskne 2x  
-lpr -P lj4 -3 help.ps ... vytiskne help.ps ve trech kopiich na lj4  
-lprm -P lj4 32 ... odstrani tiskovou ulohu 32 z fronty lj4  
-lpmove lj5 lj4 ... presune ulohy z lj5 do lj4  
-cancel lj4 23 ... zrusi tiskovou ulohu 23 v tiskove fronte 23  
+ls | lp -d lj4 -n ... pošle výstup ls do fronty lj4, a.ps se vytiskne 2x  
+lpr -P lj4 -3 help.ps ... vytiskne help.ps ve třech kopiích na lj4  
+lprm -P lj4 32 ... odstraní tiskovou úlohu 32 z fronty lj4  
+lpmove lj5 lj4 ... přesune úlohy z lj5 do lj4  
+cancel lj4 23 ... zruší tiskovou úlohu 23 v tiskové frontě 23  
 
 ## syslogd
 
 service syslogd start/stop/status  
 /etc/sysconfig/syslog  
 /etc/syslog.conf  
-logger -i -t USER "Message for syslog" ... posle zpravu "Message for syslog" syslod demonovi s informaci, ze je to od uzivatele USER  
+logger -i -t USER "Message for syslog" ... pošle zprávu "Message for syslog" syslog démoni s informací, že je to od uživatele USER  
 
 ## Matahari
 
-Nastroj na vzdalene ovladani pocitacu pomoci sluzbe zprav bezicich na pocitacich
+Nástroj na vzdálené ovládání počítačů pomocí služby zpráv běžících na počítačích
 
-yum install [matahari](http://fedoraproject.org/wiki/Features/Matahari)  
+yum install [matahari](http://fedoraproject.org/wiki/Features/Matahari)
 
 ## SPICE
 
-Protokol pro vzdalenou (virtualni) plochu
+Protokol pro vzdálenou (virtuální) plochu
 
-yum install spice-client  
+yum install spice-client
 
 ### deltacloud
 
-Sada nastroju na vytvoreni cloudu
+Sada nástrojů na vytvoření cloudu
 
 ## ABRT
 
-Nastroj na spravu padu aplikaci - umi posbirat data o zhavarovane aplikaci a udelat s nimi prislusnou akci
+Nástroj na správu pádů aplikací – umí posbírat data o zhavarované aplikaci a udělat s nimi příslušnou akci
 
 ## PAM
 
-[Popis zakladu PAM na root.cz](https://www.root.cz/clanky/pam-sprava-autentizacnich-mechanismu/)
+[Popis základů PAM na root.cz](https://www.root.cz/clanky/pam-sprava-autentizacnich-mechanismu/)
 
 /lib/security/, /usr/lib64/security/ ... zde jsou moduly pro PAM  
-/etc/security/ ... konfiguracni soubory  
-/etc/pam.d/ ... konfigurace pro aplikace. Pokud soubor pro aplikaci chybi, pouzije se other  
+/etc/security/ ... konfigurační soubory  
+/etc/pam.d/ ... konfigurace pro aplikace. Pokud soubor pro aplikaci chybí, použije se other  
 #### Struktura:
 
 auth|account|password|session required|requisite|sufficient|optional|include|[[] ](http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html) modul|soubor  
-priklad "OR" operatoru: [default=cislo - ekvivalent goto](https://unix.stackexchange.com/questions/353272/using-pam-succeed-if-so-to-allow-passwordless-su-for-a-given-group)
-#### priklad:
+příklad "OR" operátoru: [default=číslo – ekvivalent goto](https://unix.stackexchange.com/questions/353272/using-pam-succeed-if-so-to-allow-passwordless-su-for-a-given-group)
+#### Příklad:
 
-auth sufficient pam_root_ok.so ... pro _autentifikaci_ _staci_ aby byl uzivatel root  
-auth required pam_deny.so ... pro _autentifikaci_ se _vyzaduje_ nepovolit  
-auth sufficient pam_permit.so ... pro _autentifikaci_ _staci_ aby byl uzivatel pusten  
-auth requisite pam_unix.so ... pro _autentifikaci_ je _nutne a staci_ tradicni unix autentifikace (dalsi radky se ignoruji)  
-auth requisite pam_succeed_if.so uid >= 500 quiet ... pro _autentifikaci_ je _nutne a staci_  aby UID bylo vetsi-rovno 500  
-auth requisite pam_tally.so deny=3 unlock=300 ... kdyz se zada 3x spatne heslo, uzivatel se zablokuje (faillog)  
+auth sufficient pam_root_ok.so ... pro _autentifikaci_ _stačí_ aby byl uživatel root  
+auth required pam_deny.so ... pro _autentifikaci_ se _vyžaduje_ nepovolit  
+auth sufficient pam_permit.so ... pro _autentifikaci_ _stačí_ aby byl uživatel puštěn  
+auth requisite pam_unix.so ... pro _autentifikaci_ je _nutné a stačí_ tradiční unix autentifikace (další řádky se ignorují)  
+auth requisite pam_succeed_if.so uid >= 500 quiet ... pro _autentifikaci_ je _nutné a stačí_  aby UID bylo větší-rovno 500  
+auth requisite pam_tally.so deny=3 unlock=300 ... když se zadá 3x špatně heslo, uživatel se zablokuje (faillog)  
 auth reqisite pam_nologin  
-auth [user_unknow=ignore success=ok ignore=ignore auth_err=die default=bad] pam_securetty.so ... slozitejsi podminka: Nepusti nikoho krome roota, povoli mu pristup na specialni zarizeni  
-passwd include common-password ... pro _zmenu hesla_ _precist instrukce z_ common-password  
-#### napoveda
+auth [user_unknow=ignore success=ok ignore=ignore auth_err=die default=bad] pam_securetty.so ... složitější podmínka: Nepustí nikoho kromě roota, povolí mu přístup na speciální zařízení  
+passwd include common-password ... pro _změnu hesla_ _přečíst instrukce z_ common-password  
+#### Nápověda
 
-man -k pam_ ... prehled modulu a jejich popis  
+man -k pam_ ... přehled modulů a jejich popis  
 
-#### moduly
+#### Moduly
 
-[pam_listfile](https://linux.die.net/man/8/pam_listfile) ... seznam uzivatelu, skupin, ...  
-[pam_sss](https://linux.die.net/man/8/pam_sss) ... pouziti sssd  
-pam_cracklib ... kontrola sily hesla  
-pam_deny ... selhani  
+[pam_listfile](https://linux.die.net/man/8/pam_listfile) ... seznam uživatelů, skupin, ...  
+[pam_sss](https://linux.die.net/man/8/pam_sss) ... použití sssd  
+pam_cracklib ... kontrola síly hesla  
+pam_deny ... selhání  
 pam_krb5 ... kerberos  
-pam_limits .. nastaveni systémových limitu (pamet, procesor, ..)  
-pam_nologin ... kontrola existencie /etc/nologin. Kdyz soubor existuje, prihlasi se jen root  
-pam_time .. pristup podle casu  
+pam_limits .. nastavení systémových limitů (paměť, procesor, ..)  
+pam_nologin ... kontrola existence /etc/nologin. Když soubor existuje, přihlásí se jen root  
+pam_time .. přístup podle času  
 pam_unix ... Kontroluje užívateľov a heslá podľa /etc/passwd a /etc/shadow  
-pam_warn – zaznamená do systémového logu pokus o prístup  
+pam_warn – zaznamená do systémového logu pokus o přístup
 
 ## NIS
 
-server, klient - Network Information Server - sdili /etc/passwd, /etc/shadow, /etc/groups, /etc/gpasswd
+server, klient – Network Information Server – sdílí /etc/passwd, /etc/shadow, /etc/groups, /etc/gpasswd
 #### NIS server
 
-balicky: rpm -i ypserv ypbind yp-tools portmap  
+balíčky: rpm -i ypserv ypbind yp-tools portmap  
 SElinux bools: allow_ypbind  
-konfiguracni soubory: /etc/sysconfig/network, /etc/ypserv.conf, /var/yp/*, etc/sysconfig/yppasswdd  
+konfigurační soubory: /etc/sysconfig/network, /etc/ypserv.conf, /var/yp/*, etc/sysconfig/yppasswdd  
 service portmap start ... postmaper  
-service yppassedd start ... NIS password change demon  
+service yppassedd start ... NIS password change démon  
 service ypserv start ... NIS server  
-domainname aaa ... nastavi NISDOMAIN (nastavuje se tez v /etc/sysconfig/network>  
-(service ypxfrd start) ... NIS transfer diractory server pro prenos na sekundarni NIS servery  
-/usr/lib/yp/ypinit -m ... vytvoreni NIS databaze ve /var/yp/DOMAIN/  
+domainname aaa ... nastaví NISDOMAIN (nastavuje se také v /etc/sysconfig/network>  
+(service ypxfrd start) ... NIS transfer diractory server pro přenos na sekundární NIS servery  
+/usr/lib/yp/ypinit -m ... vytvoření NIS databáze ve /var/yp/DOMAIN/  
 cd /var/yp/DOMAIN/;make ... prekompiluje daa do map  
-/usr/lib/yp/ypxfr MAPfile ... prenese MAPu z primarniho serveru  
+/usr/lib/yp/ypxfr MAPfile ... přenese MAPu z primárního serveru
 
 #### NIS klient
 
 rpm -i ypbind  
-/etc/yp.conf - nastaveni NIS serveru  
-/etc/nsswitch.conf - nastaveni, jake NSS zdroje informaci budou akceptovany (local files, NIS, LDAP, atd)  
+/etc/yp.conf – nastavení NIS serveru  
+/etc/nsswitch.conf – nastavení, jaké NSS zdroje informací budou akceptovány (local files, NIS, LDAP, atd)  
 authconfig --enablenis --nisdomain=example.com --nisserver=instructor.example.com --update ... zapne NIS autentifikaci  
 authconfig --disablenis --update ... vypne NIS autentifikaci  
 service ypbind start ... start NIS klienta  
-getent passwd USER1 ... dotaze se na passwd data o uzivateli USER1  
+getent passwd USER1 ... dotáže se na passwd data o uživateli USER1  
 ypcat passwd.byname ... vylistuje ze serveru passwd by name  
 ypwhich -m ... seznam map na NIS serveru  
-yppasswd -l aaa ... zmeni shell uzivatele aaa  
+yppasswd -l aaa ... změní shell uživatele aaa  
 yptest  
 
 ## LDAP - Lighweight Directory Access Protocol

@@ -1,25 +1,23 @@
 ---
-title: Solaris - Sit, nastaveni site
+title: Solaris – Síť, nastavení sítě
 ---
 
-## Nastaveni site
+## Nastavení sítě
 
 /etc/hostname*
 /etc/nodename
-/etc/inet/hosts ... (IP name [loghost]) Pokud je poznamka loghost, syslogd posila udalosti na tento server
+/etc/inet/hosts ... (IP name [loghost]) Pokud je poznámka loghost, syslogd posílá události na tento server
 /etc/inet/*
 /etc/defaultrouter
 /etc/defaultdomain
-/etc/nsswitch.conf k... nastaveni name service
-ifconfig ... ukaze, zmeni nastaveni sitove karty
-ndd ... parametry jadra
-if_mpadm ... prace s multipath
+/etc/nsswitch.conf k... nastavení name service
+`ifconfig` ... ukáže, změní nastavení síťové karty
+`ndd` ... parametry jádra
+`if_mpadm` ... práce s multipath
 
-## zkoumani site
+## zkoumání sítě
 
 /etc/nodename, /etc/hosts/ /etc/hostname.* /etc/net/*/hosts
 /etc/services, /etc/protocols
-snoop ... poslouchani na sitove karte
-netstat ... sitovy status a statistiky
-
-## Demoni
+`snoop` ... poslouchání na síťové kartě
+`netstat` ... síťový status a statistiky

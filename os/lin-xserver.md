@@ -2,71 +2,71 @@
 title: LINUX - X Windows
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [Popis xserver architektury](http://en.wikipedia.org/wiki/X_Window_System_protocols_and_architecture)  
-[SysAdminGuide](https://wiki.gnome.org/SysAdminGuide) na wiki.gnome.org - navod na spravu GNOME  
+[SysAdminGuide](https://wiki.gnome.org/SysAdminGuide) na wiki.gnome.org – návod na správu GNOME  
 [SysAdminGuideUpdate](https://wiki.gnome.org/SysAdminGuideUpdate) na wiki.gnome.org  
 
 ### X Windows
 
 [startx, xinit](http://xwinman.org/basics.php)
-`startx -- :1` ... spusteni druheho Xwindows  
-`startx -- :2` ... spusteni tretiho Xwindows  
-`gimp --display :2` ... spusteni gimpu ve tretim Xwindows  
-/etc/X11/xdm/Xsession ... globalni nastaveni manazeru oken  
-~/.xinitrc ... uzivatelske nastaveni manazeru oken (spusteni manazeru: exec WM)  
-xinit /usr/bin/ck-launch-session startlxde ... spusteni okenniho manazeru LXDE z prikazove radky s [ConsoleKit](http://www.freedesktop.org/wiki/Software/ConsoleKit) (s podporou HAL)  
+`startx -- :1` ... spuštění druhého Xwindows  
+`startx -- :2` ... spuštění třetího Xwindows  
+`gimp --display :2` ... spuštění gimpu ve třetím Xwindows  
+/etc/X11/xdm/Xsession ... globální nastavení správce oken  
+~/.xinitrc ... uživatelské nastavení správce oken (spuštění správce: exec WM)  
+xinit /usr/bin/ck-launch-session startlxde ... spuštění okního správce LXDE z příkazové řádky s [ConsoleKit](http://www.freedesktop.org/wiki/Software/ConsoleKit) (s podporou HAL)  
 
-### Konfigurace, testy konfiguracni soubory
+### Konfigurace, testy konfiguračních souborů
 
-`Xorg -configure` ... nacte vsechny ovladace, detekuje hardware a zapise to do xorg.conf  
-`xorgcfg -textmode` ... nastaveni X-ek v textovem rezimu  
-xorgconfig, x86config ... nastaveni X-ek  
-X -probeonly ... spusti X-ka jen pro otestovani nastaveni  
-ddcprobe ... kontrola, zda kudzu spravne detekoval vlastnosti monitoru a karty  
-xev ... otestovani a vypsani udalosti (X event) - vstupnich zarizeni, zobrazi cislo zmacknute klavesy atd.  
-[~/.Xdefaults](https://wiki.archlinux.org/index.php/Xdefaults) ... nastaveni pro jednotlive aplikace  
-~/.xinitrc ... nastaveni spousteni xek  
-[~/.dmrc](etc-dmrc) ... nastaveni defaultniho spravce oken, jazyka, klavesnice  
-[/etc/X11/xorg.conf](etc-xorg-conf) ... nastaveni hardwaru (graficke karty, monitoru, klavenice, mysi) pro Xka  
-synclient [TouchpadOff](http://www.x.org/archive/X11R7.5/doc/man/man4/synaptics.4.html)=1 ... zakaze pouzivani touchpadu za chodu prepinac TouchpadOff v xorg.conf) a jine nastaveni touchpadu od Synapticsu  
-xinput --disable 15 ... zakaze power tlacitko  
-xinput set-prop 12 'Device Enabled' 0 ... zakaze vstupni zarizeni cislo 12  
-xinput --list ... seznam vsech [xinput](http://en.wikipedia.org/wiki/DirectInput) zarizeni  
-xinput set-button-map $(xinput --list | grep TouchPad | cut -c55-56) 1 2 3 5 4 7 6 ... zmeni smer skrolovani u TouchPad zarizeni  
-xrandr --current ... aktualni konfigurace monitoru  
-xrandr --output VGA --mode 1024x768 ... nastavi mod pro monitor VGA  
-xrandr --output LVDS-0 --rotate left ... otoci monito LVDS-0 doleva  
-xrandr --output VGA --right-of LVDS ... nastavi, z monitor VGA bude napravo od LVDS  
-xrandr --output LVDS-0 --set BACKLIGHT 15 ... nastavi podsviceni monitoru  
-xrandr --prop ... ukaze nastaveni monitoru  
+`Xorg -configure` ... načte všechny ovladače, detekuje hardware a zapíše to do xorg.conf  
+`xorgcfg -textmode` ... nastavení X-ek v textovém režimu  
+xorgconfig, x86config ... nastavení X-ek  
+X -probeonly ... spustí X-ka jen pro otestování nastavení  
+ddcprobe ... kontrola, zda kudzu správně detekoval vlastnosti monitoru a karty  
+xev ... otestování a vypsání údálosti (X event) – vstupních zařízení, zobrazí číslo zmáčnuté klávesy atd.  
+[~/.Xdefaults](https://wiki.archlinux.org/index.php/Xdefaults) ... nastavení pro jednotlivé aplikace  
+~/.xinitrc ... nastavení spouštění xek  
+[~/.dmrc](etc-dmrc) ... nastavení defaultního správce oken, jazyka, klávesnice  
+[/etc/X11/xorg.conf](etc-xorg-conf) ... nastavení hardwaru (grafické karty, monitory, klávesnice, myš) pro Xka  
+synclient [TouchpadOff](http://www.x.org/archive/X11R7.5/doc/man/man4/synaptics.4.html)=1 ... zakazuje používání touchpadu za chodu (přepínač TouchpadOff v xorg.conf) a jiné nastavení touchpadu od Synapticsu  
+xinput --disable 15 ... zakáže power tlačítko  
+xinput set-prop 12 'Device Enabled' 0 ... zakáže vstupní zařízení číslo 12  
+xinput --list ... seznam všech [xinput](http://en.wikipedia.org/wiki/DirectInput) zařízení  
+xinput set-button-map $(xinput --list | grep TouchPad | cut -c55-56) 1 2 3 5 4 7 6 ... změní směr skrolování u TouchPad zařízení  
+xrandr --current ... aktuální konfigurace monitorů  
+xrandr --output VGA --mode 1024x768 ... nastaví mód pro monitor VGA  
+xrandr --output LVDS-0 --rotate left ... otočí monito LVDS-0 doleva  
+xrandr --output VGA --right-of LVDS ... nastaví, že monitor VGA bude napravo od LVDS  
+xrandr --output LVDS-0 --set BACKLIGHT 15 ... nastaví podsvícení monitorů  
+xrandr --prop ... ukáže nastavení monitorů  
 
-### Spravci prihlaseni, spousteni X-ek
+### Správci přihlášení, spouštění X-ek
 
-system-switch-displaymanager ... vyber spravce prihlaseni  
-/etc/X11/prefdm ... konfiguracni soubor pro start spravce prihlaseni  
+system-switch-displaymanager ... výběr správce přihlášení  
+/etc/X11/prefdm ... konfigurační soubor pro start správce přihlášení  
 
 #### [GDM](http://library.gnome.org/admin/gdm/stable/) - Gnome Desktop Manager
 
 [/etc/gdm/custom.conf](http://library.gnome.org/admin/gdm/stable/configuration.html.en)  
-/usr/share/xsessions/*.desktop  ... definice spravcu oken  
+/usr/share/xsessions/*.desktop  ... definice správců oken  
 
 ##### [KDM](http://muzso.hu/2007/05/05/kdm-greeter-customized-session-list-and-default-session)  
 
 ##### XDM
 
-/etc/X11/xdm/Xsession ... vychozi konfigurace spoustece manazeru oken  
-~/.xsession ... uzivatelska konfigurace spoustece manazeru oken  
+/etc/X11/xdm/Xsession ... výchozí konfigurace spouštěče správců oken  
+~/.xsession ... uživatelská konfigurace spouštěče správců oken  
 
 ##### CDM
 
-~/.Xdefaults : *wmStartupCommand: /usr/X11R6/bin/fvwm ... Vybere manazer oken pro uzivatele
+~/.Xdefaults : *wmStartupCommand: /usr/X11R6/bin/fvwm ... Vybere správce oken pro uživatele
 ~/.Xdefaults : *waitWmTimeout: 2
 
 ##### LXDM
 
-## Okenni manazery (Window managers)
+## Okní správcové (Window managers)
 
 * [GNOME (gnome-session)](#gnome)
 * KDE (startkde)
@@ -76,38 +76,38 @@ system-switch-displaymanager ... vyber spravce prihlaseni
 * Window Maker (wmaker)
 * IceWM (icewm)
 * [LXDE](#lxde)
-* [Cinnamon](#connamon)
+* [Cinnamon](#cinnamon)
 
 ### GNOME
 
-[GNOME](http://library.gnome.org) ... stranky projektu
+[GNOME](http://library.gnome.org) ... stránky projektu
 
-[Spousteni gnome](http://www.yolinux.com/TUTORIALS/GNOME.html)  
-gconftool-2 --dump / |grep "<key>" | cut -d'>' -f2 | cut -d'<' -f1 | less ... vypis vsech klicu nastaveni gnome  
-gconftool-2 --dump / > gnome.xml ... vypis aktualniho nastaveni gnome  
-gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.defaults --type bool --set /schemas/apps/gnome-session/options/logout_prompt false ... nastaveni defaultni hodnoty - nepta se pri odhlasovani  
-gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.mandatory --type string --set /system/http_proxy/host wwwproxy.xyz.com ... nastavi proxy, ktarou uzivatel nemuze zmenit  
-gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.defaults --type int --set /apps/metacity/general/num_workspaces integer ... nastavi pocet ploch  
-gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.mandatory --type string --set /apps/metacity/global_keybindings/panel_run_dialog '<Alt>F3' ... nastaveni klavesovych zkratek  
-gconftool-2 --direct --config-source user-configuration-source --recursive-unset ... reset uzivatelskych hodnot na defaultni  
-gsettings set org.gnome.shell.extensions.dash-to-dock show-show-apps-button false ... vypne Activites menu v Gnome2 horni liste  
-gsettings set org.gnome.settings-daemon.plugins.media-keys screenshot '[]' ... odregistruje PrtScreen tlacitko od screenshotu  
+[Spouštění gnome](http://www.yolinux.com/TUTORIALS/GNOME.html)  
+gconftool-2 --dump / |grep "<key>" | cut -d'>' -f2 | cut -d'<' -f1 | less ... výpis všech klíčů nastavení gnome  
+gconftool-2 --dump / > gnome.xml ... výpis aktuálního nastavení gnome  
+gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.defaults --type bool --set /schemas/apps/gnome-session/options/logout_prompt false ... nastavení defaultní hodnoty – nepta se při odhlášování  
+gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.mandatory --type string --set /system/http_proxy/host wwwproxy.xyz.com ... nastaví proxy, kterou uživatel nemůže změnit  
+gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.defaults --type int --set /apps/metacity/general/num_workspaces integer ... nastaví počet ploch  
+gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.mandatory --type string --set /apps/metacity/global_keybindings/panel_run_dialog '<Alt>F3' ... nastavení klávesových zkratek  
+gconftool-2 --direct --config-source user-configuration-source --recursive-unset ... reset uživatelských hodnot na defaultní  
+gsettings set org.gnome.shell.extensions.dash-to-dock show-show-apps-button false ... vypne Activites menu v Gnome2 horní liště  
+gsettings set org.gnome.settings-daemon.plugins.media-keys screenshot '[]' ... odregistruje PrtScreen tlačítko od screenshotu  
 /usr/lib/bonobo/servers/*.servers ... aplety  
 /usr/share/themes/*/index.theme
-~/.local/share/mime:/usr/local/share/mime:/usr/share/mime ... definice provazanosti koncovek souboru a protokolu s programy (MIME)  
-update-mime-database ~/.local/share/mime ... update provedenych zmen  
-gnomevfs-info soubor ... vypise informace o souboru a detekovany MIME typ  
-gnome-session ... manazer seance - iniciuje gnome  
+~/.local/share/mime:/usr/local/share/mime:/usr/share/mime ... definice provázanosti koncovek souborů a protokolů s programy (MIME)  
+update-mime-database ~/.local/share/mime ... update provedených změn  
+gnomevfs-info soubor ... vypíše informace o souboru a detekovaný MIME typ  
+gnome-session ... správce seance – iniciuje gnome  
 gnome-shell --version ... verze gnomu  
 gnome-settings-daemon ... konfiguruje vzhled a parametry gnome  
 gnome-panel ... panely  
 Metacity ... window manager  
-pkg-config --variable=privlibexecdir gnome-screensaver ... zjisti, kde sidli gnome-screensaver  
-pkg-config --variable=themesdir gnome-screensaver ... zjisti, kde jsou ulozene sporice obrazovky  
-Brasero + gstreamer-plugins-ugly ... vypaluje i MP3 na CP  
+pkg-config --variable=privlibexecdir gnome-screensaver ... zjistí, kde sídlí gnome-screensaver  
+pkg-config --variable=themesdir gnome-screensaver ... zjistí, kde jsou uloženy spořiče obrazovky  
+Brasero + gstreamer-plugins-ugly ... vypaluje i MP3 na CD  
 
 Shell extensions:
-journalctl /usr/bin/gnome-shell ... logy shell rozsireni  
+journalctl /usr/bin/gnome-shell ... logy shell rozšíření  
 alt-F2 -> lg ... Looking glass  
 [sound-output-device-chooser](https://extensions.gnome.org/extension/906/sound-output-device-chooser/)  
 Clipboard Indicator  
@@ -122,79 +122,79 @@ Ubuntu AppIndicators
 
 ### LXDE
 
-pouziva Freedesktop.org standarty, konfigurace lze delat i pomovi xdg-utils  
-[Spusteni LXDE](https://wiki.archlinux.org/index.php/LXDE_%28%C4%8Cesky%29) po startu  
-[FAQ](http://wiki.lxde.org/en/LXDE:Questions) k LXDE - konfigurace ldxe.rc.xml atd  
-[~/.config/openbox/lxde-rc.xml](http://en.gentoo-wiki.com/wiki/Openbox#Create_custom_keyboard_shortcuts) - popis konfiguracniho souboru  
-gpicview ... prohlizec obrazku  
-lxapperance ... nastaveni vzhledu LXDE  
-lxlauncher ... otevre na plose interaktivni spoustec aplikace (neco jako menu)  
-lxmusic ... prehravac hudby  
-lxpanel ... manazer panelu a menu, je standartne spousten pri startu lxde  
-lxpanelctl config ... konfigurace panelu  
-lxrandr ... meni rozliseni obrazovky a dalsich monitoru, ukazuje jednotliva rozliseni - soucasti LXDE  
-lxsession ... manazer sezeni - spousti autostart procesy, nastaveni plochy atd.  
-lxsession-edit ... povoleni/zakazani programu v autostartu  
-lxshortcut -o a.desktop ... Vytvori spoustec a.desktop  
-lxshortcut -i pidgin.desktop -o a.desktop ... ze spoustece pidgin.desktop udela spoustec a.desktop  
-lxtask ... okno seznamu aplikaci, cpu vyuziti, pamet atd. - neco jako top  
-lxterminal ... terminal  
-openbox --reconfigure ... nacte okofigurace lxde-rc.xml a zmeni parametry beziciho Openboxu  
+používá Freedesktop.org standardy, konfigurace lze dělat i pomocí xdg-utils  
+[Spuštění LXDE](https://wiki.archlinux.org/index.php/LXDE_%28%C4%8Cesky%29) po startu  
+[FAQ](http://wiki.lxde.org/en/LXDE:Questions) k LXDE – konfigurace ldxe.rc.xml atd  
+[~/.config/openbox/lxde-rc.xml](http://en.gentoo-wiki.com/wiki/Openbox#Create_custom_keyboard_shortcuts) – popis konfiguračního souboru  
+gpicview ... prohlížeč obrázků  
+lxapperance ... nastavení vzhledu LXDE  
+lxlauncher ... otevře na ploše interaktivní spouštěč aplikace (něco jako menu)  
+lxmusic ... přehrávač hudby  
+lxpanel ... správce panelů a menu, je standardně spouštěn při startu lxde  
+lxpanelctl config ... konfigurace panelů  
+lxrandr ... mění rozlišení obrazovky a dalších monitorů, ukazuje jednotlivá rozlišení – součást LXDE  
+lxsession ... správce sezení – spouští autostart procesy, nastavení plochy atd.  
+lxsession-edit ... povolení/zakázání programů v autostartu  
+lxshortcut -o a.desktop ... Vytvoří spouštěč a.desktop  
+lxshortcut -i pidgin.desktop -o a.desktop ... ze spouštěče pidgin.desktop udělá spouštěč a.desktop  
+lxtask ... okno seznamu aplikací, cpu využití, paměť atd. – něco jako top  
+lxterminal ... terminál  
+openbox --reconfigure ... načte okofigurace lxde-rc.xml a změní parametry běžícího Openboxu  
 pcmanfm ... filemanager  
-startlxde ... spousteni LXDE, tento proces spusti dalsi pricesy jako lxsession atd  
-su - -c nm-applet ... applet NetworkManager (v liste)  
-xarchiver ... spravce archivu  
-~/.config/lx* ... osobni nastaveni  
-/usr/share/lx*/profile/ ... glogalni nastaveni  
-xrandr --output VGA1 --left-of LVDS1 ... nastavi, ze druhy monitor bude nalevo od prvniho (mozno pouzit left-of, above, bellow)  
-xrandr --output LVDS1 --mode 1440x900 ... zmeni rozliseni obrazovky  
-xrandr --output VGA1 --same-as LVDS1 ... nastavi, ze oba monitory ukazuji totez  
-xrandr --output VGA1 -off ... vypne zobrazovani na VGA1  
+startlxde ... spouštění LXDE, tento proces spustí další procesy jako lxsession atd  
+su - -c nm-applet ... applet NetworkManager (v liště)  
+xarchiver ... správce archivu  
+~/.config/lx* ... osobní nastavení  
+/usr/share/lx*/profile/ ... globální nastavení  
+xrandr --output VGA1 --left-of LVDS1 ... nastaví, že druhý monitor bude nalevo od prvního (možno použít left-of, above, below)  
+xrandr --output LVDS1 --mode 1440x900 ... změní rozlišení obrazovky  
+xrandr --output VGA1 --same-as LVDS1 ... nastaví, že oba monitory ukazují totéž  
+xrandr --output VGA1 -off ... vypne zobrazování na VGA1  
 
 ### Cinnamon
 
 cinnamon --replace ... restart Cinnamonu  
-cinnamon-settings panel ... konfiguracni panel  
+cinnamon-settings panel ... konfigurační panel  
 cinnamon-settings applets  
 cinnamon-settings extensions  
-gsettings set org.cinnamon.desktop.wm.preferences num-workspaces 4 ... pocet pracovnich ploch  
-gsettings set org.nemo.desktop show-desktop-icons false ... schovani ikon z plochy  
-gsettings set org.cinnamon.desktop.wm.preferences resize-with-right-button true ... zmena velikosti okna pravym tlacitkem  
-dconf dump /org/cinnamon/desktop/keybindings/ &gt; keybindings-backup.dconf ... export klavesovych zkratek  
-dconf load /org/cinnamon/desktop/keybindings/ &lt; keybindings-backup.dconf ... import klavesovych zkratek  
+gsettings set org.cinnamon.desktop.wm.preferences num-workspaces 4 ... počet pracovních ploch  
+gsettings set org.nemo.desktop show-desktop-icons false ... skrytí ikon z plochy  
+gsettings set org.cinnamon.desktop.wm.preferences resize-with-right-button true ... změna velikosti okna pravým tlačítkem  
+dconf dump /org/cinnamon/desktop/keybindings/ &gt; keybindings-backup.dconf ... export klávesových zkratek  
+dconf load /org/cinnamon/desktop/keybindings/ &lt; keybindings-backup.dconf ... import klávesových zkratek  
 gsettings set org.gnome.gnome-screenshot auto-save-directory file:///home/USER/some_path ... skreenshot  
-/etc/xdg/autostart/nm-applet.desktop ... globalni profil appletu  
-~/.config/autostart/nm-applet.desktop ... lokalni profil appletu  
+/etc/xdg/autostart/nm-applet.desktop ... globální profil appletu  
+~/.config/autostart/nm-applet.desktop ... lokální profil appletu  
 
-### Nastaveni klavesnice
+### Nastavení klávesnice
 
-[[http://wiki.eeeuser.com/howto:moveshiftkey|xmodmap]] ... zmena klavesnicove mapy a tlacitek mysi pod X  
-xmodmap -e "remove shift = Shift_L" ... zrusi funkci leveho shiftu  
-xmodmap -e "add shift = Shift_L" ... zapne funkci leveho shiftu  
-xmodmap -e "keycode 111 = Down" ... tlacitko nahoru bude delat akci "dolu"  
+[[http://wiki.eeeuser.com/howto:moveshiftkey|xmodmap]] ... změna klávesnicové mapy a tlačítek myši pod X  
+xmodmap -e "remove shift = Shift_L" ... zruší funkci levého shiftu  
+xmodmap -e "add shift = Shift_L" ... zapne funkci levého shiftu  
+xmodmap -e "keycode 111 = Down" ... tlačítko nahoru bude dělat akci „dolu"  
 xmodmap -e "remove lock = Caps_Lock" ... vypne funkci CapsLock  
-setxkbmap cz ... nastavi ceskou klavesnici pod X (resp. us anglickou, ...)  
+setxkbmap cz ... nastaví českou klávesnici pod X (resp. us anglickou, ...)  
 
-### Nastaveni plochy, setreni energie atd.
+### Nastavení plochy, šetření energie atd.
 
-xsetroot ... meni nastaveni prvniho (root) okna  
-xsetroot -solid navy ... nastavi barvu pozadi  
-xset +-Dpms .. zapne setreni energie dpms pro Xka  
-xset dpms force standby .. stanby mod ihned  
-xset dpms force off .. ihned vypnejavascript:document.forms['EditForm'].screen.value=3;document.forms['EditForm'].submit();  
-xset s -activate ... aktivuje setric  
-xscreensaver -no-splash & ... zapne demona, ktery automaticky zapne setric obrazovky  
-xscreensaver-command -activate ... aktivuje sporic v xscreensaved demonovi  
-xdg-screensaver lock ... aktivuje sporic + zamkne obrazovku na heslo  
+xsetroot ... mění nastavení prvního (root) okna  
+xsetroot -solid navy ... nastaví barvu pozadí  
+xset +-Dpms .. zapne šetření energie dpms pro Xka  
+xset dpms force standby .. standby mód ihned  
+xset dpms force off .. ihned vypne  
+xset s -activate ... aktivuje spořič  
+xscreensaver -no-splash & ... zapne démona, který automaticky zapne spořič obrazovky  
+xscreensaver-command -activate ... aktivuje spořič v xscreensaver démoni  
+xdg-screensaver lock ... aktivuje spořič + zamkne obrazovku na heslo  
 gnome-screensaver-command -l ... zamkne obrazovku v Gnome  
 
-### Sdileni a pripojeni k X-windows
+### Sdílení a připojení k X-windows
 
-xhost - bart ... zakaze prihlasovani do x z barta  
-xhost + 1.2.3.4 ... povoli sdileni techto Xek z adresy 1.2.3.4  
-xhost - uplne zakaze sdileni techto Xek  
-xauth list ... ukaze seznam certifikatu Magix-cookie  
-/etc/X11/xdm/kdmrc -> "-listen tcp" + otevrit posty 6000-6010 na FireWallu  
+xhost - bart ... zakáže přihlášování do x z barta  
+xhost + 1.2.3.4 ... povolí sdílení těchto Xek z adresy 1.2.3.4  
+xhost - úplně zakáže sdílení těchto Xek  
+xauth list ... ukáže seznam certifikátů Magix-cookie  
+/etc/X11/xdm/kdmrc -> "-listen tcp" + otevřít porty 6000-6010 na FireWallu  
 
 ### vnc server
 
@@ -207,112 +207,112 @@ vncpasswd
 ### vnc klient
 
 vncviewer host:screen  
-vncviewer -via user@host localhost:1 ... pres ssh  
+vncviewer -via user@host localhost:1 ... přes ssh  
 
 ### NX
 
-[NX](http://en.wikipedia.org/wiki/NX_technology) ... vylepseni X-server komunikace pres sit (SSH komunikace atd)  
+[NX](http://en.wikipedia.org/wiki/NX_technology) ... vylepšení X-server komunikace přes síť (SSH komunikace atd)  
 
-##### Preposilani X packetu pres ssh
+##### Přeposlání X packetů přes ssh
 
-ssh -X aaa ... povoleni preposilani X paketu pri spojeni na server aaa  
-ssh -Y aaa ... povoleni preposilani overenych X paketu pri spojeni na server aaa  
-ssh -R 6000:localhost:6000 aaa ... spojeni na server aaa a vytvoreni tunelu pro port 6000 (porty pro prenos X paketu 6000-6009)  
-export DISPLAY="localhost:0.0" ... nastaveni, ze X pakety pujdou portem 6000 (:1.0 pro 6001, ...)  
+ssh -X aaa ... povolení přeposlání X packetů při spojení na server aaa  
+ssh -Y aaa ... povolení přeposlání ověřených X packetů při spojení na server aaa  
+ssh -R 6000:localhost:6000 aaa ... spojení na server aaa a vytvoření tunelu pro port 6000 (porty pro přenos X packetů 6000-6009)  
+export DISPLAY="localhost:0.0" ... nastavení, že X packety půjdou portem 6000 (:1.0 pro 6001, ...)  
 xauth list  
 
-#### Ostatni prikazy
+#### Ostatní příkazy
 
-rexec ... tcp/ip prikaz posilajici prikaz vzdalenemu systemu k provedeni
-import -window root obrazek.png ... screenshot  
+rexec ... tcp/ip příkaz posílající příkaz vzdálenému systému k provedení  
+import -window root obrázek.png ... screenshot  
 xclock -d -update 1 -geometry +819+710 & ... hodiny  
-startx -- :1 ... pusti dalsi x server (muze bezet na kazde konzole) s default windows manazerem  
-xinit ... pusti x server bez windows manazera  
+startx -- :1 ... pustí další x server (může běžet na každé konzoli) s default windows správcem  
+xinit ... pustí x server bez windows správce  
 Shift-PgUp/PgDown  
 
-### Menu, MIME typy a vychozi aplikace podle Freedesktop.org standartu
+### Menu, MIME typy a výchozí aplikace podle Freedesktop.org standardu
 
-~/.config/ ... osobni nastaveni, soubory danne standartem [freedesktop.org](http://www.freedesktop.org/wiki/)  
-[xdg-*](http://portland.freedesktop.org/xdg-utils-1.0/) ... utility z xdg-utils pro konfiguraci [freedesktop.org](http://en.wikipedia.org/wiki/Freedesktop.org) veci  
-[xdg-mime](http://portland.freedesktop.org/xdg-utils-1.0/xdg-mime.html) ... prace s MIME, instalace novych, asociace aplikaci  
-xdg-mime query filetype /tmp/obr.jpg ... zjisti, jaky mime typ odpovida tomuto souboru  
-xdg-mime query default image/png ... zjisti, jaka aplikace otevre tento MIME  
-xdg-mime default totem.desktop video/mp4 ... nastavi vychozi aplikaci pro MIME video/mp4  
-alacarte - editor menu  
-/etc/xdf/menus/*.menu ... definice slozek v nabidce hlavniho menu  
-/usr/share/applications/*.desktop ... definice polozek v menu  
-/usr/share/applications/defaults.list ... definice vychozich aplikaci pro jednotlive MIME typy  
-/usr/share/applications/mimeinfo.cache ... vsechny registrovane aplikace pro jednotlive MIME typy  
-/usr/share/mime/globs ... globalni nastaveni koncovek souboru a jejich MIME typu  
-/usr/share/desktop-directories/*.directory ... definice nazvu slozek a ikon v hlavnim menu  
-$HOME/.local/share/mime/globs ... definice koncovek souboru a nazvy MIME typu  
-$HOME/.local/share/applications/mimeapps.list ... lokalni nastaveni pro uzivatele  
-$HOME/.local/share/applications/defaults.list ... lokalni nastaveni pro uzivatele  
+~/.config/ ... osobní nastavení, soubory dané standardem [freedesktop.org](http://www.freedesktop.org/wiki/)  
+[xdg-*](http://portland.freedesktop.org/xdg-utils-1.0/) ... utility z xdg-utils pro konfiguraci [freedesktop.org](http://en.wikipedia.org/wiki/Freedesktop.org) věcí  
+[xdg-mime](http://portland.freedesktop.org/xdg-utils-1.0/xdg-mime.html) ... práce s MIME, instalace nových, asociace aplikací  
+xdg-mime query filetype /tmp/obr.jpg ... zjistí, jaký mime typ odpovídá tomuto souboru  
+xdg-mime query default image/png ... zjistí, jaká aplikace otevře tento MIME  
+xdg-mime default totem.desktop video/mp4 ... nastaví výchozí aplikaci pro MIME video/mp4  
+alacarte – editor menu  
+/etc/xdf/menus/*.menu ... definice složek v nabídce hlavního menu  
+/usr/share/applications/*.desktop ... definice položek v menu  
+/usr/share/applications/defaults.list ... definice výchozích aplikací pro jednotlivé MIME typy  
+/usr/share/applications/mimeinfo.cache ... všechny registrované aplikace pro jednotlivé MIME typy  
+/usr/share/mime/globs ... globální nastavení koncovek souborů a jejich MIME typu  
+/usr/share/desktop-directories/*.directory ... definice názvů složek a ikon v hlavním menu  
+$HOME/.local/share/mime/globs ... definice koncovek souborů a názvy MIME typu  
+$HOME/.local/share/applications/mimeapps.list ... lokální nastavení pro uživatele  
+$HOME/.local/share/applications/defaults.list ... lokální nastavení pro uživatele  
 
 ### Fonty
 
-X Core fonts .. prvni, nevyhlazene fonty, jsou v xorg.conf, nacita je Xfs  
+X Core fonts .. první, nevyhlazené fonty, jsou v xorg.conf, načítá je Xfs  
 Xft .. definuje se v etc/fonts, ~/fonts/, pro GTK, Qt  
-fonts.dir, fonts.scale .. seznam fontu v adresari, seznam skalovatelnych fontu .  
-. vygeeneruje se mkfontdir, mkfontscale. Nejdrive spustit mkfontscale. Pak lze pridat do xorg.cfo, nebo xfs  
+fonts.dir, fonts.scale .. seznam fontů v adresáři, seznam škálovatelných fontů.  
+. vygeneruje se mkfontdir, mkfontscale. Nejdříve spustit mkfontscale. Pak lze přidat do xorg.conf, nebo xfs  
 cp *.ttf cd /usr/X11R6/lib/X11/fonts/TTF  
 ttmkfdir > fonts.scale  
 mkfontdir  
-xfontsel ... prehled x fontu vcetne jejich ukazky  
-/etc/fonts/fonts.conf ... konfigurace fontu  
-[fontconfig](http://freedesktop.org/software/fontconfig) ... nastroj na konfiguraci fontu  
-fc-list ... seznam fontu co jsou k dispozici  
+xfontsel ... přehled x fontů včetně jejich ukázky  
+/etc/fonts/fonts.conf ... konfigurace fontů  
+[fontconfig](http://freedesktop.org/software/fontconfig) ... nástroj na konfiguraci fontů  
+fc-list ... seznam fontů, co jsou k dispozici  
 fc-cat ... informace o fontech v cache  
-fc-cache /usr/share/X11/fonts/Type1... vytvori cache fontu  
-fc-scan /usr/share/X11/fonts/Type1 ... prozkouma adresar a najde fonty  
+fc-cache /usr/share/X11/fonts/Type1... vytvoří cache fontů  
+fc-scan /usr/share/X11/fonts/Type1 ... prozkoumá adresář a najde fonty  
 
-### Oblibene programy
+### Oblíbené programy
 
-xnview ... prohlizec obrazku (xorg-x11-fonts-100dpi xorg-x11-fonts-75dpi xorg-x11-fonts-misc xorg-x11-fonts-ISO8859-1-100dpi xorg-x11-fonts-ISO8859-1-75dpi)  
-recordmydesktop --on-the-fly-encoding --fps 6 --buffer-size 5000 -o a.ogv ... nahravani plochy i se zvukem  
-cheese ... nahravani z kamery  
+xnview ... prohlížeč obrázků (xorg-x11-fonts-100dpi xorg-x11-fonts-75dpi xorg-x11-fonts-misc xorg-x11-fonts-ISO8859-1-100dpi xorg-x11-fonts-ISO8859-1-75dpi)  
+recordmydesktop --on-the-fly-encoding --fps 6 --buffer-size 5000 -o a.ogv ... nahrávání plochy i se zvukem  
+cheese ... nahrávání z kamery  
 
-### ovladani oken, clipboardu atd.
+### Ovládání oken, clipboardu atd
 
-xwininfo ... napise informace o oknu, ktere se vybere (rozmery, id, poloha, ...)  
-xwininfo -root -children -int ... seznam vsech oken, id (jako integer), rozmery, poloha  
-xwininfo -name "Queue Checker" ... id okna s timto popisem  
-xprop -id 0x6e00faa ... napise informace o okne id 0x6e00faa = PID, atd  
-xprop -id $(xprop -root 32x '\t$0' _NET_ACTIVE_WINDOW | cut -f 2) _NET_WM_NAME ... napise jmeno aktivniho okna\\s
+xwininfo ... napíše informace o oknu, které se vybere (rozměry, id, poloha, ...)  
+xwininfo -root -children -int ... seznam všech oken, id (jako integer), rozměry, poloha  
+xwininfo -name "Queue Checker" ... id okna s tímto popisem  
+xprop -id 0x6e00faa ... napíše informace o okně id 0x6e00faa = PID, atd  
+xprop -id $(xprop -root 32x '\t$0' _NET_ACTIVE_WINDOW | cut -f 2) _NET_WM_NAME ... napíše jméno aktivního okna
 
-xdotool getactivewindow ... ikaze id aktiviniho okna  
-xdotool getwindowpid 212132 ... ukaze cislo pidu, co vlastni to okno  
-xdotool getwindowgeometry 3124213 ... ukaze geometrii okna id 3124213  
-xdotool search -name "Queue checker" ... ukaze id okna se jmenem queue checker  
-xdotool search --pid 1234 ... ukaze id oken ktere vlasni proces 1234  
-xdotool getmouselocation --shell ... ukaze lokaci mysi  
+xdotool getactivewindow ... ikáže id aktivního okna  
+xdotool getwindowpid 212132 ... ukáže číslo pidu, co vlastní to okno  
+xdotool getwindowgeometry 3124213 ... ukáže geometrii okna id 3124213  
+xdotool search -name "Queue checker" ... ukáže id okna se jménem queue checker  
+xdotool search --pid 1234 ... ukáže id oken, které vlastní proces 1234  
+xdotool getmouselocation --shell ... ukáže lokaci myši  
 xdotool windowkill 12233 ... zabije okno id 12233  
-xdotool click 1 ... klikne tlacitkem 1 (levym)  
-xdotool mousemove 70 100 ... presune mys na pozici  
+xdotool click 1 ... klikne tlačítkem 1 (levým)  
+xdotool mousemove 70 100 ... přesune myš na pozici  
 import a.png ... (ImageMagick) screenshot  
-xclip -selection c -o ... vypise clipboard (ctrl-v)  
-xclip -o ... vypise co je oznaceno  
-echo test | selection c ... vlozi do schranky (ctrl-c)  
-xsel ... vypise co je oznaceno kurzorem (jako xclip -o)  
-qdbus org.gnome.ScreenSaver /ScreenSaver org.gnome.ScreenSaver.GetActive ... napise, zda je gnome screensaver aktivni  
-qdbus org.kde.screensaver /ScreenSaver org.freedesktop.ScreenSaver.GetActive ... napise zda je kde screensaver aktivni  
+xclip -selection c -o ... vypíše clipboard (ctrl-v)  
+xclip -o ... vypíše co je označeno  
+echo test | selection c ... vloží do schránky (ctrl-c)  
+xsel ... vypíše co je označeno kurzorem (jako xclip -o)  
+qdbus org.gnome.ScreenSaver /ScreenSaver org.gnome.ScreenSaver.GetActive ... napíše, zda je gnome screensaver aktivní  
+qdbus org.kde.screensaver /ScreenSaver org.freedesktop.ScreenSaver.GetActive ... napíše, zda je kde screensaver aktivní  
 
-##### xorg-x11-apps
+#### xorg-x11-apps
 
-[xwd](https://en.wikipedia.org/wiki/Xwd) ... screen saver, uklada do formatu xwd (X Window Dump)  
+[xwd](https://en.wikipedia.org/wiki/Xwd) ... screen saver, ukládá do formátu xwd (X Window Dump)  
 sleep 3 ; xwd -root | xwdtopnm | pnmtopng > Screenshot.png ... za 3 sekundy sejme celou obrazovku  
-convert xwdss.xwd xwdss.png ... (ImageMagick) prevod xwd do png  
-xwud ... prohlizeni xwd souboru. Dalsi programy co to podporuji jsou gimp, xnview, xv, ImageMagick, Netpbm, ...  
-/usr/bin/identify a.png (ImageMagick) identifikuje soubor, ukaze rozmery atd  
-/usr/bin/display a.png (ImageMagick) zobrazi obrazek, umoznuje editaci (crop, zvyraznovai)  
-gnome-screenshot ... screenshot od gnona  
+convert xwdss.xwd xwdss.png ... (ImageMagick) převod xwd do png  
+xwud ... prohlížení xwd souborů. Další programy, co to podporují, jsou gimp, xnview, xv, ImageMagick, Netpbm, ...  
+/usr/bin/identify a.png (ImageMagick) identifikuje soubor, ukáže rozměry atd  
+/usr/bin/display a.png (ImageMagick) zobrazí obrázek, umožňuje editaci (crop, zvýraznění)  
+gnome-screenshot ... screenshot od gnoma  
 
-##### xautmatization
+#### xautomatizace
 
-visgrep ... vizualni grep, najde obrazek na plose a zada jeho polohu  
-patextract ... vyextraktuje cas png obrazku, lze pak pouzit visgrepem  
-xte ... strojove ovladani mysi, klavesnice, klipbordu  
+visgrep ... vizuální grep, najde obrázek na ploše a zádá jeho polohu  
+patextract ... vyextraktuje čas png obrázku, lze pak použít visgrepem  
+xte ... strojové ovládání myši, klávesnice, clipboardu  
 
-### Programy a uzitecne nastroje
+### Programy a užitečné nástroje
 
-/usr/bin/flameshot gui ... Flameshot - sejme cast obrazovky, umi do snimku kreslit
+/usr/bin/flameshot gui ... Flameshot – sejme část obrazovky, umí do snímku kreslit
