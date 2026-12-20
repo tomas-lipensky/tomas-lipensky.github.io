@@ -2,242 +2,245 @@
 title: Windows
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[Codeplex](https://www.codeplex.com/) - opensource projekty na Microsoft produkty  
+[Codeplex](https://www.codeplex.com/) – opensource projekty na Microsoft produkty
 
-## Interni odkazy
+## Interní odkazy
 
 [CMD a .bat soubory](bat)  
 [Powershell](powershell)  
 [registry](win-registry), WER dumpy, ..  
 [Defender](win-defender), inTune, ..  
 [Powershell](ps)  
-[Debugging](win-debug) aneb hledani chyb  
+[Debugging](win-debug) aneb hledání chyb  
 
 ## Verze
 
-Verze se stenym jadrem
+Verze se stejným jádrem
 
 XP a 2003  
 7 a 2008  
-8 a 1012  
-10 a 2016 (2016 ma negrafickou variantu instalace - [Server Core](https://docs.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core))  
+8 a 2012  
+10 a 2016 (2016 má negrafickou variantu instalace – [Server Core](https://docs.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core))  
 
-## Administracni nastroje
+## Administrační nástroje
 
-RSAT - Remote Server Administration Tools ... Sada nastroju na vzdalenou konfiguraci MS sluzem (AD, ...)  
+RSAT – Remote Server Administration Tools ... Sada nástrojů na vzdálenou konfiguraci MS služeb (AD, ...)  
 Invoke-Expression (New-Object Net.WebClient).DownloadString(‘http://bit.ly/Win10RSATinstall2’) ... nainstaluje RSAT  
-Windows Admin Center ... Web UI na spravu vzdalenych Windows systemu (konzole, vzdalena plocha, nastaveni)  
-[WSL](https://www.linux.com/blog/learn/2018/2/how-get-started-using-wsl-windows-10) - Windows Subsytem for Linux ... virtualni Linux prostredi ve Windows  
-[Sysinternals](https://docs.microsoft.com/en-us/sysinternals/downloads/) - doplnujici nastroje na administraci Windows, i CLI utility  
-[Dependency walker](http://www.dependencywalker.com/) - ukase zavislosti knihoven  
-## Konfiguracni soubory
+Windows Admin Center ... Web UI na správu vzdálených Windows systémů (konzole, vzdálená plocha, nastavení)  
+[WSL](https://www.linux.com/blog/learn/2018/2/how-get-started-using-wsl-windows-10) – Windows Subsystem for Linux ... virtuální Linux prostředí ve Windows  
+[Sysinternals](https://docs.microsoft.com/en-us/sysinternals/downloads/) – doplňující nástroje na administraci Windows, i CLI utility  
+[Dependency walker](http://www.dependencywalker.com/) – ukáže závislosti knihoven
 
-C:\WINDOWS\system32\drivers\etc\hosts ... nastaveni lokalniho prekladu jmen (jako DNS)
 
-## Promenne
+## Konfigurační soubory
 
-echo %username% ... jmeno uzivatele  
-## Debugging nastroje
+C:\WINDOWS\system32\drivers\etc\hosts ... nastavení lokálního překladu jmen (jako DNS)
 
-[Image File Execution Options](https://gooroo.io/GoorooTHINK/Article/17352/Image-File-Execution-Options-Good-Evil-Fun/28441#.W-wCDfZFyUl) ... volba registru pro spousteni debuggeru pri spousteni konkretniho spustitelneho souboru, detaily viz [stranka Windows registru](win-registry)  
+## Proměnné
 
-### Spravce balicku
+echo %username% ... jméno uživatele
 
-WinGet ... pouze pro pracovni stanice  
-chocolatey list --local ... seznam nainstalovanych  
+## Debugging nástroje
+
+[Image File Execution Options](https://gooroo.io/GoorooTHINK/Article/17352/Image-File-Execution-Options-Good-Evil-Fun/28441#.W-wCDfZFyUl) ... volba registru pro spouštění debuggeru při spouštění konkrétního spustitelného souboru, detaily viz [stránka Windows registru](win-registry)
+
+### Správce balíčků
+
+WinGet ... pouze pro pracovní stanice  
+chocolatey list --local ... seznam nainstalovaných  
 choco install azure-pipelines-agent ... instalace  
 choco upgrade azure-pipelines-agent ... upgrade  
 choco uninstall azure-pipelines-agent ... odinstalace  
 
-## Pripojeni, sezeni (session), vzdalene spousteni
+## Připojení, sezení (session), vzdálené spouštění
 
-mstsc ... remote desktop - vzdalena plocha  
-mstsc /v:10.1.0.4 ... pripojeni ke vzdalenemu pocitaci 10.1.0.4  
-quser ... ukaze aktualne pripojene uzivatele  
-logoff ... odpojeni aktualniho sezeni (vypne spustene programy)  
-net session ... ukaze jaci uzivatele jsou pripojeni  
-qwinsta ... (Query WINdows STAtion) ukaze vsechna soucasna pripojeni  
-rwinsta ... (Reset WINdows STAtion) prerusi aktualni ci cizi spojeni  
+mstsc ... remote desktop – vzdálená plocha  
+mstsc /v:10.1.0.4 ... připojení ke vzdálenému počítači 10.1.0.4  
+quser ... ukáže aktuálně připojené uživatele  
+logoff ... odpojení aktuálního sezení (vypne spuštěné programy)  
+net session ... ukáže jaký uživatelé jsou připojeni  
+qwinsta ... (Query WINdows STAtion) ukáže všechna současná připojení  
+rwinsta ... (Reset WINdows STAtion) přeruší aktuální či cizí spojení
 
-#### Pripojeni k prikazove radce z Linuxu
+### Připojení k příkazové řádce z Linuxu
 
 [winexe](http://rpm.pbone.net/index.php3/stat/4/idpl/21768497/dir/redhat_el_6/com/winexe-1.00-2.2.x86_64.rpm.html) -U DOMAIN/USERNAME%PASSWORD //MACHINEIP "cmd.exe"  
 echo -ne '\n' | winexe -U DOMAIN/USERNAME%PASSWORD //MACHINEIP "powershell echo ahoj"  
-Lze pouzit i pro [kopirovani](http://blog.jazzpod.co.uk/winexe-the-linux-psexec/)  
+Lze použít i pro [kopírování](http://blog.jazzpod.co.uk/winexe-the-linux-psexec/)  
 
-## Prikazy - binarky (ne cmd, ps) v \windows\System32
+## Příkazy – binárky (ne cmd, ps) v \windows\System32
 
-[rádkové príkazy Windows](http://www.samuraj-cz.com/clanek/radkove-prikazy-windows/)  
-attrib *.* -s -h /s /d ... zrusi prepinac souboru system (-s) a hidden (-h) pro vsechny soubory a adresare (/d) v adresari a podadresarich (/s)  
-certutil -p HESLO -importPFX certifikat.pfx ... import PFX certifikatu do klicenky LocalMachine\My  
-cscript ... interaktivni textove managovani windows  
-[diskshadow -s aaa.cmd](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/diskshadow) … vytvori novy disk z existujiciho adresare  
-fsutil hardlink create new-file existing-file … vytvori hard link  
-[handle](https://docs.microsoft.com/en-us/sysinternals/downloads/handle) … ukaze ktere procesy maji otevrene (zamcene) ktere soubory  
-manage-bde.exe -protectors  -add c: -TPMAndPIN 123456 … prida dodatecny PIN pro BitLocker enkrypci disku  
+[Řádkové příkazy Windows](http://www.samuraj-cz.com/clanek/radkove-prikazy-windows/)  
+attrib *.* -s -h /s /d ... zruší přepínač souboru system (-s) a hidden (-h) pro všechny soubory a adresáře (/d) v adresáři a podadresářích (/s)  
+certutil -p HESLO -importPFX certifikat.pfx ... import PFX certifikátu do klíčenky LocalMachine\My  
+cscript ... interaktivní textové managování windows  
+[diskshadow -s aaa.cmd](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/diskshadow) … vytvoří nový disk z existujícího adresáře  
+fsutil hardlink create new-file existing-file … vytvoří hard link  
+[handle](https://docs.microsoft.com/en-us/sysinternals/downloads/handle) … ukáže které procesy mají otevřené (zamčené) které soubory  
+manage-bde.exe -protectors  -add c: -TPMAndPIN 123456 … přidá dodatečný PIN pro BitLocker enkrypci disku  
 manage-bde -status … status enkrypce, detaily  
-manage-bde -changepin c: … zmena pinu  
+manage-bde -changepin c: … změna PIN  
 manage-bde -protectors -add c: -TPM … zapne pouze TPM  
-mklink c:\path\to\symlink c:\target\file … vytvori symbolicky link na soubor  
-mklink /d c:\path\to\symlink c:\target\file  … vytvori symbolicky link na adresar  
-msconfig ... konfigurace programu, ktere se spouzti pri startu windows  
+mklink c:\path\to\symlink c:\target\file … vytvoří symbolický link na soubor  
+mklink /d c:\path\to\symlink c:\target\file  … vytvoří symbolický link na adresář  
+msconfig ... konfigurace programů, které se spouští při startu windows  
 msinfo32 ... info o windows  
-net helpmsg 2 ... informace o exit kodu 2 ($LASTEXITCODE)  
-net time \\dc.domain.local /set /y … synchronizace casu s NTP serverem  
-net session ... ukaze jaci uzivatele jsou pripojeni  
-net statistics workstation ... informace o behu systemu (uptime, pocet session, sitovych dat..)  
-net stop scheduler ... spusti sluzby scheduler  
-net user Guest ... ukaze informace o uzivateli (kdy se naposledy pripojil, informace o heslu atd)  
-NET USER JMENO HESLO /ADD ... pridani uzivatele  
-NET USER JMENO ... vypise info  o uzivateli  
-NET USER JMENO HESLO ... zmeni heslo uzivatele  
-netsh interface ip show config ... ukaze IP konfiguraci  
-netsh interface ip set address "Local Area  Connection" static 192.168.0.10 255.255.255.0 192.168.0.254 ... nastaveni IP adresy  
-netsh interface ip set address "Local Area Connection" dhcp ... nastavi automaticke DHCP  
-netsh interface ip set dns name="Wireless Network Connection" source=static addr=192.168.1.200 register=PRIMARY ... nastaveni primarni DNS  
-netsh interface ip add dns name="Wireless Network Connection" addr=192.168.1.5 index=2 ... nastaveni sekundarni DNS  
-netsh interface dump > mycfg.dat ... provexe extrakt sitove konfigurace do souboru  
-netsh interface dump > mycfg.cmd ... dump - prikazy  
-netsh exec mycfg.dat ... obnovi sitovou konfiguraci ze zalohy dump  
-netsh firewall set portopening tcp 445 smb enable ... povoli prot 445 na firewallu  
-netsh advfirewall firewall delete name rule name=all protocol=tcp localport=21 ... smaze pravidlo  
+net helpmsg 2 ... informace o exit kódu 2 ($LASTEXITCODE)  
+net time \\dc.domain.local /set /y … synchronizace času s NTP serverem  
+net session ... ukáže jaký uživatelé jsou připojeni  
+net statistics workstation ... informace o běhu systému (uptime, počet session, síťových dat..)  
+net stop scheduler ... spustí služby scheduler  
+net user Guest ... ukáže informace o uživateli (kdy se naposledy připojil, informace o heslu atd)  
+NET USER JMENO HESLO /ADD ... přidání uživatele  
+NET USER JMENO ... vypíše info o uživateli  
+NET USER JMENO HESLO ... změní heslo uživatele  
+netsh interface ip show config ... ukáže IP konfiguraci  
+netsh interface ip set address "Local Area  Connection" static 192.168.0.10 255.255.255.0 192.168.0.254 ... nastavení IP adresy  
+netsh interface ip set address "Local Area Connection" dhcp ... nastavi automatické DHCP  
+netsh interface ip set dns name="Wireless Network Connection" source=static addr=192.168.1.200 register=PRIMARY ... nastavení primární DNS  
+netsh interface ip add dns name="Wireless Network Connection" addr=192.168.1.5 index=2 ... nastavení sekundární DNS  
+netsh interface dump > mycfg.dat ... provede extrakt síťové konfigurace do souboru  
+netsh interface dump > mycfg.cmd ... dump – příkazy  
+netsh exec mycfg.dat ... obnoví síťovou konfiguraci ze zálohy dump  
+netsh firewall set portopening tcp 445 smb enable ... povolí port 445 na firewallu  
+netsh advfirewall firewall delete name rule name=all protocol=tcp localport=21 ... smaže pravidlo  
 netsh firewall set opmode disable ... vypne firewall  
 netsh firewall set opmode enable ... zapne firewall  
-netsh wlan show settings ... ukaze konfiguraci wifi  
-netsh wlan connect ssid=”mySSID” name=”WLAN-Profil1” ... pripoji se k wifi  
-netsh interface portproxy add v4tov4 listenport=8102 listenaddress=9.228.18.55 connectport=8102 connectaddress=15.1.22.143 ... port forwarding lokalniho portu 9.228.18.55:8102 na 15.1.22.143:8102  
-netsh advfirewall firewall dump ... ukaze nastaveni rozsireneho firewallu  
-openfiles ... ukaze otevrene soubory  
+netsh wlan show settings ... ukáže konfiguraci wifi  
+netsh wlan connect ssid="mySSID" name="WLAN-Profil1" ... připojí se k wifi  
+netsh interface portproxy add v4tov4 listenport=8102 listenaddress=9.228.18.55 connectport=8102 connectaddress=15.1.22.143 ... port forwarding lokálního portu 9.228.18.55:8102 na 15.1.22.143:8102  
+netsh advfirewall firewall dump ... ukáže nastavení rozšířeného firewallu  
+openfiles ... ukáže otevřené soubory  
 gpresult /v ... seznam politik (policies GPO)  
-sc queryex type= service state= all ... seznam vsech sluzeb (z CMD ne PWSHELL)  
-sc qc "IBMWAS70Service - X3_01_I" ... vypise podrobnosti o sluzbe  
-SC CONFIG "IBMWAS70Service - X3_03_I" binPath= "D:\WebSphere\AppServer\bin\wasservice.exe X3_03_I" ... zmeni prikaz pro praci se sluzbou  
+sc queryex type= service state= all ... seznam všech služeb (z CMD ne PWSHELL)  
+sc qc "IBMWAS70Service - X3_01_I" ... vypíše podrobnosti o službě  
+SC CONFIG "IBMWAS70Service - X3_03_I" binPath= "D:\WebSphere\AppServer\bin\wasservice.exe X3_03_I" ... změní příkaz pro práci se službou  
 sc config "IBM Cognos:9301" start= disable ... vypne autostart (disable, auto, demand)  
 sc stop schedule ... vypne task scheduler (stop, start)
-[schtasks](http://www.howtogeek.com/51236/how-to-create-modify-and-delete-scheduled-tasks-from-the-command-line/) /query ... scheduler - ukaze naschedulovane ukoly  
-schtasks /create /ru "System" /tn MujTask /tr "powershell -noninteractive Get-Date > C:\cas.txt" /sc once /ST 23:59 /F /V1 /Z … naplanuje job na pulnoc  
-& schtasks /run /tn MujTask … spusti naplanovany job okamzite  
+[schtasks](http://www.howtogeek.com/51236/how-to-create-modify-and-delete-scheduled-tasks-from-the-command-line/) /query ... scheduler – ukáže naplánované úkoly  
+schtasks /create /ru "System" /tn MujTask /tr "powershell -noninteractive Get-Date > C:\cas.txt" /sc once /ST 23:59 /F /V1 /Z … naplánuje job na půlnoc  
+& schtasks /run /tn MujTask … spustí naplánovaný job okamžitě  
 secpol.msc ... security policy  
-services.msc ... Sprava sluzeb  
-start a.html ... spusti soubor vychozi aplikaci  
+services.msc ... Správa služeb  
+start a.html ... spustí soubor výchozí aplikací  
 systeminfo ... informace o hardware, OS a jak dlouho jede (uptime)  
-taskill /F /PID 1234 ... ukonci nasilne process s PID 1234  
-tasklist /v | find "SERVICE" ... detailni vypis procesu, vybere jen radky obsahujici slovo SERVICE  
-taskmgr ... seznam procesu, ptere bezi, mozno vyvolat shift-ctrl-esc  
-typeperf "\\Server1\Processor(_Total)\% Processor Time" … ukase vyuziti procesory v textovem rezimu  
-WMIC /OUTPUT:C:\ProcessList.txt path win32_process get Caption,Processid,Commandline ... seznam procesu vcetne vsech argumentu presmerovany do souboru  
-wmic bios get serialnumber ... seriove cislo pocitace (WMI Console)  
+taskill /F /PID 1234 ... ukončí násilně process s PID 1234  
+tasklist /v | find "SERVICE" ... detailní výpis procesů, vybere jen řádky obsahující slovo SERVICE  
+taskmgr ... seznam procesů, které běží, možno vyvolat shift-ctrl-esc  
+typeperf "\\Server1\Processor(_Total)\% Processor Time" … ukáže využití procesoru v textovém režimu  
+WMIC /OUTPUT:C:\ProcessList.txt path win32_process get Caption,Processid,Commandline ... seznam procesů včetně všech argumentů přesměrovaný do souboru  
+wmic bios get serialnumber ... seriové číslo počítače (WMI Console)  
 wmic cpu list  
 wmic class win32_Processor get  
-wmic product get name ... seznam nainstalovanych programu  
+wmic product get name ... seznam nainstalovaných programů  
 wmic product where name="sad das" call uninstall ... odinstalace programu  
-wmic logicaldisk get caption,description,drivetype,providername,volumename ... seznam logickych disku  
-wmic diskdrive list brief /format:list ... seznam fyzickych disku  
+wmic logicaldisk get caption,description,drivetype,providername,volumename ... seznam logických disků  
+wmic diskdrive list brief /format:list ... seznam fyzických disků  
 wmic os get lastbootuptime ... uptime  
-wmic process where "name like '%chrome%'" get processid,parentprocessid,commandline ... vypis celeho prikazu u spusteneho procesu chrome, PID a rodicovskeho ID  
-winrm qc ... (qc nebo quickconfig) - povoleni Windows Remoting  
-[Winrm get winrm/config](https://blogs.technet.microsoft.com/askperf/2010/09/24/an-introduction-to-winrm-basics/) ... Ukaze konfiguraci Windows Remote Management  
-Winrm enumerate winrm/config/listener ... ukaze pocet listeneru na WinRM  
-[winrs -r:http://vzdaleny_server "cmd"](https://blog.thesysadmins.co.uk/winrm-winrs-and-forwarded-event-logs.html) ... remote shell - vzdalene spusteni shellu ([WinRM traces - logy](https://blogs.msdn.microsoft.com/wmi/2010/03/16/collecting-winrm-traces/))  
-xcopy /h *.* C:\temp ... presune vsechny soubory vcetne skrytych (/h) do C:\temp  
+wmic process where "name like '%chrome%'" get processid,parentprocessid,commandline ... výpis celého příkazu u spuštěného procesu chrome, PID a rodičovského ID  
+winrm qc ... (qc nebo quickconfig) – povolení Windows Remoting  
+[Winrm get winrm/config](https://blogs.technet.microsoft.com/askperf/2010/09/24/an-introduction-to-winrm-basics/) ... Ukáže konfiguraci Windows Remote Management  
+Winrm enumerate winrm/config/listener ... ukáže počet listenerů na WinRM  
+[winrs -r:http://vzdaleny_server "cmd"](https://blog.thesysadmins.co.uk/winrm-winrs-and-forwarded-event-logs.html) ... remote shell – vzdálené spuštění shellu ([WinRM traces – logy](https://blogs.msdn.microsoft.com/wmi/2010/03/16/collecting-winrm-traces/))  
+xcopy /h *.* C:\temp ... přesune všechny soubory včetně skrytých (/h) do C:\temp
 
-## Vykon, performance
+## Výkon, performance
 
-perfmon ... performance monitor - jako nmon na Unixu - umi ukladat statistiky vykonu  
-[perfview](https://github.com/microsoft/perfview) ... ziskani informaci o pameti, pameti a procesech, prohlizeni trid a vykonostni analyza ([tutorial](https://channel9.msdn.com/Series/PerfView-Tutorial)  
+perfmon ... performance monitor – jako nmon na Unixu – umí ukládat statistiky výkonu  
+[perfview](https://github.com/microsoft/perfview) ... získání informací o paměti, paměti a procesech, prohlížení tříd a výkonnostní analýza ([tutorial](https://channel9.msdn.com/Series/PerfView-Tutorial)  
 
-## ostatni prikazy
+## Ostatní příkazy
 
-DEVCON FIND =NET ... najde sitove adaptery  
-DEVCON disable @ROOT\NET\0000 ... zakaze prvni sitovy adapter  
-DEVCON enable @ROOT\NET\0000 ... povoli prvni sitovy adapter  
-fixmbr ... opravi boot sektor (nahraje bootovaci manazer windows) - lze z opravneho media  
+DEVCON FIND =NET ... najde síťové adaptéry  
+DEVCON disable @ROOT\NET\0000 ... zakáže první síťový adapter  
+DEVCON enable @ROOT\NET\0000 ... povolí první síťový adapter  
+fixmbr ... opraví boot sektor (nahraje bootovací manažer windows) – lze z opravného média  
 winmsd /report c:\temp\collect-winmsd.txt ... info o windows  
 
-## Graficke programy - soucasti Windows
+## Grafické programy – součásti Windows
 
-mmc.exe ... Microsoft Management Console - manazovani certifikatu, firewall, sluzby a jinych administratorskych ukolu na tento i okolni pocitace  
+mmc.exe ... Microsoft Management Console – spravování certifikátů, firewall, služby a jiných administratorských úkolů na tento i okolní počítače  
 
-## Utility pro praci s WMI, registry atd.
+## Utility pro práci s WMI, registry atd.
 
-WMI - Windows Management Instrumentation - infrastruktura na managoivani Windows.
+WMI – Windows Management Instrumentation – infrastruktura na spravování Windows.
 
-[WMI Explorer](https://wmie.codeplex.com/) - pruzkumnik WMI objektu  
-[Scriptomatic](https://technet.microsoft.com/en-us/scriptcenter/dd939957.aspx) - nastron na generovani WMI skriptu  
+[WMI Explorer](https://wmie.codeplex.com/) – průzkumník WMI objektů  
+[Scriptomatic](https://technet.microsoft.com/en-us/scriptcenter/dd939957.aspx) – nástroj na generování WMI skriptů  
 
 ## Deployment Image Service and Management Tool (DISM)
 
-Nastroj na provadeni servisnich operaci na Windows, nebo offline obrazu v WIM formatu  
+Nástroj na provádění servisních operací na Windows, nebo offline obrazu v WIM formátu  
 
-Dism /online /Get-Drivers ... seznam ovladacu v bezicim systemu  
-Dism /online /Get-DriverInfo /driver:oem9.inf ... info o ovladaci  
-Dism /online /Get-Packages ... seznam balicku  
+Dism /online /Get-Drivers ... seznam ovladačů v běžícím systému  
+Dism /online /Get-DriverInfo /driver:oem9.inf ... info o ovladači  
+Dism /online /Get-Packages ... seznam balíčků  
 Dism /online /Get-Features ... seznam Features  
-Dism /online /Get-Intl ... seznam nainstalovanych jazyku  
+Dism /online /Get-Intl ... seznam nainstalovaných jazyků  
 
-## Cisteni Windows
+## Čistění Windows
 
-Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore ... analyza obsahu C:\Windows\WinSxS adresare  
-schtasks.exe /Run /TN "\Microsoft\Windows\Servicing\StartComponentCleanup" ... spusteni ukolu na cisteni C:\Windows\WinSxS adresare - smazani predchozich verzi komponent po 30 dnech  
-Dism.exe /online /Cleanup-Image /StartComponentCleanup ... smazani predchozich verzi komponent (bez cekani 30 dnu)  
-Dism.exe /online /Cleanup-Image /StartComponentCleanup /ResetBase ... smazani vsech predchozich verzi vsech komponent - nelze vratit komponenty do predchozich verzi  
-Dism.exe /online /Cleanup-Image /SPSuperseded ... smazani zaloh pred aplikaci service packu  
-[https://www.ghacks.net/2017/11/16/how-to-delete-downloaded-windows-update-files/](https://www.ghacks.net/2017/11/16/how-to-delete-downloaded-windows-update-files/) ... Cisteni C:\Windows\SoftwareDistribution adresare  
+Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore ... analýza obsahu C:\Windows\WinSxS adresáře  
+schtasks.exe /Run /TN "\Microsoft\Windows\Servicing\StartComponentCleanup" ... spuštění úkolu na čistění C:\Windows\WinSxS adresáře – smazání předchozích verzí komponent po 30 dnech  
+Dism.exe /online /Cleanup-Image /StartComponentCleanup ... smazání předchozích verzí komponent (bez čekání 30 dnů)  
+Dism.exe /online /Cleanup-Image /StartComponentCleanup /ResetBase ... smazání všech předchozích verzí všech komponent – nelze vrátit komponenty do předchozích verzí  
+Dism.exe /online /Cleanup-Image /SPSuperseded ... smazání záloh před aplikací service packu  
+[https://www.ghacks.net/2017/11/16/how-to-delete-downloaded-windows-update-files/](https://www.ghacks.net/2017/11/16/how-to-delete-downloaded-windows-update-files/) ... Čistění C:\Windows\SoftwareDistribution adresáře  
 
 ## Utility pro práci se soubory a disky
 
-[Servant Salamander](http://www.altap.cz) -
-Souborový manažér ve stylu NC, VC, Windows Comander...  
-[PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) - SSH klient (šifrovaný telnet)  
-[Pagent](http://www.chiark.greenend.org.uk/~sgtatham/putty/) - nacteni klicu pro automatickou autentifikaci klicem  
-[FTP Commander](http://www.internet-soft.com/ftpcomm.htm) - Ftp klient ve stylu Norton Commandera  
-[WinSCP](http://winscp.sourceforge.net/eng/) - Další Ftp program ve stylu Nortona, avšak tentokrát komunikuje pres SSH  
-[7-zip](http://www.7-zip.org/) - komprimační manažér, umí pracovat s archívy 7z, bz2, gz, Tar, Zip, Arj, Cab, Rar, Tar, Rpm, Deb...  
-[AlZip](http://www.altools.net/) - komprimační manažér - kromě spousty formátů podporuje Drag &amp; Drop  
-[Deepburner](http://www.deepburner.com/) - program pro vypalování CD/DVD. Vypaluje data, hudbu a obrazy (image) jiných CD a DVD. Uživatelsky přátelský.  
-[Truecrypt](http://www.truecrypt.org/) - zakryptovane datove kontejnery/disky  
-[FreeOTFE](http://www.freeotfe.org/) - zakryptovane datove kontejnery/disky  
-guacamole - freeware web server na vzdalenou plochu  
-notepad++ ... vylepseny notepad  
-Visual Studio Code ... Textovy editor (IDE) ve stylu Sublime, Linux verze k dispozici  
-http://www.engelteddy.com/image-synchronizer/ ... synchronizace adresare s ftp serverem  
+[Servant Salamander](http://www.altap.cz) – Souborový manažér ve stylu NC, VC, Windows Commanderu...  
+[PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/) – SSH klient (šifrovaný telnet)  
+[Pagent](http://www.chiark.greenend.org.uk/~sgtatham/putty/) – načtení klíčů pro automatickou autentifikaci klíčem  
+[FTP Commander](http://www.internet-soft.com/ftpcomm.htm) – FTP klient ve stylu Norton Commanderu  
+[WinSCP](http://winscp.sourceforge.net/eng/) – Další FTP program ve stylu Nortona, avšak tentokrát komunikuje přes SSH  
+[7-zip](http://www.7-zip.org/) – komprimační manažér, umí pracovat s archívy 7z, bz2, gz, Tar, Zip, Arj, Cab, Rar, Tar, Rpm, Deb...  
+[AlZip](http://www.altools.net/) – komprimační manažér – kromě spousty formátů podporuje Drag & Drop  
+[Deepburner](http://www.deepburner.com/) – program pro vypalování CD/DVD. Vypaluje data, hudbu a obrazy (image) jiných CD a DVD. Uživatelsky přátelský.  
+[Truecrypt](http://www.truecrypt.org/) – zakryptované datové kontejnery/disky  
+[FreeOTFE](http://www.freeotfe.org/) – zakryptované datové kontejnery/disky  
+guacamole – freeware web server na vzdálenou plochu  
+notepad++ ... vylepšený notepad  
+Visual Studio Code ... Textový editor (IDE) ve stylu Sublime, Linux verze k dispozici  
+http://www.engelteddy.com/image-synchronizer/ ... synchronizace adresáře s FTP serverem  
 
 ## Programy pro práci s multimédii a internetem
 
-[Firefox](http://www.czilla.cz/) - rychlý a propracovaný internetový prohlížeč s možností rozšíření  
-[Thunderbird](http://www.czilla.cz/) - vynikající poštovní klient s možností rozšíření  
-[XnView](http://perso.wanadoo.fr/pierre.g/) - prohlížeč a konvertor obrázků. Podporuje spoustu formátů, nestandartně rychlý, velice přispůsobivý, podpora slideshow.  
-[WINAmp](http://www.winamp.com/) - přehrávač zvukových médií, který nabízí podporu mnoho zvukových soborů, skinovatelný  
-[GIMP](http://www.gimp.org/) - Výborný graficky program ve stylu Photoshop...  
-[TightVNC](http://tightvnc.com/download.php) - sdileni obrazovky po siti  
-xming ... program umoznujici zobrazovani X11 paketu z ssh (putty)  
-[RawCap](http://www.netresec.com/?page=RawCap) ... sniffer, umi i 127.0.0.1  
+[Firefox](http://www.czilla.cz/) – rychlý a propracovaný internetový prohlížeč s možností rozšíření  
+[Thunderbird](http://www.czilla.cz/) – vynikající poštovní klient s možností rozšíření  
+[XnView](http://perso.wanadoo.fr/pierre.g/) – prohlížeč a konvertor obrázků. Podporuje spoustu formátů, nestandardně rychlý, velmi přizpůsobivý, podpora slideshow.  
+[WINAmp](http://www.winamp.com/) – přehrávač zvukových médií, který nabízí podporu mnoho zvukových souborů, skinovatelný  
+[GIMP](http://www.gimp.org/) – Výborný grafický program ve stylu Photoshopu...  
+[TightVNC](http://tightvnc.com/download.php) – sdílení obrazovky po síti  
+xming ... program umožňující zobrazování X11 paketů z SSH (PuTTY)  
+[RawCap](http://www.netresec.com/?page=RawCap) ... sniffer, umí i 127.0.0.1  
 
 ## Konfigurace
 
-Logon/Logoff scripts - definovane v policies - Grpup Policy Mangement > User Conf > Policies  Windows Setting > scripts  
-[Nastaveni kultury - nova kultura](https://stackoverflow.com/questions/28281161/installing-more-cultures-on-windows-server-2012)  
+Logon/Logoff scripts – definovány v policies – Group Policy Management > User Configuration > Policies > Windows Settings > Scripts  
+[Nastavení kultury – nová kultura](https://stackoverflow.com/questions/28281161/installing-more-cultures-on-windows-server-2012)  
+
 ## Prohlížení dokumentů:
 
-PS - [Ghost View](http://www.cs.wisc.edu/~ghost/) , prohlíží i PDF  
-PDF - [Adobe Acrobat Reader](http://www.adobe.com)  
-DVI - DVIWIN  
+PS – [Ghost View](http://www.cs.wisc.edu/~ghost/) – prohlíží i PDF  
+PDF – [Adobe Acrobat Reader](http://www.adobe.com)  
+DVI – DVIWIN  
 
-## Skriptovaci a automatizacni nastroje
+## Skriptovací a automatizační nástroje
 
-[Autoit](https://www.autoitscript.com/site/autoit/) ... automatizace klikani, basic like syntaxe  
+[AutoIt](https://www.autoitscript.com/site/autoit/) ... automatizace klikání, Basic-like syntaxe  
 
-## Windows prikazy
+## Windows příkazy
 
-system32\slmgr.vbs -skms server:port ... nastaveni KMS klienta - centralni management Windows licneci  
-system32\slmgr.vbs" /ato ... automaticke spusteni sluzby?  
-netdom join $SERVER_NAME /domain:$DOMAIN /UserD:$USER /PasswordD:PASSWORD ... prida do domeny  
+system32\slmgr.vbs -skms server:port ... nastavení KMS klienta – centrální management Windows licencí  
+system32\slmgr.vbs" /ato ... automatické spuštění služby?  
+netdom join $SERVER_NAME /domain:$DOMAIN /UserD:$USER /PasswordD:PASSWORD ... přidá do domény  
 [[https://docs.microsoft.com/en-us/powershell/scripting/core-powershell/console/powershell.exe-command-line-help?view=powershell-5.1|
-	PowerShell]] -Command "Get-EventLog -LogName security" ... spusti powershell a v nem uvedeny prikaz v soucasnem okne  
+	PowerShell]] -Command "Get-EventLog -LogName security" ... spustí PowerShell a v něm uvedený příkaz v současném okně  
 
-### Windows vestavene programy
+### Windows vestavěné programy
 
 ```
 Accessibility Controls     access.cpl  
@@ -277,7 +280,7 @@ Fonts Folder  fonts
 Free Cell Card Game   freecell
 Game Controllers  joy.cpl
 Group Policy Editor (XP Prof)   gpedit.msc
-Group Policy Resoult gpresult.exe
+Group Policy Result  gpresult.exe
 Hearts Card Game  mshearts
 Iexpress Wizard   iexpress
 Indexing Service  ciadv.msc
@@ -353,16 +356,16 @@ Windows Update Launches   wupdmgr
 Wordpad   write
 ```
 
-## Scenare
+## Scénáře
 
-### Spusteni jako administrator
+### Spuštění jako správce
 
-```
-#spustit prikazovy radek s admin pravama
+```shell
+# spustit příkazový řádek s admin právy
 PsExec.exe -s -i c:\Windows\System32\WindowsPowerShell\v1.0\powershell_ise.exe 
 ```
 
 ## Active Directory
 
-[Microsoft Active Directory Topology Diagrammer](https://www.microsoft.com/en-us/download/confirmation.aspx?id=13380) ... vizualizace nastaveni Active Directory  
+[Microsoft Active Directory Topology Diagrammer](https://www.microsoft.com/en-us/download/confirmation.aspx?id=13380) ... vizualizace nastavení Active Directory  
 nslookup -type=srv _kerberos._tcp.YOUR-DOMAIN ... získání Kerberos serveru na síti

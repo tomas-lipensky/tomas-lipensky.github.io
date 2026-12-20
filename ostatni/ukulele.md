@@ -13,4 +13,4 @@ title: Ukulele
 
 ### Akordy
 
-[https://www.ukulele-tabs.com/uke-songs/difficulty/beginner,2.html](https://www.ukulele-tabs.com/uke-songs/difficulty/beginner,2.html) ... písničny pro ukulele - akordy
+<https://www.ukulele-tabs.com/uke-songs/difficulty/beginner,2.html> ... písničky pro ukulele - akordy

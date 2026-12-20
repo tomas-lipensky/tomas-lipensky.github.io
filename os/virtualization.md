@@ -1,43 +1,43 @@
 ---
-title: Virtualizace - Virtualni pocitace
+title: Virtualizace – Virtuální počítače
 ---
 
 ## KVM
 
-Linux reseni - interni odkaz [lin-vpars.html](lin-vpars.html)
+Linux řešení – interní odkaz [lin-vpars.html](lin-vpars.html)
 
 ## libvirt
 
-Linux reseni - interni odkaz [lin-vpars.html](lin-vpars.html)
+Linux řešení – interní odkaz [lin-vpars.html](lin-vpars.html)
 
-#### XEN
+## XEN
 
-Linux reseni - interni odkaz [lin-vpars.html](lin-vpars.html)
+Linux řešení – interní odkaz [lin-vpars.html](lin-vpars.html)
 
 ## [VirtualBox](http://www.virtualbox.org/)
 
-Linux prikazy na internim odkazu [lin-vpars.html](lin-vpars.html)
+Linux příkazy na interním odkazu [lin-vpars.html](lin-vpars.html)
 
 ## [VMWare](http://www.vmware.com/cz/)
 
-Linux prikazy na internim odkazu [lin-vpars.html](lin-vpars.html) a [esx.html](esx.html)
+Linux příkazy na interním odkazu [lin-vpars.html](lin-vpars.html) a [esx.html](esx.html)
 
 ## Docker
 
-## Eucalyptus - cloud solution from Ubuntu
+## Eucalyptus – cloud solution from Ubuntu
 
-sudo euca_conf --no-rsync --discover-nodes ... zapne node controler  
-cd ~/.euca; sudo euca_conf --get-credentials mycreds.zip; unzip mycredents.zip ... ziska kredence od node controleru  
-euca-describe-availability-zones verbose ... ukaze virtualni pocitace a jejich stav  
-euca-add-keypair mykey > ~/.euca/mykey.priv ... generovani SSH paru klicu  
-euca-authorize default -P tcp -p 22 -s 0.0.0./0 ... povoli ssh tok ze vsech mist  
-euca-run-instances emi-A1 -k mykey -t c1.medium ... spusti image  
-wait -n5 euca-describe-instances ... kontroluje stav instance, aby jsme vedeli, kdy nastartovala  
+sudo euca_conf --no-rsync --discover-nodes ... zapne node controller  
+cd ~/.euca; sudo euca_conf --get-credentials mycreds.zip; unzip mycredents.zip ... získá kredence od node controlleru  
+euca-describe-availability-zones verbose ... ukáže virtuální počítače a jejich stav  
+euca-add-keypair mykey > ~/.euca/mykey.priv ... generování SSH páru klíčů  
+euca-authorize default -P tcp -p 22 -s 0.0.0./0 ... povolí SSH tok ze všech míst  
+euca-run-instances emi-A1 -k mykey -t c1.medium ... spustí image  
+wait -n5 euca-describe-instances ... kontroluje stav instance, aby jsme věděli, kdy nastartovala  
 
 ## [Vagrant](https://en.wikipedia.org/wiki/Vagrant_%28software%29)
 
-Virtualizacni konfigurator nad jednotlivymi virtualizacnimi resenimi.
+Virtualizační konfigurátor nad jednotlivými virtualizačními řešeními.
 
-# Virtualni masiny (pocitace) - VM
+## Virtuální stroje (počítače) – VM
 
-VM s Internet Expolorer - https://dev.modern.ie/tools/vms/linux/t
+VM s Internet Explorerem – https://dev.modern.ie/tools/vms/linux/t

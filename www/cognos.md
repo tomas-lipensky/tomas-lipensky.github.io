@@ -2,7 +2,7 @@
 title: Cognos BI
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [Cognos BI training](www.ibm.com/cognos/training)  
 [IBM Support page](https://www-947.ibm.com/support/entry/myportal/support)  
@@ -10,9 +10,9 @@ title: Cognos BI
 
 ## Cognos portfolio
 
-Cognos BI je zakladni produkt, jsou k dispozici dalsi placene nadstavby - FPM (financial performacne mangement) a nastroj pro KPI  
+Cognos BI je základní produkt, jsou k dispozici další placené nadstavby - FPM (financial performance management) a nástroj pro KPI  
 
-## Procesy, adresare, konfiguracni soubory
+## Procesy, adresáře, konfigurační soubory
 
 cgsServer ... External Report Server  
 BmtMDProviderMain ... Metadata Service - The metadata service handles metadata requests including lineage, queryMetadata, updateMetadata, and testDataSourceConnection.  
@@ -24,14 +24,14 @@ java org.apache.catalina.startup.Bootstrap ...
 
 ## Start/stop/status/info
 
-cogconfig.sh -stop ... stop Cognosu  
-cogconfig.sh -s ... start Cognosu  
-cogconfig.sh -s -nolockcheck -notest  
-cogbootstrapservice -stop -install_root=/usr/ibm/cognos/c10_64  
-cogbootstrapservice -start -install_root=/usr/ibm/cognos/c10_64  
-cogbootstrapservice -restart -install_root=/usr/ibm/cognos/c10_64  
-cogbootstrapservice -isrunning -install_root=/usr/ibm/cognos/c10_64 -stdoutLog=INFO ... status Cognosu  
-cogbootstrapservice -isrunning -install_root=/usr/ibm/cognos/c10_64 -stdoutLog=DEBUG ... status Cognosu - podrobny vypis testovanych sluzeb  
+`cogconfig.sh -stop` ... stop Cognosu  
+`cogconfig.sh -s` ... start Cognosu  
+`cogconfig.sh -s -nolockcheck -notest`  
+`cogbootstrapservice -stop -install_root=/usr/ibm/cognos/c10_64`  
+`cogbootstrapservice -start -install_root=/usr/ibm/cognos/c10_64`  
+`cogbootstrapservice -restart -install_root=/usr/ibm/cognos/c10_64`  
+`cogbootstrapservice -isrunning -install_root=/usr/ibm/cognos/c10_64 -stdoutLog=INFO` ... status Cognosu  
+`cogbootstrapservice -isrunning -install_root=/usr/ibm/cognos/c10_64 -stdoutLog=DEBUG` ... status Cognosu - podrobný výpis testovaných služeb  
 [Verze Cognosu](http://www-01.ibm.com/support/docview.wss?uid=swg21338694)  
 
 ## konfigurace cognosu

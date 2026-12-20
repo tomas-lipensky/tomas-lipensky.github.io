@@ -2,17 +2,17 @@
 title: Vagrant
 ---
 
-Abstrakcni vrstva pro virtualizacni reseni. Vagrant zajistuje jednotne
-ovladani mnoha virtualizacnich technologii - libvirt, virtualbox,
+Abstrakční vrstva pro virtualizační řešení. Vagrant zajišťuje jednotné
+ovládání mnoha virtualizačních technologií - libvirt, virtualbox,
 vmware, kvn atd.
 
-## prikazy
+## Příkazy
 
-vagrant init custom ... ziniciuje vagrant v aktualnim adresari - vytvori json soubor s parametrama  
+vagrant init custom ... ziniciuje vagrant v aktuálním adresáři - vytvoří json soubor s parametry  
 
-### Nastaveni VM aby podporovala Vagrant
+### Nastavení VM aby podporovala Vagrant
 
-```
+```bash
 adduser vagrant
 echo 'vagrant ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/vagrant
 mkdir -p /home/vagrant/.ssh
@@ -24,9 +24,9 @@ sed -e 's/^Defaults\(.*\)requiretty\(.*\)/#Defaults\1requiretty\2/' -i /etc/sudo
 sed -e 's/^Defaults\(.*\)visiblepw\(.*\)/#Defaults\1visiblepw\2/' -i /etc/sudoers
 ```
 
-## logy, debugging, ...
+## Logy, debugging
 
-export VAGRANT_LOG=debug ... zapne debug vypis Vagrantu  
+`export VAGRANT_LOG=debug` ... zapne debug výpis Vagrantu  
 
 ## Instalace
 
@@ -37,7 +37,7 @@ yum install libvirt-devel
 vagrant plugin install vagrant-libvirt --plugin-version 0.0.35
 ```
 
-## Priprava lib-virt boxu
+## Příprava lib-virt boxu
 
 ```bash
 mkdir /vagrant
@@ -69,8 +69,8 @@ tar cvzf custom_box.box ./metadata.json ./Vagrantfile ./box.img
 vagrant box add --name custom custom_box.box
 ```
 
-## Pripojeni na VM
+## Připojení na VM
 
-wget https://raw.githubusercontent.com/hashicorp/vagrant/master/keys/vagrant ... Stahne privatni Vagrant klic  
-chmod 600 vagrant ... nastavi dobra prava (necitelne pro ostatni)  
-ssh -p 2222 -i vagrant vagrant@127.0.0.1
+`wget https://raw.githubusercontent.com/hashicorp/vagrant/master/keys/vagrant` ... Stáhne privátní Vagrant klíč  
+`chmod 600 vagrant` ... nastaví dobrá práva (nečitelné pro ostatní)  
+`ssh -p 2222 -i vagrant vagrant@127.0.0.1`

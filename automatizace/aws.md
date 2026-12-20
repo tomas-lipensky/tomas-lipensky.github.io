@@ -11,7 +11,7 @@ StackSet ... templatou spravovaná množina Stacků, které mohou být v různý
 
 ## AWS CLI
 
-~/.aws/config ... Glogablí nastavení pro AWS CLI  
+~/.aws/config ... Glogáblí nastavení pro AWS CLI  
 ~/.aws/credentials ... kredence pro AWS CLI  
 `aws configure` ... nastaví kredence do konfiguračních souborů, interaktivní vstup  
 `aws configure --profile AAA` ... nastaví kredence pro profil AAA, může být název účtu  

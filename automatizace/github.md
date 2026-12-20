@@ -57,6 +57,7 @@ $![ github]( github.repository )
 $![ env]( env.MY_VARIABLE ) ... jsou tam i výchozí proměnné [https://docs.github.com/en/actions/reference/workflows-and-actions/variables](https://docs.github.com/en/actions/reference/workflows-and-actions/variables)  
 $![runner](runner.os)  
 $![matrix](matrix.version) ... provede krok několikrát, doplní data ze sekce matrix pro každý běh jiná  
+
 ### root sekce
 
 #### on

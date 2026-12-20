@@ -11,13 +11,13 @@ title: sport
 
 ### Jak
 
-[Jak mit silnejsi kolena](https://www.wikihow.cz/Jak-m%C3%ADt-siln%C4%9Bj%C5%A1%C3%AD-kolena)  
-[Jak na bolave kolena](https://www.youtube.com/watch?v=uTMqdHUFcOw)  
-[Cviky pri bolestech kolene](https://www.fyzioklinika.cz/navody-na-cviceni-vse/boli-me/koleno/cviky-pri-bolestech-kolene)  
+[Jak mít silnější kolena](https://www.wikihow.cz/Jak-m%C3%ADt-siln%C4%9Bj%C5%A1%C3%AD-kolena)  
+[Jak na bolavá kolena](https://www.youtube.com/watch?v=uTMqdHUFcOw)  
+[Cviky při bolestech kolene](https://www.fyzioklinika.cz/navody-na-cviceni-vse/boli-me/koleno/cviky-pri-bolestech-kolene)  
 
 ### Filmy a videa
 
-[Parta maraton](https://www.ceskatelevize.cz/porady/11437836026-parta-maraton/) - výzva z gauče na maraton  
+[Parta Maraton](https://www.ceskatelevize.cz/porady/11437836026-parta-maraton/) - výzva z gauče na maraton  
 
 ### Závody
 
@@ -30,7 +30,7 @@ title: sport
 [https://www.mudlife.cz/jak-trenovat](https://www.mudlife.cz/jak-trenovat) ... jak trénovat  
 [https://www.prekazkovysport.cz/zavodni-serie/terminovka/](https://www.prekazkovysport.cz/zavodni-serie/terminovka/) ... terminovky OCR  
 [https://kulturistika.ronnie.cz/c-29159-treninkovy-plan-na-prekazkove-zavody-iii-prekonavani-prekazek.html](https://kulturistika.ronnie.cz/c-29159-treninkovy-plan-na-prekazkove-zavody-iii-prekonavani-prekazek.html) ... posilovací tréningový plán  
-[https://domaciposilovna.cz/obecne-o-cviceni/extremni-prekazkove-behy-jak-trenovat-prvni-cast](https://domaciposilovna.cz/obecne-o-cviceni/extremni-prekazkove-behy-jak-trenovat-prvni-cast) ... treningový plán]]  
+[https://domaciposilovna.cz/obecne-o-cviceni/extremni-prekazkove-behy-jak-trenovat-prvni-cast](https://domaciposilovna.cz/obecne-o-cviceni/extremni-prekazkove-behy-jak-trenovat-prvni-cast) ... treningový plán  
 [https://www.sportigo.cz/6-tydenni-spartan-treninkovy-plan/](https://www.sportigo.cz/6-tydenni-spartan-treninkovy-plan/) ... treninkový plán  
 
 [Gladiator race](https://www.gladiatorrace.cz/)  
@@ -43,8 +43,8 @@ Urban challenge
 
 [Termínovka na svetbehu.cz](https://www.svetbehu.cz/terminovka/)  
 [Brněnské běhy](https://brnenskebehy.cz/zavody) ... série cca 5km Brněnských závodů  
-[https://www.olympijskybeh.cz/t-mobile olympijsky beh](https://www.olympijskybeh.cz/t-mobile olympijsky beh) ... 26.červen  
-[boskovicke behy](https://boskovice.sportujsnami.cz/) ... 1.květen  
+[Olympijský běh](https://www.olympijskybeh.cz/t-mobile) ... 26. červen  
+[boskovické běhy](https://boskovice.sportujsnami.cz/) ... 1. květen  
 [Jarní a podzimní běh Kamenkou](https://duckbar.cz/akce.html) ... březen/duben, září  
 [https://www.behejbrno.com/](https://www.behejbrno.com/) ... Brněnské závody, běží se kola  
 [Brněnský masakr](https://www.brnenskymasakr.cz/propozice/) ... 16 září  
@@ -64,7 +64,7 @@ Eda Kožušník
 
 ## Skate/scoot
 
-[skatespoty](https://skatespoty.cz/) - mista pro skate, koloběžku ci kolo na akrobacii  
+[skatespoty](https://skatespoty.cz/) - místa pro skate, koloběžku či kolo na akrobacii  
 
 ## Kolo
 
@@ -76,4 +76,4 @@ Eda Kožušník
 
 ## Vodáctví
 
-[Padler](https://www.padler.cz/turistika/38494-rozhovor-david-gros-dyje-je-vodacky-neobjevena-reka-na-ctyri-dny-pohodove-plavby/) a rozhovor o vodacke Dyji  
+[Padler](https://www.padler.cz/turistika/38494-rozhovor-david-gros-dyje-je-vodacky-neobjevena-reka-na-ctyri-dny-pohodove-plavby/) a rozhovor o vodácké Dyji  

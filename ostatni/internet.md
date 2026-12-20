@@ -12,12 +12,12 @@ title: internet
 
 ### Synchronizace souborů
 
-[dropbox](http://www.dropbox.com/) - Synchronizace FS pomoci vzdaleneho datoveho prostoru  
-[one.ubuntu.org](http://en.wikipedia.org/wiki/Ubuntu_One) - to same pro ubuntu  
+[dropbox](http://www.dropbox.com/) - Synchronizace FS pomocí vzdáleného datového prostoru  
+[one.ubuntu.org](http://en.wikipedia.org/wiki/Ubuntu_One) - totéž pro Ubuntu  
 
 ### IT magaziny
 
-[CIO](http://businessworld.cz/) - manazerzky ladeny IT magazin  
+[CIO](http://businessworld.cz/) - manažerský laděný IT magazín  
 [root.cz](http://www.root.cz/)  
 [linuxexpres](http://www.linuxexpres.cz/)  
 [Lupa.cz](http://www.lupa.cz/)  
@@ -39,12 +39,12 @@ title: internet
 
 [Elektronické informační zdroje MU](https://ezdroje.muni.cz/)  
 
-## Odkazy na me zname
+## Odkazy na mě známé
 
-[Mintakovy stranky](http://astronomia.zcu.cz/)  
-[Beerboys](http://www.beerboys.info/) nove stranky  
+[Mintakové stránky](http://astronomia.zcu.cz/)  
+[Beerboys](http://www.beerboys.info/) nové stránky  
 
-## Slovniky, prekladace, jazyky
+## Slovníky, překladače, jazyky
 
 [slovnik.seznam.cz](http://slovnik.seznam.cz/) - A,N,F,I,S,R  
 [A->C: slovnik](http://www.slovnik.cz/bin/ecd) + Lat+Esp  
@@ -53,10 +53,10 @@ title: internet
 [french.about.com/](http://french.about.com/)  
 [Dialoques](http://video.about.com/french/French-Dialogues--Directions.htm)  
 [www.la-conjugaison.fr](http://www.la-conjugaison.fr/)  
-[sogoodlanguages.com](http://www.sogoodlanguages.com/english/cs/blog/2015/07/17/prezentace-v-anglictine/) - Anglictina, i obchodni  
-[https://learnenglishkids.britishcouncil.org/short-stories/](https://learnenglishkids.britishcouncil.org/short-stories/) kratke dobre videa pro deti a zacatecniky  
-[https://lindat.mff.cuni.cz/services/translation/](https://lindat.mff.cuni.cz/services/translation/) - prekladac Lindat z Karlovy Univerzity, dobre preklady do cestiny  
-[https://www.deepl.com/translator#en/cs/Hello](https://www.deepl.com/translator#en/cs/Hello) - Prekladac DeepL - lepsi nez Google Translate  
+[sogoodlanguages.com](http://www.sogoodlanguages.com/english/cs/blog/2015/07/17/prezentace-v-anglictine/) - Angličtina, i obchodní  
+[https://learnenglishkids.britishcouncil.org/short-stories/](https://learnenglishkids.britishcouncil.org/short-stories/) krátké dobré videa pro děti a začátečníky  
+[https://lindat.mff.cuni.cz/services/translation/](https://lindat.mff.cuni.cz/services/translation/) - překladač Lindat z Karlovy Univerzity, dobré překlady do češtiny  
+[https://www.deepl.com/translator#en/cs/Hello](https://www.deepl.com/translator#en/cs/Hello) - Překladač DeepL - lepší než Google Translate  
 
 ## Multimédia
 
@@ -66,12 +66,12 @@ title: internet
 
 [https://bandzone.cz](https://bandzone.cz)  
 
-### Internetova radia
+### Internetová rádia
 
 [Odkazy ze seznamu](http://dir.seznam.cz/Zabava_a_hry/Radio/Internetove_radia/)  
 [TurnUpTheSka](http://www.turnuptheska.com/)  
-[Cesky Rozhlas](http://www.ceskyrozhlas.cz/)  
-[Navod na vyrobu WiFi radia](http://pandatron.cz/?1473&projekt_wifi_radia_i_-_uvod)  
+[Český Rozhlas](http://www.ceskyrozhlas.cz/)  
+[Návod na výrobu WiFi rádia](http://pandatron.cz/?1473&projekt_wifi_radia_i_-_uvod)  
 
 ### Filmy, seriály, streamování
 
@@ -85,47 +85,47 @@ title: internet
 [mesec.cz](http://www.mesec.cz/)  
 [penize.cz](http://www.penize.cz/)  
 
-## Vyhledavaci sluzby
+## Vyhledávací služby
 
 [www.seznam.cz](http://www.seznam.cz/)  
 [google.cz](http://www.google.cz)  
-[alenka.cz](http://www.alenka.cz/) - vyhledacvac skrz ostatni vyhledavace  
+[alenka.cz](http://www.alenka.cz/) - vyhledávač skrz ostatní vyhledávače  
 
-## Cestovani
+## Cestování
 
-[Hostely ve Fr a v Evrope](http://www.hihostels.com/dba/list.php?lang=E)  
+[Hostely ve Fr a v Evropě](http://www.hihostels.com/dba/list.php?lang=E)  
 [Recenze hotelu ve Fr](http://www.tripadvisor.fr)  
-[https://www.airbnb.cz](https://www.airbnb.cz) - Ubytovani na cestach  
-[https://www.booking.com](https://www.booking.com) - Ubytovani na cestach  
+[https://www.airbnb.cz](https://www.airbnb.cz) - Ubytování na cestách  
+[https://www.booking.com](https://www.booking.com) - Ubytování na cestách  
 [https://www.agoda.com](https://www.agoda.com) - Jako Booking, jine hotely  
-[https://www.airbdb.com](https://www.airbdb.com) - pronajimani soukromych bytu atd  
+[https://www.airbdb.com](https://www.airbdb.com) - pronajímání soukromých bytů atd  
 [https://www.pitchup.com/search/?within=40&q=portsmouth&type=7](https://www.pitchup.com/search/?within=40&q=portsmouth&type=7) - Kempy v UK  
-[https://ticket.southernrailway.com/](https://ticket.southernrailway.com/) ... jizdenky na vlak v jizni Anglii  
-[https://www.prahaneznama.cz/](https://www.prahaneznama.cz/) ... Praha znama neznama - Prazske ctvrti  
-[https://www.mapotic.com/praha-neznama/](https://www.mapotic.com/praha-neznama/) ... Praha znama neznama na Mapotic (mapy)  
+[https://ticket.southernrailway.com/](https://ticket.southernrailway.com/) ... jízdenky na vlak v jižní Anglii  
+[https://www.prahaneznama.cz/](https://www.prahaneznama.cz/) ... Praha známá neznámá - Pražské čtvrti  
+[https://www.mapotic.com/praha-neznama/](https://www.mapotic.com/praha-neznama/) ... Praha známá neznámá na Mapotic (mapy)  
 [Interaktivní mapa vlaků v ČR](https://mapy.spravazeleznic.cz/vlaky), [SK](https://mapa.zsr.sk/index.aspx), [AT](https://fahrplan.oebb.at/webapp/), [GB](https://www.map.signalbox.io/), [FR](https://carto.tchoo.net/), [CH](https://transitflow.ch/), [SE](https://www.trafikverket.se/trafikinformation/tagkarta/), [NL](https://treinposities.nl/), [EE](https://elron.ee/#trainmap), [DK](https://www.rejseplanen.dk/bin/help.exe/mn?L=vs_livemap&tpl=fullscreenmap&view=dsb&responsive=1&custom=denmark), [DE](https://mobility.portal.geops.io/world.geops.transit)  
 Aplikace: NaVlak - aktuální odjezdy vlaků  
 Mapy: MapFactor Navigator, Cyclers, Waze, Mapy
 
-## Bydleni:
+## Bydlení
 
 [Freedomky](http://freedomky.cz/cs)  
-[Dalsi modularni domky](http://www.koma-modular-construction.cz/)  
+[Další modulární domky](http://www.koma-modular-construction.cz/)  
 [Uniko Zlin](http://www.unikozlin.cz/novinky.htm)  
 
-#### Materialy
+### Materiály
 
-[Drevoplast](http://drevo-plast.eu/sk/)  
+[Dřevoplast](http://drevo-plast.eu/sk/)  
 [BSH Hranoly](http://www.hapex.cz/stavebni-drevomaterialy/lepene-konstrukcni-hranoly-BSH)  
 [KVH a DUO-TRIO Hranoly](http://www.raj-dreva.cz/produkty/konstrukcni-hranoly-kvh-duo-trio-bsh/)  
 [Vyztuzena PVC Folie SIKA](http://cze.sika.com/cs/produkty_a_reseni/stavebnictvi/02a011/02a011sa04.html)  
 
-## casopisy, noviny
+## časopisy, noviny
 
 [svetvedy.cz](http://www.svetvedy.cz)  
 [Reboot](http://www.reboot.cz/)  
 [zive.cpress.cz](http://zive.cpress.cz/)  
-[neviditelny pes](http://neviditelnypes.lidovky.cz/)  
+[neviditelný pes](http://neviditelnypes.lidovky.cz/)  
 [www.idnes.cz](http://www.idnes.cz/)  
 [www.ihned.cz](http://www.ihned.cz/)  
 [www.ctk.cz](http://www.ctk.cz/)  
@@ -134,16 +134,16 @@ Mapy: MapFactor Navigator, Cyclers, Waze, Mapy
 [www.latribune.fr/](http://www.latribune.fr/)  
 [wordpress](https://setrouver.wordpress.com/)  
 
-## Pocasi
+## Počasí
 
 [yr.no](http://www.yr.no/place/Czech_Republic/South_Moravia/Brno/)  
 [pocasi.idnes.cz](http://pocasi.idnes.cz)  
 
-## Zabava
+## Zábava
 
-[vtipnik.cz](vtipnik.cz)  
+[vtipník.cz](http://vtipnik.cz)  
 
-## Vareni
+## Vaření
 
 [jehnecimaso.cz](http://www.jehnecimaso.cz)  
 [trebonskykapr.cz](http://www.trebonskykapr.cz)  
@@ -151,35 +151,35 @@ Mapy: MapFactor Navigator, Cyclers, Waze, Mapy
 ## Ekologie
 
 [Veronica](http://www.veronica.cz)  
-[Blesi trhy na prodej nepotrebnych veci](http://www.vetesnictvi.info/)  
+[Bleší trhy na prodej nepotřebných věcí](http://www.vetesnictvi.info/)  
 
 ## Pomoc v nouzi, charita atd
 
-[Obcanska poradna Brno - socialni poradenstvi, dluhy atd.](http://www.poradnabrno.eu)  
-[Skutecny darek - darovani charity](http://www.skutecnydarek.cz/)  
+[Občanská poradna Brno - sociální poradenství, dluhy atd.](http://www.poradnabrno.eu)  
+[Skutečný dar - darování charity](http://www.skutecnydarek.cz/)  
 [rozvojovka.cz](http://www.rozvojovka.cz/)  
 
-## Tvoreni a hrani
+## Tvoření a hraní
 
 [pinterest](http://cz.pinterest.com)  
 [ireceptar.cz](http://www.ireceptar.cz/)  
-[Omalovanky a jine na i-creative.cz](http://www.i-creative.cz/2008/02/22/dopravni-prostredky/)  
+[Omalovánky a jiné na i-creative.cz](http://www.i-creative.cz/2008/02/22/dopravni-prostredky/)  
 
-## Nastroje na spolupraci
+## Nástroje na spolupráci
 
-[Formularova sluzba](https://akkroo.com) ... vytvareni, sdileni a vyplnovani formularu napr. pro ruzne udalosti, akce atd.  
+[Formulářová služba](https://akkroo.com) ... vytváření, sdílení a vyplňování formulářů např. pro různé události, akce atd.  
 [Strawpool](https://www.strawpoll.me) ... Webove hlasovani  
-[Doodle](http://www.doodle.com) ... vybirani terminu pro akce - hlasovani  
+[Doodle](http://www.doodle.com) ... vybrání termínu pro akce - hlasování  
 
 ## Brno
 
 [Brno ocima Brnaku](https://ticbrno.cz/mojebrno)  
 
-## Zajimave audio/video
+## Zajímavé audio/video
 
 jocko willink - YouTube  
 
-## volne (zadarmo) media - obrazky, zvuky, videa
+## volné (zdarma) média - obrázky, zvuky, videa
 
 [https://pixabay.com/cs/](https://pixabay.com/cs/)  
 [https://unsplash.com/](https://unsplash.com/)  

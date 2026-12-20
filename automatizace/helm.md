@@ -21,17 +21,13 @@ velikost: .Values.obraz.velikost
 obraz: {{ include "TL.vypisObraz" $ }}
 ```
 
-### if
-
-```helm
-{{ if eq .Values.hodnota "ahoj"}}
+## {{ if eq .Values.hodnota "ahoj"}}
   # Něco
 {{ else if eq .Values.hodnota "cau" }}
   # Něco
 {{ else }}
   # Jinak
 {{ end }}
-```
 
 ### with
 
@@ -85,7 +81,7 @@ list $ .
 
 contains "rn" "Brno" ... true, když řetězec obsahuje podřetězec rn  
 hasPrefix "Brn" .Value.mesto ... true, když řetězec obsahuje prefix Brn  
-hasSuffin "no" "Brno" ... true, když řetězec onsahuje koncovku no  
+hasSuffix "no" "Brno" ... true, když řetězec obsahuje koncovku no  
 and () () ... logický a operátor  
 or () () ... logické nebo  
 not () ... negace  
@@ -93,7 +89,7 @@ not () ... negace
 ### řetězce
 
 cat "ahoj" "muj" "kamaráde" ... spojí texty do jednoho řetězce, tedy "ahoj muj kamarade"  
-indent 2 ... udsadí text 2 mezerama  
+indent 2 ... udělá odsazení text 2 mezerama  
 nindent 4 ... udělá nový řádek a odsazení 4 mezery  
 randAlphaNum uses 0-9a-zA-Z
 randAlpha uses a-zA-Z

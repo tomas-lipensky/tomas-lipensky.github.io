@@ -16,7 +16,7 @@ title: azurerestapi
 [Malá ukázka REST API](https://docs.microsoft.com/en-us/azure/monitoring-and-diagnostics/monitoring-rest-api-walkthrough) – metriky virtuálních počítačů  
 [Seznam metrik](https://docs.microsoft.com/en-us/rest/api/monitor/metrics/list)  
 [Generování zcela vlastních metrik](https://docs.microsoft.com/en-us/azure/azure-monitor/platform/metrics-custom-overview), včetně popisu API  
-[https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat](https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat) ... https://api.loganalytics.io/ – API pro Log Analytics s novými příkazy Kusto Query Language  
+[https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat](https://dev.loganalytics.io/documentation/Using-the-API/RequestFormat) ... <https://api.loganalytics.io/> – API pro Log Analytics s novými příkazy Kusto Query Language  
 
 ## Storage API
 
@@ -24,22 +24,22 @@ title: azurerestapi
 
 ## REST API & PowerShell
 
-Connect-AzAccount  
-$context = Get-AzSubscription -SubscriptionName Predplatne | Set-AzContext  
-$cache = $context.TokenCache  
-$cacheItem = $cache.ReadItems()  
-$token = ($cacheItem | where { $_.Resource -eq "https://management.core.windows.net/" }).accessToken  
-$Headers = @{}  
-$Headers.Add("Authorization","Bearer  $($token)")  
-$ResourceGroupApiUri = "https://management.azure.com/subscriptions/$($context.Subscription)/resourcegroups?api-version=2017-05-10"  
-$ResourceGroups = Invoke-RestMethod -Method Get -Uri $ResourceGroupApiUri -Headers $Headers  
-Invoke-RestMethod -Method Put -ContentType "application/json" -Headers $Headers -Uri $URL -Body $json_ss
+`Connect-AzAccount`  
+`$context = Get-AzSubscription -SubscriptionName Predplatne | Set-AzContext`  
+`$cache = $context.TokenCache`  
+`$cacheItem = $cache.ReadItems()`  
+`$token = ($cacheItem | where { $_.Resource -eq "https://management.core.windows.net/" }).accessToken`  
+`$Headers = @{}`  
+`$Headers.Add("Authorization","Bearer  $($token)")`  
+`$ResourceGroupApiUri = "https://management.azure.com/subscriptions/$($context.Subscription)/resourcegroups?api-version=2017-05-10"`  
+`$ResourceGroups = Invoke-RestMethod -Method Get -Uri $ResourceGroupApiUri -Headers $Headers`  
+`Invoke-RestMethod -Method Put -ContentType "application/json" -Headers $Headers -Uri $URL -Body $json_ss`
 
 ## REST API & Bash
 
-az login  
-TOKEN=$(az account get-access-token | jq .accessToken | sed -e 's/"//g') ... zde získáme token Bearer  
-curl --location -H "Content-Type: application/json" -H 'Authorization: Bearer $TOKEN'  -X GET 'https://management.azure.com/subscriptions/YYY/providers/Microsoft.Compute/skus?api-version=2019-04-01'  
+`az login`  
+`TOKEN=$(az account get-access-token | jq .accessToken | sed -e 's/"//g')` ... zde získáme token Bearer  
+`curl --location -H "Content-Type: application/json" -H 'Authorization: Bearer $TOKEN'  -X GET 'https://management.azure.com/subscriptions/YYY/providers/Microsoft.Compute/skus?api-version=2019-04-01'`  
 
 ### SavedSearches 2017-03-03 - update/create
 

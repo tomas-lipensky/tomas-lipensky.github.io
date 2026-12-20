@@ -5,6 +5,6 @@ title: Monitoring
 [ITM - IBM Tivoli Monitoring](itm.html)  
 [Nagios](nagios.html)  
 [HPOM](hpom.html)  
-ELK Stack - Monitoring zalozeny na Elasicsearch - prohledavaci sluzba, sberac udalosti (logu, .. (logstash,...)) a analyze - Kibana  
+ELK Stack – Monitoring založený na Elasticsearch – prohledávací služba, sběrač událostí (logu, .. (logstash,...)) a analýza – Kibana  
 BMC Patrol  
 Xymon  

@@ -2,56 +2,56 @@
 title: WebSphere Application Server
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[WAS - System requirements](http://www-01.ibm.com/support/docview.wss?uid=swg27006921)  
-[Dokumenty k WAS](ftp://ftp.software.ibm.com/software/webserver/appserv/library/)  
-[http://download.boulder.ibm.com/ibmdl/pub/software/websphere/wasce/updates/](http://download.boulder.ibm.com/ibmdl/pub/software/websphere/wasce/updates/) ... update k WASCE  
-[Trial verze WebSphere Application Server](http://www.ibm.com/developerworks/downloads/ws/was/?S_TACT=105AGX28&S_CMP=TRIALS)  
-[Mnoho dokumentace k WAS](ftp://ftp.software.ibm.com/software/webserver/appserv/library/)  
-[IBM Support Assistant](http://www-01.ibm.com/support/docview.wss?uid=swg24020502) for WebSphere Application Server  
-AST ([L](http://www-01.ibm.com/support/docview.wss?uid=swg24014242),[W](http://www-01.ibm.com/support/docview.wss?uid=swg24014241)) - Application Server Toolkit ([L](ftp://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/local/refreshpacks/ast61/rp611/esd.image.ast.linux.zip), [W](ftp://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/local/refreshpacks/ast61/rp611/esd.image.ast.win32.zip))  
-[RAD](http://www.ibm.com/developerworks/downloads/r/rad/?S_TACT=105AGX23&S_CMP=DWNL) - IBM Rational Application Developer - Trial  
-[WebSphere Application Server Version 6.1 Information Center](http://publib.boulder.ibm.com/infocenter/wasinfo/v6r1/index.jsp?topic=/com.ibm.websphere.nd.doc/info/welcome_nd.html)  
-[Connection pooling](http://www-01.ibm.com/software/webservers/appserv/whitepapers/connection_pool.pdf)  
-[Redbook - Production Topologies for WebSphere Process Server and WebSphere ESB V6](http://www.redbooks.ibm.com/redbooks/pdfs/sg247413.pdf)  
-[IBM DevelopersWork](http://www.ibm.com/developerworks/views/websphere/libraryview.jsp) - Clanky k WebSphere  
-[Global WebSphere Comunity](http://www.websphereusergroup.org/)  
+[WAS - System requirements](http://www-01.ibm.com/support/docview.wss?uid=swg27006921)
+[Dokumenty k WAS](ftp://ftp.software.ibm.com/software/webserver/appserv/library/)
+[http://download.boulder.ibm.com/ibmdl/pub/software/websphere/wasce/updates/](http://download.boulder.ibm.com/ibmdl/pub/software/websphere/wasce/updates/) ... update k WASCE
+[Trial verze WebSphere Application Server](http://www.ibm.com/developerworks/downloads/ws/was/?S_TACT=105AGX28&S_CMP=TRIALS)
+[Mnoho dokumentace k WAS](ftp://ftp.software.ibm.com/software/webserver/appserv/library/)
+[IBM Support Assistant](http://www-01.ibm.com/support/docview.wss?uid=swg24020502) for WebSphere Application Server
+AST ([L](http://www-01.ibm.com/support/docview.wss?uid=swg24014242),[W](http://www-01.ibm.com/support/docview.wss?uid=swg24014241)) - Application Server Toolkit ([L](ftp://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/local/refreshpacks/ast61/rp611/esd.image.ast.linux.zip), [W](ftp://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/local/refreshpacks/ast61/rp611/esd.image.ast.win32.zip))
+[RAD](http://www.ibm.com/developerworks/downloads/r/rad/?S_TACT=105AGX23&S_CMP=DWNL) - IBM Rational Application Developer - Trial
+[WebSphere Application Server Version 6.1 Information Center](http://publib.boulder.ibm.com/infocenter/wasinfo/v6r1/index.jsp?topic=/com.ibm.websphere.nd.doc/info/welcome_nd.html)
+[Connection pooling](http://www-01.ibm.com/software/webservers/appserv/whitepapers/connection_pool.pdf)
+[Redbook - Production Topologies for WebSphere Process Server and WebSphere ESB V6](http://www.redbooks.ibm.com/redbooks/pdfs/sg247413.pdf)
+[IBM DevelopersWork](http://www.ibm.com/developerworks/views/websphere/libraryview.jsp) - Články k WebSphere
+[Global WebSphere Community](http://www.websphereusergroup.org/)
 
-## Interni odkazy
+## Interní odkazy
 
 [WAS - troubleshooting](was-troubleshoot.html)
 
 ## Komponenty
 
-WebSphere Stand alone - typ profilu, ktery hostuje aplikace a neni managovany jinym procesem  
-Federated Application Server - (federovany node) typ profilu, ktery hostuje aplikace a je managovany jinym profilem (procesem) - Konfiguracni mnozina je cela (cell)  
-Deployment Manager - (dmgr) typ profilu, ktery nehostuje aplikace ale managuje vsechny profily v cele  
-Node Agent - nehostuje aplikace ale je prostrednik mezi dmgr a federovanymi nody  
-Administrative Agent, Job manager, Secure proxy server  
+WebSphere Stand alone - typ profilu, který hostuje aplikace a není spravován jiným procesem
+Federated Application Server - (federovaný node) typ profilu, který hostuje aplikace a je spravován jiným profilem (procesem) - Konfigurační množina je celá (cell)
+Deployment Manager - (dmgr) typ profilu, který nehostuje aplikace, ale spravuje všechny profily v cele
+Node Agent - nehostuje aplikace, ale je prostředník mezi dmgr a federovanými nody
+Administrative Agent, Job manager, Secure proxy server
 
 ## Instalace/odinstalace/aplikace oprav
 
-Pro nalezeni WebSphere Aplikacniho Serveru (WAS) je uzitecne vyjmenovat obvykle cesty k WAS soucastem:
+Pro nalezení WebSphere Aplikačního Serveru (WAS) je užitečné vyjmenovat obvykle cesty k WAS součástem:
 
 <dl>
-PLUGIN=/usr/WebSphere/Plugin|/opt/WebSphere/VERZE/Plugin ... AIX|Linux WebSphere HTTP Plugin adresar
-WAS=/usr/IBM/WebSphere/AppServer|/usr/Websphere|/opt/IBM/WebSphere/AppServer|C:\program Files\IBM\WebSphere\AppServer ... AIX|AIX|Linux|Win WebSphere AS adresar
-PROFILY=/usr/Websphere/profiles|/opt/IBM/Websphere/profiles ... AIX|Linux WAS adresar s profilama
-PROFIL=$PROFILY/PROFIL ... Adresar s profilem Aplikacniho Serveru WAS
-UI=/opt/IBM/WebSphere/UpdateLinstaller ... Adresar s Update Installerem
-WAS/wstemp ... docasna data administracni konzoly
+PLUGIN=/usr/WebSphere/Plugin|/opt/WebSphere/VERZE/Plugin ... AIX|Linux WebSphere HTTP Plugin adresář
+WAS=/usr/IBM/WebSphere/AppServer|/usr/Websphere|/opt/IBM/WebSphere/AppServer|C:\program Files\IBM\WebSphere\AppServer ... AIX|AIX|Linux|Win WebSphere AS adresář
+PROFILY=/usr/Websphere/profiles|/opt/IBM/Websphere/profiles ... AIX|Linux WAS adresář s profilama
+PROFIL=$PROFILY/PROFIL ... Adresář s profilem Aplikačního Serveru WAS
+UI=/opt/IBM/WebSphere/UpdateInstaller ... Adresář s Update Installerem
+WAS/wstemp ... dočasná data administrační konzoly
 </dl>
 
-V pripade nainstalovanych balicku s WAS, lze hledat nasledujici:
+V případě nainstalovaných balíčků s WAS, lze hledat následující:
 
 <dl>
-lslpp -l | grep WSBAA ... WebSphere Base - Aplikacni server
+lslpp -l | grep WSBAA ... WebSphere Base - Aplikační server
 rpm -qa | grep WSIHS ... WebSphere IBM Http Server
 lslpp -l | grep WSPAA ... WebSphere Plugin - Plugin WAS pro HTTP server
 </dl>
 
-#### Architektura
+### Architektura
 
 Deployment Manager - DMgr - Administracni centralni bod mnoha aplikacnich serveru v administracni skupine - Cell - soucast WAS ND edice (Network Deployment)  
 Nodeagent - JVM ktere dela prostrednika mezi DMgr a jednotlivymi servery - spousti, zastavuje, prenasi konfiguraci (synchronizuje)  
@@ -59,170 +59,170 @@ Aplikacni servery - bud standalone - administruje se kazdy sam, nebo soucasti Ce
 [CIM](http://www.ibm.com/support/knowledgecenter/SSAW57_8.0.0/com.ibm.websphere.installation.nd.doc/info/ae/ae/tins_cim_overview.html) - Centram Installation Manager - centralni misto na instalace, updaty a uninstalace AS  
 [Job Manager](https://www.ibm.com/support/knowledgecenter/SS7K4U_8.5.5/com.ibm.websphere.nd.doc/ae/cagt_jobmanager.html) - administracni misto na posilani administracnich ukolu pro AS registrovanych v administracnich agentech ([admin agent](https://www.ibm.com/support/knowledgecenter/SS7K4U_8.5.5/com.ibm.websphere.nd.doc/ae/cagt_adminagent.html)) nebo DMgr. Popis v Redbooku [Flexible Management](http://www.redbooks.ibm.com/redpapers/pdfs/redp4839.pdf)  
 
-#### Instalace
+### Instalace
 
-$PATH_TO_INSTALL_MEDIUM/WAS/install ... Instalace pomoci grafickeho pruvodce  
-$PATH_TO_INSTALL_MEDIUM/WAS/install -options [response.txt](response.txt) -silent ... ticha instalace bez grafiky  
-~/waslogs/* ... logy z instalace - Je treba prepinac traceLevel=INFO pod UNIXem  
-C:\Docoments and settings\Administrator\Local settings\Temp\niflogs ... logy z instalace pod Win  
-$WAS/logs/install/log.txt ... log instalace  
+$PATH_TO_INSTALL_MEDIUM/WAS/install ... Instalace pomocí grafického průvodce
+$PATH_TO_INSTALL_MEDIUM/WAS/install -options [response.txt](response.txt) -silent ... tichá instalace bez grafiky
+~/waslogs/* ... logy z instalace - Je třeba přepínač traceLevel=INFO pod UNIXem
+C:\Documents and settings\Administrator\Local settings\Temp\niflogs ... logy z instalace pod Win
+$WAS/logs/install/log.txt ... log instalace
 
 #### Odinstalace
 
-$WAS/_uninst/uninstall -silent ... odinstalace WASu  
+$WAS/_uninst/uninstall -silent ... odinstalace WASu
 
-#### Aplikace oprav, update
+### Aplikace oprav, update
 
-Spustit **IBM Update Installer** - pruvodce instalaci update-u pro WAS, IHS, ..:
-$UI/update.sh ... spusti UpdateInstaller pruvodce  
-$WAS/bin/versionInfo.sh ... Verze WASu  
+Spustit **IBM Update Installer** - průvodce instalací update-u pro WAS, IHS, ..:
+$UI/update.sh ... spustí UpdateInstaller průvodce
+$WAS/bin/versionInfo.sh ... Verze WASu
 $WAS/logs/update/$VERZE/updatelog.txt
 
-## Webove sluzby
+## Webové služby
 
-http://HOSTNAME:9060/admin ... Administracni konzola na Manazeru Distribuovanych serveru  
-https://HOSTNAME:9043/admin ... Administracni konzola na Manazeru Distribuovanych serveru - SSL  
-http://HOSTNAME:9060/ibm/console ... Administracni konzola na Standalone aplikacnim serveru  
-http://localhost:9080/bpc ... Portal WPC - WebSphere Process Serveru  
-http://localhost:9080/snoop ... test interniho HTTP transportu  
-http://localhost:9080/WSamples  
-http://localhost:9080/PlantsByWebSphere  
-https://localhost:9443/snoop ... test SSL HTTPS transportu  
+http://HOSTNAME:9060/admin ... Administrační konzola na Manažeru Distribuovaných serverů
+https://HOSTNAME:9043/admin ... Administrační konzola na Manažeru Distribuovaných serverů - SSL
+http://HOSTNAME:9060/ibm/console ... Administrační konzola na Standalone aplikačním serveru
+http://localhost:9080/bpc ... Portal WPC - WebSphere Process Serveru
+http://localhost:9080/snoop ... test interního HTTP transportu
+http://localhost:9080/WSamples
+http://localhost:9080/PlantsByWebSphere
+https://localhost:9443/snoop ... test SSL HTTPS transportu
 
 ## WAS: Start/Stop/Status
 
-$WAS/bin/* ... binarky z tohoto adresare spousti akce na vychozi (default) profil, pokud se nezada jinak. Stejne binarky jsou v $PROFIL/bin a ty se spousti na dany profil  
-$PROFIL/bin/serverStatus -all ... Vypise status vsech serveru  
-$PROFIL/firststeps/firststeps.sh ... prvni kroky po instalaci profilu v WAS - zakladni konfigurace profilu, start/stop  
-$PROFIL/bin/startNode.sh NODE ... Spusti node NODE v distribuovanem systemu  
-$PROFIL/bin/startServer.sh AppServerN ... Spusti aplikacni server AppServerN v profilu PROFIL  
-$PROFIL/bin/startManager.sh ... spusti Deployment manager  
-$PROFIL/bin/stopServer.sh ... zastaveni Aplikacniho serveru  
-$PROFIL/bin/stopNode.sh NODE ... Spusti node NODE v distribuovanem systemu  
-$PROFIL/bin/stopManager.sh ... spusti Deployment manager  
-$IBMHTTP/bin/apachectl start ... start IBMhttp server po startu WAS  
+$WAS/bin/* ... binárky z tohoto adresáře spouští akce na výchozí (default) profil, pokud se nezadá jinak. Stejně binárky jsou v $PROFIL/bin a ty se spouští na daný profil
+$PROFIL/bin/serverStatus -all ... Vypíše status všech serverů
+$PROFIL/firststeps/firststeps.sh ... první kroky po instalaci profilu v WAS - základní konfigurace profilu, start/stop
+$PROFIL/bin/startNode.sh NODE ... Spustí node NODE v distribuovaném systému
+$PROFIL/bin/startServer.sh AppServerN ... Spustí aplikační server AppServerN v profilu PROFIL
+$PROFIL/bin/startManager.sh ... spustí Deployment manager
+$PROFIL/bin/stopServer.sh ... zastavení Aplikačního serveru
+$PROFIL/bin/stopNode.sh NODE ... Spustí node NODE v distribuovaném systému
+$PROFIL/bin/stopManager.sh ... spustí Deployment manager
+$IBMHTTP/bin/apachectl start ... start IBMhttp server po startu WAS
 
-## WAS: konfiguracni binarky
+## WAS: konfigurační binárky
 
-$WAS/bin/* ... binarky z tohoto adresare spousti akce na vychozi (default) profil, pokud se nezada jinak. Stejne binarky jsou v $PROFIL/bin a ty se spousti na dany profil  
-$PROFIL/bin/ProfileCreatcd or/pctPLATFORM ... Profile Creation Wizard  
-$PROFIL/firststeps/firststeps.sh ... Graficky nastroj - prvni kroky po instalaci profilu v WAS - zakladni konfigurace profilu, start/stop, ivt, pmt, stusteni prikladu a admin konzoly, odkaz na infocentrum  
-$PROFIL/bin/migration.sh ... Migration Wizard  
-$PROFIL/bin/ivt.sh ... Installation Verification Test  
-$PROFIL/bin/ivt.sh server1 default -p 9081 -host myhost  
-$PROFIL/bin/pmt.sh ... Profile Management Tool - graficky nastroj na vytvareni profilu  
+$WAS/bin/* ... binárky z tohoto adresáře spouští akce na výchozí (default) profil, pokud se nezadá jinak. Stejně binárky jsou v $PROFIL/bin a ty se spouští na daný profil
+$PROFIL/bin/ProfileCreator/pctPLATFORM ... Profile Creation Wizard
+$PROFIL/firststeps/firststeps.sh ... Grafický nástroj - první kroky po instalaci profilu v WAS - základní konfigurace profilu, start/stop, ivt, pmt, spuštění příkladů a admin konzoly, odkaz na infocentrum
+$PROFIL/bin/migration.sh ... Migration Wizard
+$PROFIL/bin/ivt.sh ... Installation Verification Test
+$PROFIL/bin/ivt.sh server1 default -p 9081 -host myhost
+$PROFIL/bin/pmt.sh ... Profile Management Tool - grafický nástroj na vytváření profilů
 
-$WAS/java/bin/java -cp ws_runtime.jar com.ibm.ws.security.util.PasswordEncoder secret ... zakoduje heslo ve verzi 6.1  
-$WAS/java/bin/java -cp ws_runtime.jar com.ibm.ws.security.util.PasswordDecoder {xor}LDo8LTor ... rozkoduje heslo ve verzi 6.1  
-$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar::ras.jar:wsexception.jar:bootstrap.jar:emf.jar:ffdc.jar com.ibm.ws.security.util.PasswordEncoder secret ... zakoduje heslo secret ve verzi 6  
-$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar::ras.jar:wsexception.jar:bootstrap.jar:emf.jar:ffdc.jar com.ibm.ws.security.util.PasswordDecoder {xor}LDo8LTor ... rozkoduje heslo {xor}LDo8LTor ve verzi 6  
-${WAS_HOME}/java/bin/java -Djava.ext.dirs=${WAS_HOME}/plugins:${WAS_HOME}/lib com.ibm.ws.security.util.PasswordDecoder {xor}JycnJycnJyc= ... dalsi moznost  
-$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar com.ibm.ws.security.util.PasswordEncoder secret ... zakoduje heslo secret ve verzi 5  
-$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar com.ibm.ws.security.util.PasswordDecoder {xor}LDo8LTor ... rozkoduje heslo {xor}LDo8LTor ve verzi 5  
-$WAS/bin/PropFilePasswordEncoder $PROFIL/properties/soap.client.props com.ibm.SOAP.liginPassword ... zakoduje heslo v souboru s heslem pro wsadmin  
-$PROFIL/bin/addNode.sh DMGRSERVER DMGRPORT ... federace nodu v profilu PROFIL k bunce (cell) spravovane DMGR DMGRSERVER s SOAP portem DMGRPORT  
-$PROFIL/bin/removeNode.sh DMGRSERVER DMGRPORT ... odtrzeni nodu v profilu PROFIL od bunce (cell) spravovane DMGR  
-$PROFIL/bin/renameNode.sh DMGRSERVER DMGRPORT NOVEJMENO ... Prejmenovani nodu v profilu PROFIL v bunce (cell) spravovane DMGR na NOVEJMENO  
-$PROFIL/bin/syncNode.sh DMGRSERVER DMGRPORT ... Synchronizace nastaveni **STOPLEHO** nodu v profilu PROFIL v bunce (cell) spravovane DMGR podle konfigurace na DMGR
-$PROFIL/bin/syncNode.sh DMGRSERVER DMGRPORT -stopservers -restart ... Automaticky stopne servery, zesynchronizuje a nastartuje servery  
-$PROFIL/bin/backupConfig.sh ... zazalohovani profilu  
-$PROFIL/bin/restoreConfig.sh ... obnoveni profilu ze zalohy  
-$WAS/bin/manageprofiles.sh -help ... spravce profilu - vytvareni/mazani/vypis/informace. Stejne prepinace jako u wasporfile + neco navic  
-$WAS/bin/manageprofiles.sh -setDefaultName PROFIL ... nastavi vychozi profil  
-$WAS/bin/manageprofiles.sh -backupProfile PROFIL ... zazalohuje profil  
-$WAS/bin/manageprofiles.sh -restoreProfile PROFIL ... obnovi profil ze zalohy  
+$WAS/java/bin/java -cp ws_runtime.jar com.ibm.ws.security.util.PasswordEncoder secret ... zakóduje heslo v verzi 6.1
+$WAS/java/bin/java -cp ws_runtime.jar com.ibm.ws.security.util.PasswordDecoder {xor}LDo8LTor ... rozkóduje heslo v verzi 6.1
+$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar::ras.jar:wsexception.jar:bootstrap.jar:emf.jar:ffdc.jar com.ibm.ws.security.util.PasswordEncoder secret ... zakóduje heslo secret v verzi 6
+$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar::ras.jar:wsexception.jar:bootstrap.jar:emf.jar:ffdc.jar com.ibm.ws.security.util.PasswordDecoder {xor}LDo8LTor ... rozkóduje heslo {xor}LDo8LTor v verzi 6
+${WAS_HOME}/java/bin/java -Djava.ext.dirs=${WAS_HOME}/plugins:${WAS_HOME}/lib com.ibm.ws.security.util.PasswordDecoder {xor}JycnJycnJyc= ... další možnost
+$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar com.ibm.ws.security.util.PasswordEncoder secret ... zakóduje heslo secret v verzi 5
+$WAS/java/bin/java -cp securityimpl.jar:iwsorb.jar com.ibm.ws.security.util.PasswordDecoder {xor}LDo8LTor ... rozkóduje heslo {xor}LDo8LTor v verzi 5
+$WAS/bin/PropFilePasswordEncoder $PROFIL/properties/soap.client.props com.ibm.SOAP.loginPassword ... zakóduje heslo v souboru s heslem pro wsadmin
+$PROFIL/bin/addNode.sh DMGRSERVER DMGRPORT ... federace nodu v profilu PROFIL k buňce (cell) spravované DMGR DMGRSERVER s SOAP portem DMGRPORT
+$PROFIL/bin/removeNode.sh DMGRSERVER DMGRPORT ... oddělení nodu v profilu PROFIL od buňce (cell) spravované DMGR
+$PROFIL/bin/renameNode.sh DMGRSERVER DMGRPORT NOVEJMENO ... Přejmenování nodu v profilu PROFIL v buňce (cell) spravované DMGR na NOVEJMENO
+$PROFIL/bin/syncNode.sh DMGRSERVER DMGRPORT ... Synchronizace nastavení **STOPELÉHO** nodu v profilu PROFIL v buňce (cell) spravované DMGR podle konfigurace na DMGR
+$PROFIL/bin/syncNode.sh DMGRSERVER DMGRPORT -stopservers -restart ... Automaticky stopne servery, zesynchronizuje a nastartuje servery
+$PROFIL/bin/backupConfig.sh ... zazálohování profilu
+$PROFIL/bin/restoreConfig.sh ... obnovení profilu ze zálohy
+$WAS/bin/manageprofiles.sh -help ... správce profilu - vytváření/mazání/výpis/informace. Stejné přepínače jako u wasprofile + něco navíc
+$WAS/bin/manageprofiles.sh -setDefaultName PROFIL ... nastaví výchozí profil
+$WAS/bin/manageprofiles.sh -backupProfile PROFIL ... zazálohuje profil
+$WAS/bin/manageprofiles.sh -restoreProfile PROFIL ... obnoví profil ze zálohy
 $WAS/bin/manageprofiles.sh -create -profileName AP1 -serverName AS1 -cellName TestCell -nodeName TestNode1
-$WAS/bin/ProfileManagement/pmt.sh ... Profile Management Tool - Pruvodce vytvarenim profilu  
-$WAS/bin/wasprofile.sh ... spravce profilu v nizsich verzich nez 6.0. Nahrazen prikazem manageprofiles.sh  
-$WAS/bin/wasprofile.sh -help ... napoveda  
-$WAS/bin/wasprofile.sh -delete -help ... napoveda k mazani profilu  
-$WAS/bin/wasprofile.sh -delete -profile PROFILE ... smaze profil  
-$WAS/bin/wasprofile.sh -create -profileName PROFILE -profilePath PROFILEPATH -templatePath install_root/profileTemplates/default -nodeName NN -hostName HN -serverName SN ... Vytvoreni profilu  
-$WAS/bin/wasprofile.sh -listProfiles ... seznam profilu  
-$WAS/bin/wasprofile.sh -getName -profilePaht PP ... jmeno profilu podle cesty  
-$WAS/bin/wasprofile.sh -getPath - profileName PROFILE ... cesta profilu podle jmena  
-$WAS/bin/wasprofile.sh -validateRegistry ... Otestovani integrity registru profilu  
-$WAS/bin/wasprofile.sh -validateAndUpdateRegistry ... Otestovani integrity registru profilu, smaze profily, ktere nelze najit  
-wsadmin -c "$AdminApp install /home/myDir/myApps/App1.ear {-appname appl1}" ... pomoci [JACL](../jacl/) prikazu nainstaluje balicek s aplikaci  
-wsadmin -lang jython -c "AdminApp.install('/home/myDir/myApps/App1.ear', '[-appname appl1]')" ... pomoci [jythonu](../jython/) nainstaluje balicek s aplikaci  
-wsadmin -f skript.jacl ... spusti jacl script  
-wsadmin -lang jython -f skript.py ... spusty Jython script  
-wsadmin -f test1.jacl -profile setup.jacl -conntype SOAP -port mymachinesoapportnumber -host mymachine ... SOAP spojeni na server mymachine a spusti jack skript pod profilem nadefinovanem v setup.jacl  
+$WAS/bin/ProfileManagement/pmt.sh ... Profile Management Tool - Průvodce vytvářením profilu
+$WAS/bin/wasprofile.sh ... správce profilu v nižších verzích než 6.0. Nahrazen příkazem manageprofiles.sh
+$WAS/bin/wasprofile.sh -help ... nápověda
+$WAS/bin/wasprofile.sh -delete -help ... nápověda k mazání profilu
+$WAS/bin/wasprofile.sh -delete -profile PROFILE ... smaže profil
+$WAS/bin/wasprofile.sh -create -profileName PROFILE -profilePath PROFILEPATH -templatePath install_root/profileTemplates/default -nodeName NN -hostName HN -serverName SN ... Vytvoření profilu
+$WAS/bin/wasprofile.sh -listProfiles ... seznam profilů
+$WAS/bin/wasprofile.sh -getName -profilePath PP ... jméno profilu podle cesty
+$WAS/bin/wasprofile.sh -getPath -profileName PROFILE ... cesta profilu podle jména
+$WAS/bin/wasprofile.sh -validateRegistry ... Otestování integrity registru profilu
+$WAS/bin/wasprofile.sh -validateAndUpdateRegistry ... Otestování integrity registru profilu, smaže profily, které nelze najít
+wsadmin -c "$AdminApp install /home/myDir/myApps/App1.ear {-appname appl1}" ... pomocí [JACL](../jacl/) příkazu nainstaluje balíček s aplikací
+wsadmin -lang jython -c "AdminApp.install('/home/myDir/myApps/App1.ear', '[-appname appl1]')" ... pomocí [jythonu](../jython/) nainstaluje balíček s aplikací
+wsadmin -f skript.jacl ... spustí jacl script
+wsadmin -lang jython -f skript.py ... spustí Jython script
+wsadmin -f test1.jacl -profile setup.jacl -conntype SOAP -port mymachinesoapportnumber -host mymachine ... SOAP spojení na server mymachine a spustí jacl skript pod profilem nadefinovaném v setup.jacl
 wsadmin -conntype NONE -c "$AdminApp uninstall app" ... lokalni uninstall aplikace  
 wsadmin -lang jython -conntype NONE -c "AdminApp.uninstall('app')" ... lokalni uninstall aplikace pomoci jythonu  
 $WAS\bin\WASService.exe ... konfigurace WAS jako sluzby  
 $WAS\bin\WASService.exe -add "Deployment Mgr -serverName dmgr -profilePath "C:\...\DmgrProfile1" -restart true ... Registrace sluzby  
-$WAS\bin\WASService.exe -remove ... Registrace sluzby  
-[ikeyman](ssl.html) ... prace s SSL klici  
-[gsk7cmd](ssl.html) ... prace s SSL klici  
+$WAS\bin\WASService.exe -remove ... Registrace služby  
+[ikeyman](ssl.html) ... práce s SSL klíči  
+[gsk7cmd](ssl.html) ... práce s SSL klíči  
 
 ## Logy
 
 $PROFIL/logs/dmgr/SystemOut.log ... Logy Deployment Manageru  
 $PROFIL/logs/nodeagent/SystemOut.log ... Logy Node Agenta (start/stop nodu)  
-$PROFIL/logs/nodeagent/stopServer.log ... Logy Node Agenta - Stop nodu  
-$PROFIL/logs/nodeagent/startServer.log ... Logy Node Agenta - Start nodu  
-$PROFIL/logs/APPSERVER/SystemOut.log ... Logy aplikacniho serveru APPSERVER  
-$PROFIL/logs/APPSERVER/stopServer.log ... Logy aplikacniho serveru APPSERVER - Stop serveru  
-$PROFIL/logs/APPSERVER/startServer.log ... Logy aplikacniho serveru APPSERVER - Start serveru  
-install_root/logs/wasprofile/ ... logy prikazu wasprofile
-$PROFIL/wstemp ... sessions jednotlivych uzivatelu pres webovou administracni konzolu  
-$PROFIL/log/AboutThisProfile.txt ... Informace o vytvorenem profilu (porty atd)  
+$PROFIL/logs/nodeagent/stopServer.log ... Logy Node Agenta – zastavení nodu  
+$PROFIL/logs/nodeagent/startServer.log ... Logy Node Agenta – spuštění nodu  
+$PROFIL/logs/APPSERVER/SystemOut.log ... Logy aplikačního serveru APPSERVER  
+$PROFIL/logs/APPSERVER/stopServer.log ... Logy aplikačního serveru APPSERVER – zastavení serveru  
+$PROFIL/logs/APPSERVER/startServer.log ... Logy aplikačního serveru APPSERVER – spuštění serveru  
+install_root/logs/wasprofile/ ... logy příkazů wasprofile
+$PROFIL/wstemp ... session jednotlivých uživatelů přes webovou administrační konzolu  
+$PROFIL/log/AboutThisProfile.txt ... Informace o vytvořeném profilu (porty apod.)  
 ??/commandAssistanceJythonCommands_USER.log ... logy Admin konzole  
 
-## Konfiguracni soubory
+## Konfigurační soubory
 
 $PROFIL/config/cells/$CELL/nodes/$NODE/serverindex.xml ... porty  
 $PROFIL/config/cells/$CELL/virtualhosts.xml ... porty  
-$PROFIL/config/cells/$CELL/security.xml ... nastaveni bezpecnosti, napriklad secure pristup k admin konzole atd  
-$PROFIL/config/cells/FRELIXPRDAS1CCellAPAC/fileRegistry.xml ... nastaveni uzivatelu  
+$PROFIL/config/cells/$CELL/security.xml ... nastavení bezpečnosti, například bezpečný přístup k administrační konzoli apod.  
+$PROFIL/config/cells/FRELIXPRDAS1CCellAPAC/fileRegistry.xml ... nastavení uživatelů  
 
-## Sledovani/ladeni vykonu
+## Sledování/ladění výkonu
 
-PMI ( Performance Monitoring Infrastructure ) ... Monitoring and Tuning > Performance Monitoring Infrastructure (PMI)  
+PMI ( Performance Monitoring Infrastructure ) ... Monitoring and Tuning > Performance Monitoring Infrastructure (PMI)
 
-## Sluzby, poskytovatele sluzeb
+## Služby, poskytovatelé služeb
 
-#### JMS
+### JMS
 
-SIB (Service Integration Bus) je "domena zprav" ve vychozim WebSphere AS. Na SIB se definuji jednotlivi clenove SIBu - jednotlive AS, ve kterych zpravidla byva vytvoren Messaging Engine.  
-1. Application servers &gt; server_name &gt; SIB service &gt; SIB_name &gt; Configuration reload enabled ... povoleni aktivace nekterych zmen bez restartu SIBu (Aplikacnich serveru, ktere jsou cleny SIBu)  
+SIB (Service Integration Bus) je "doména zpráv" ve výchozím WebSphere AS. Na SIB se definují jednotliví členové SIBu – jednotlivé AS, ve kterých zpravidla bývá vytvořen Messaging Engine.  
+1. Application servers &gt; server_name &gt; SIB service &gt; SIB_name &gt; Configuration reload enabled ... povolení aktivace některých změn bez restartu SIBu (Aplikačních serverů, které jsou členy SIBu)  
 
-#### JDBC
+### JDBC
 
-[Oracle 10 JDBC](http://www.oracle.com/technetwork/database/enterprise-edition/jdbc-10201-088211.html) ovladace  
+[Oracle 10 JDBC](http://www.oracle.com/technetwork/database/enterprise-edition/jdbc-10201-088211.html) ovladače
 
-#### Webovy server a webove sluzby
+#### Webový server a webové služby
 
-Vytvoreni Weboveho Serveru je potreba k umozneni **generovani konfiguracniho** souboru k [WebSphere Pluginu](plugin.html). U IHS serveru s povolenou administracni konzolou umoznuje
- Webovy server i **stop** a **start** weboveho serveru, **propagaci konfiguracniho souboru**, atd.
+Vytvoření Webového Serveru je potřeba k umožnění **generování konfiguračního** souboru k [WebSphere Pluginu](plugin.html). U IHS serveru s povolenou administrační konzolou umožňuje
+ Webový server i **zastavení** a **spuštění** webového serveru, **propagaci konfiguračního souboru**, apod.
 
 Servers &gt; Server Type &gt; Webserver &gt; New  
 
-Virtualni skupiny slouzi k vytvoreni tzv. skupin, ktere patri do stejneho Virtualniho jmena "Virtual Name". Obvykle 1 http server, nebo obecne 1 server s IP adresou hostuje nekolik
- domen - virtualnich jmennych adres. Do virtualni skupiny pak prirazujeme jednotlive aplikace, ktere jsou pod jedno virtualniu jmennou adresou. V nastaveni virtualni skupiny je treba
- nastavit vsechny porty, na kterych http server bude poslouchat a ktere nesledne bude preposilat WebSphere Aplikacnimu Serveru
+Virtuální skupiny slouží k vytvoření tzv. skupin, které patří do stejného Virtuálního jména "Virtual Name". Obvykle 1 http server, nebo obecně 1 server s IP adresou hostuje několik
+ domén – virtuálních jmenných adres. Do virtuální skupiny pak přiřazujeme jednotlivé aplikace, které jsou pod jednu virtuální jmennou adresou. V nastavení virtuální skupiny je třeba
+ nastavit všechny porty, na kterých http server bude poslouchat a které následně bude přeposílat WebSphere Aplikačnímu Serveru
 
 Environment &gt; Virtual hosts &gt; default_host &gt; Host Alliases &gt; *:80  
 
-Aplikace, ktera bude k dispozici pres HTTP server se musi nastavit, aby byla HTTP serveru pristupna (skrz plugin). Neni-li asociovana k Webovemu serveru, HTTP server nepouziva pro URL
- plugin ale hleda stranku v adresari se statickymi strankami definovanem v HTTP serveru (napr. httpd.conf)
+Aplikace, která bude k dispozici přes HTTP server se musí nastavit, aby byla HTTP serveru přístupná (skrz plugin). Není-li asociována k Webovému serveru, HTTP server nepoužívá pro URL
+ plugin ale hledá stránku v adresáři se statickými stránkami definovaném v HTTP serveru (např. httpd.conf)
 
-Applications &gt; WebSphere enterprise applications &gt; APLIKACE &gt; Manage Modules ... Oznacit webovy modul web.xml a oznacit aplikacni server i webovy server, pote dat aplikovat a restartovat
- aplikaci. Nasledovne se vygeneruje a propaguje konfiguracni soubor pluginu  
+Applications &gt; WebSphere enterprise applications &gt; APLIKACE &gt; Manage Modules ... Označit webový modul web.xml a označit aplikační server i webový server, poté dát aplikovat a restartovat
+ aplikaci. Následovně se vygeneruje a propaguje konfigurační soubor pluginu  
 
 ## Aplikace
 
-Ziskani URL aplikace: HTTP konfiguracni soubor + Plugin + application.xml a web.xml meta deskriptor aplikace  
+Získání URL aplikace: HTTP konfigurační soubor + Plugin + application.xml a web.xml meta deskriptor aplikace  
 grep context-root $PROFIL/InstalledApps/*/*.ear/META-INF/application.xml ... application.xml deskriptor aplikace  
-grep url-pattern $PROFIL/InstalledApps/*/*.ear/*.war/WEB-INF/web.xml ... web.xml deskriptor aplikace  
+grep url-pattern $PROFIL/InstalledApps/*/*.ear/*.war/WEB-INF/web.xml ... web.xml deskriptor aplikace
 
-## wsadmin prostredi
+## wsadmin prostředí
 
-wsadmin pouziva k administraci 5 zakladnich commandu: AdminControl, AdminConfig, AdminApp, AdminTask a Help  
-$WAS/web/mbeanDocs/index.html ... Popisy vsech MBean typu  
+wsadmin používá k administraci 5 základních příkazů: AdminControl, AdminConfig, AdminApp, AdminTask a Help  
+$WAS/web/mbeanDocs/index.html ... Popisy všech MBean typů
 
-## shell: uzitecne prikazy
+## shell: užitečné příkazy
 
 ps -ef | grep -v grep | grep WebS | awk '{ print $(NF-2),$(NF-1),$(NF) }' | sort | uniq  
 ps -ef | grep httpd | grep -v grep | awk '{ print $9,$10,$11,$12,$13,$14 }' | sort | uniq  

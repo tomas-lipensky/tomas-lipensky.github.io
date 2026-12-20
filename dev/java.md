@@ -5,7 +5,7 @@ title: Java
 [Java Virtual Machine (JVM)](../sw/java.html) obecně  
 [J2EE](../www/j2ee.html) vývoj  
 
-## Externí odkazy:
+## Externí odkazy
 
 [Java 1.5 API](http://download.oracle.com/javase/1.5.0/docs/api/)  
 [java.cz](http://java.cz)  
@@ -44,7 +44,7 @@ int x; ... integer, celé číslo, 4 bajty -2.147.483.648 - 2.147.483.647
 long x; ... celé velké číslo, 8 bajtů, -9.223.372.036.854.775.808 &#341; 9.223.372.036.854.775.807  
 float r = 125.36f; ... reálné číslo, 4 bajty, -1.4*10^-45 - 3.4*10^38  
 double r; ... reálné dvojnásobné číslo, 8 bajtů, 4.9*10^-324 - 1.7*10^308  
-boolean	b; ... 0, 1 - lež/pravda  
+boolean b; ... 0, 1 - lež/pravda  
 x = (int)8.2 ... konverze na celé číslo  
 final float Pi=3.14; ... definice konstanty (nelze měnit)  
 
@@ -76,14 +76,14 @@ if (podminka) {} else {}
 ```java
 switch (promenna) {
 case hodnota1 :
-	příkazy
-	break;
+  příkazy
+  break;
 case hodnota2 :
-	příkazy
-	break;
+  příkazy
+  break;
 default: 
-	příkazy
-	break;
+  příkazy
+  break;
 }
 ```
 
@@ -127,6 +127,7 @@ public class trida {
       a *= 2; }
 }
 ```
+
 Deklarace objektu tridy pokus: cat pokus.java
 
 ```java
@@ -148,7 +149,7 @@ Math.Random() ... Vygeneruje pseudonahodne cislo
 
 [^1]: Math.random()*6+1 ... prevede realne nahodne cislo na celociselne  
 
-## Příklady:
+## Příklady
 
 ## Hello.java
 
@@ -166,7 +167,7 @@ class hello (
 import java.awt.*;
 public class apHello extends java.applet.Applet {
    public void init (){
-	add(new Label("Hello World"));
+  add(new Label("Hello World"));
    }
 }
 ```
@@ -191,7 +192,7 @@ import java.io.*
 
 public class servletHello extends HttpServlet {
    public void doGet (HttpServletRequest request, HttpServletResponse resopnse) throws IOException {
-	PrintWriter out = response.getWriter();
+  PrintWriter out = response.getWriter();
         java.util.Date today = new java.util.Date();
         out.println("<http><body>Hello, now it is" + today + "</body></html>");
    }

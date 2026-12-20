@@ -2,22 +2,22 @@
 title: web
 ---
 
-## Staticke weby
+## Statické weby
 
-Lacine reseni na staticke weby jsou ulozna zarizeni na cloudech, jako treba:
+Levné řešení na statické weby jsou úložná zařízení na cloudech, jako třeba:
 
 * Azure Storage Account - Blob
 * Google Storage
 * AWS S3
 * [github](https://pages.github.com/)
 
-Napriklad Azure Storage Account nabizi sluzbu Static Web, ktera resi problem indexu.
+Například Azure Storage Account nabízí službu Static Web, která řeší problém indexu.
 
 ## Txt2Html
 
-[http://dynalon.github.io/mdwiki/#!index.md](http://dynalon.github.io/mdwiki/#!index.md) MDwiki - Stranky generovane z MD souboru na strane prohlizece (pomoci JavaSkriptu)  
+[http://dynalon.github.io/mdwiki/#!index.md](http://dynalon.github.io/mdwiki/#!index.md) MDwiki – Stránky generované z MD souborů na straně prohlížeče (pomocí JavaScriptu)  
 
-## Generatory statickych webu
+## Generátory statických webů
 
 [Gatsby](https://www.gatsbyjs.org/blog/2018-11-05-deploying-gatsby-to-azure/)  
 [Jekyll](https://jekyllrb.com/)  

@@ -2,12 +2,12 @@
 title: HP Operations Manager
 ---
 
-## Start/stop/status:
+## Start/stop/status
 
-PATH=$PATH:/opt/OV/bin # for AIX PATH=$PATH:/usr/lpp/OV/bin ... Prida do cesty HPOM binarky  
-ovc -status ... status jaci agenti jedou  
-ovconfget ... ukaze nastaveni klienta  
-ovpolicy -list -host SUPETL11 ... ukaze nastaveni politiky  
+PATH=$PATH:/opt/OV/bin # for AIX PATH=$PATH:/usr/lpp/OV/bin ... Přidá do cesty HPOM binárky  
+ovc -status ... status jaký agenti běží  
+ovconfget ... ukáže nastavení klienta  
+ovpolicy -list -host SUPETL11 ... ukáže nastavení politiky  
 
 ## Lokace
 

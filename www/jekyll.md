@@ -4,11 +4,11 @@ title: Jekyll
 
 {% raw %}Statický generátor HTML stránek z Markdown souborů, napsaný v Ruby. Používá šablonovací jazyk Liquid (bloky jako  {{ page.title }} nebo {% if user %}){% endraw %}
 
-## _config.xml
+## _config.yml
 
 theme: minima ... Zobrazovací téma (šablona), v tomto případě minima  
-title: nadpis ... aktivní nadpis vedoucí do hlavní strany  
-description: moje stránky ... volitelný text ve formě html, který šablona ukazuje
+title: nadpis ... aktivní nadpis vedoucí do hlavní stránky  
+description: moje stránky ... volitelný text ve formě HTML, který šablona ukazuje
 [default](https://jekyllrb.com/docs/configuration/front-matter-defaults/) ... výchozí hodnoty pro stránky  
 
 ## Témata
@@ -31,7 +31,7 @@ description: moje stránky ... volitelný text ve formě html, který šablona u
 
 ## Front Matter v md dokumentech
 
-Je na začátku ohraničený řádky "---", "---". Nepovinné
+Je na začátku ohraničen řádky "---", "---". Nepovinné
 
 title: název stránky ... nahrazuje # nadpis první kategorie
-layout: default ... výchozí vzhled strany, bývá v tématu v adresáři _layouts
+layout: default ... výchozí vzhled stránky, bývá v tématu v adresáři _layouts

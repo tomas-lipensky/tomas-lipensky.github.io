@@ -15,7 +15,7 @@ title: arabstina
 [Kurz Arabštiny - stavby věty](https://human.libretexts.org/Bookshelves/Languages/Arabic/Arabic_Level_One/01%3A_Chapter_Oner-_An_Overview_of_Arabic/1.05%3A_Type_of_Sentences_in_Arabic)  
 [Pozdravy a omluvy - kurz Užitečné fráze v Arabštině](https://cs.forvo.com/guides/uzitecne_fraze_v_arabstine/pozdravy_a_omluvy/) -  
 
-#### Podcasty
+### Podcasty
 
 [Learn Arabic for biginers](https://open.spotify.com/show/147YnqfxcmzEGv0pQ6Xcu9)  
 [Learn Levantine Arabic](https://open.spotify.com/show/2HWJsEeHilOq8sA4wZFLEY)  
@@ -48,6 +48,7 @@ title: arabstina
 
 هَل otázka, první místo ve větě  
 يا oslovení  
+
 ### Povolání
 
 مُعَلَمٌ (علم) učitel  
@@ -57,6 +58,7 @@ title: arabstina
 أُسْتَاذُ pan, profesor  
 باحث vědec, výzkumník  
 ناس lidé  
+
 ### Rodina, společnost
 
 أب otec  
@@ -68,6 +70,7 @@ title: arabstina
 صديق přítel  
 لَتّة babička  
 عائلة rodina  
+
 ### Příslovce
 
 أين kde  
@@ -79,12 +82,14 @@ title: arabstina
 للأسف naneštěstí  
 دائماً vždy  
 كَثيراً hodně  
+
 ### Osobní zájmena
 
 أنا já  
 أنت ty  
 هو on  
 هِيّ ona  
+
 ### Předložky
 
 في v  
@@ -165,6 +170,7 @@ title: arabstina
 تَلْفاز televize  
 خَريف podzim  
 أخبار novinka  
+
 ### aktivity
 
 السَّفَرُ cestování  
@@ -182,6 +188,7 @@ title: arabstina
 أريد chci  
 أتعلم studuji, učím se  
 اعد počítám, připravuji  
+
 ### místa, nábytek
 
 بَئْت dům  
@@ -210,11 +217,13 @@ title: arabstina
 ضَوَاحِي předměstí  
 طَبِيعَةٌ příroda  
 جَزِيرَةٌ ostrov  
+
 ### barvy
 
 أَبْيض bílý  
 أزْرَق modrý  
 بني hnědý  
+
 ### oblečení
 
 مِعطف kabát  
@@ -222,12 +231,14 @@ title: arabstina
 تي شيرْت tričko  
 تَنّورة sukně  
 بَلوزة halenka  
+
 ### přivlastňovací zájmena
 
 كلبي můj pes  
 كلبك tvůj pes  
 كَلْبَتُهُ  jeho pes  
 كلبها její pes  
+
 ### Slovesa
 
 عِنْد ... má (u něj)  
@@ -240,6 +251,7 @@ title: arabstina
 أُحِبُّ má rád, zbožňuji  
 اِعْدْ počítám  
 أَدخلْ vstupuji  
+
 ### Časování
 
 أفتح otevírám  
@@ -248,12 +260,14 @@ title: arabstina
 فتحت ona otevírá  
 نفتح my otevíráme  
 يفتحون oni otevírají  
+
 ### Částice
 
 نعم ano  
 لا ne  
 لَيسَ neni  
 تمام OK  
+
 ### číslovky
 
 صفر ٠ 0  

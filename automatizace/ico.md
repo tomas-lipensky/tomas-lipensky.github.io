@@ -2,13 +2,13 @@
 title: ICO a SCO
 ---
 
-Ibm Cloud Orchestrator a SmarCloud Orchestrator
+Ibm Cloud Orchestrator a SmartCloud Orchestrator
 
-## Interni odkazy
+## Interní odkazy
 
 [OpenStack](openstack.html)  
 
-## Externi odkazy
+## Externí odkazy
 
 [KC: ICO 2.5 - Managing virtual images](http://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/pc/pct_manage_cat_vi.html)  
 [Knowledge Center - ICO 2.4](http://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0.2/com.ibm.sco.doc_2.4/kc_welcome-ico.html)  
@@ -30,18 +30,18 @@ IP:PORT/ProcessCenter/login.jsp
 [[https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html|
 /opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --stop ... Stop ICO]]
 [[https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html|
-/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --status ... Status ICO sluzeb]]
+/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --status ... Status ICO služeb]]
 [Managing IBM Cloud Orchestrator services manually](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/c_managing_ico_services_manually.html)  
 
-/opt/ibm/ccs/scui/scoStart.sh ... spusti elf-service user interface  
-ps -ef | grep scui ... ukaze bezici procesy Self-service user interface  
-/opt/ibm/pcg/startServer.sh ... spusti Public Cloud Gateway  
-ps -ef | grep pcg ... ukaze bezici procesy Public Cloud Gateway  
+/opt/ibm/ccs/scui/scoStart.sh ... spustí elf-service user interface  
+ps -ef | grep scui ... ukáže běžící procesy Self-service user interface  
+/opt/ibm/pcg/startServer.sh ... spustí Public Cloud Gateway  
+ps -ef | grep pcg ... ukáže běžící procesy Public Cloud Gateway  
 
 ## Komponenty
 
 Workload Deployer (konfigurace v /opt/ibm/rainmaker/purescale.app/private/expanded/ibm/rainmaker.cloud-4.0.0.1/config/zero.config)  
-Storehouse ... The Storehouse je repozitar obsahujii system artifakty, virtual application pattern workload artifakty ,virtual application pattern deployment runtime artifakty a virtual application pattern troubleshooting artifakty  
+Storehouse ... The Storehouse je repozitář obsahující system artefakty, virtual application pattern workload artefakty, virtual application pattern deployment runtime artefakty a virtual application pattern troubleshooting artefakty  
 kernelservices  
 scui - Web gui  
 zso - workload manager  
@@ -49,30 +49,30 @@ zso - workload manager
 ## Logy
 
 BPM: /opt/ibm/ico/BPM/v8.5/profiles/Node1Profile/logs/SingleClusterMember1/SystemOut.log  
-/opt/ibm/ico/scui/logs/scoui.log ... logy grafickeho interfacu (SCO UI)  
+/opt/ibm/ico/scui/logs/scoui.log ... logy grafického rozhraní (SCO UI)  
 OpenStack: /var/log/heat  
-/var/log/ico_install .. instalacni a import/export logy  
+/var/log/ico_install .. instalační a import/export logy  
 /var/log/cloud-deployer ... logy na DB2 serveru - cloud deployeru  
 /opt/ibm/ico/HTTPServer/logs ... http logy  
 /opt/ibm/ico/WebSphere/Plugins/logs ... plugin logy  
-/var/ibm/InstallationManager/logs ... instalacni logy  
+/var/ibm/InstallationManager/logs ... instalační logy  
 
 ## Udrzba
 
-rm /opt/ibm/ico/scui/core.* ... mazani core dumpu  
+rm /opt/ibm/ico/scui/core.* ... mazání core dumpu  
 /opt/ibm/cloud-deployer/ico.version ... verze ICO  
-/opt/ibm/ico/orchestrator/pdcollect/pdcollect.py ... kolekce logu pro PMR  
-/opt/ibm/ico/pcg/encryptPassword.sh ... enkypce hesla na pouziti pro /opt/ibm/ico/pcg/etc/admin.json a /opt/ibm/ico/pcg/etc/credentials.json  
-/opt/ibm/ico/pcg/refreshEndpoint.sh ... refreshne informace o ICO enpointu (po zmene config.json souboru)  
-[Zmena hesel](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/r_how_to_change_the_various_passwords.html)  
-Po pridani dalsiho region serveru nebo update CMwO se musi spustit konfiguracni skripty ICO  
+/opt/ibm/ico/orchestrator/pdcollect/pdcollect.py ... kolekce logů pro PMR  
+/opt/ibm/ico/pcg/encryptPassword.sh ... enkypce hesla na použití pro /opt/ibm/ico/pcg/etc/admin.json a /opt/ibm/ico/pcg/etc/credentials.json  
+/opt/ibm/ico/pcg/refreshEndpoint.sh ... obnoví informace o ICO endpointu (po změně config.json souboru)  
+[Změna hesel](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/r_how_to_change_the_various_passwords.html)  
+Po přidání dalšího region serveru nebo update CMwO se musí spustit konfigurační skripty ICO  
 
-## BPM udrzba
+## BPM údržba
 
 /opt/ibm/ico/BPM/v8.5/bin/wsadmin.sh
-AdminTask.setTraceSpecification(’[-persist true -traceSpecification *=info:WLE.wle_javascript=audit ]’); AdminConfig.save(); ... vyplne logovani v wsadminovi  
-AdminTask.setTraceSpecification(’[-persist true -traceSpecification *=info ]’); AdminConfig.save(); ... znovu zapne logovani  
-/opt/ibm/ico/BPM/v8.5/bin/PropFilePasswordEncoder.sh  ... zakoduje heslo pro pouziti v /opt/ibm/ico/BPM/v8.5/profiles/DmgrProfile/properties/soap.client.props  a /opt/ibm/ico/BPM/v8.5/profiles/Node1Profile/properties/soap.client.props  
+AdminTask.setTraceSpecification('[-persist true -traceSpecification *=info:WLE.wle_javascript=audit ]'); AdminConfig.save(); ... vyplní logování v wsadminovi
+AdminTask.setTraceSpecification('[-persist true -traceSpecification *=info ]'); AdminConfig.save(); ... znovu zapne logování
+/opt/ibm/ico/BPM/v8.5/bin/PropFilePasswordEncoder.sh  ... zakóduje heslo pro použití v /opt/ibm/ico/BPM/v8.5/profiles/DmgrProfile/properties/soap.client.props a /opt/ibm/ico/BPM/v8.5/profiles/Node1Profile/properties/soap.client.props  
 
 ## Konfigurace
 
@@ -84,38 +84,37 @@ AdminTask.setTraceSpecification(’[-persist true -traceSpecification *=info ]�
 
 ## Management z Deployment serveru
 
-[CMwO](icm.html) prikazy, CMwO v adresari /opt/ibm/cmwo  
+[CMwO](icm.html) příkazy, CMwO v adresáři /opt/ibm/cmwo  
 
 ## Obrazy
 
 **ICO 2.4**  
-[Procedura na vytvoreni image template na ICO 2.4](http://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/t_creating_smartcloud_orchestrat.html)  
-[http://www.redbooks.ibm.com/abstracts/sg248042b](http://www.redbooks.ibm.com/abstracts/sg248042b).html?Open|Creating Smart Virtual Appliances with IBM Image Construction and Composition Tool]] ... nastroj na customizaci obrazu po deployi  
-virtual solutions activation engine ... Cast IBM Image Construction and Composition Tool ktera po prvnim spusteni virtualni masiny nastavi obraz na pozadovane vlastnosti  
-[DW: Virtual appliances and the Open Virtualization Format](http://www.ibm.com/developerworks/library/l-open-virtualization-format-toolkit/) - [OVF](https://www.ibm.com/support/knowledgecenter/SSSHEC_7.6.0/deploy/cpt/cpt_aboutovf.html) format a toolit ktery pouziva virtual solutions activation engine  
-OVA (Open Virtual Applience) je tar balicek obsahujici OVF soubory a potrebne soubory, popisujici vlastnosti virtualni masiny (HW na kterem pojede, jmeno, virtualni disky atd)  
+[Procedura na vytvoření image template na ICO 2.4](http://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/t_creating_smartcloud_orchestrat.html)  
+[http://www.redbooks.ibm.com/abstracts/sg248042b](http://www.redbooks.ibm.com/abstracts/sg248042b).html?Open|Creating Smart Virtual Appliances with IBM Image Construction and Composition Tool]] ... nástroj na customizaci obrázku po deployi  
+virtual solutions activation engine ... Část IBM Image Construction and Composition Tool která po prvním spuštění virtuální mašiny nastaví obrázek na požadované vlastnosti  
+[DW: Virtual appliances and the Open Virtualization Format](http://www.ibm.com/developerworks/library/l-open-virtualization-format-toolkit/) - [OVF](https://www.ibm.com/support/knowledgecenter/SSSHEC_7.6.0/deploy/cpt/cpt_aboutovf.html) formát a toolkit který používá virtual solutions activation engine  
+OVA (Open Virtual Appliance) je tar balíček obsahující OVF soubory a potřebné soubory, popisující vlastnosti virtuální mašiny (HW na kterém poběží, jméno, virtuální disky atd)  
 **ICO 2.5**  
-[Pridani immage do ICO 2.5](http://www.ibm.com/support/knowledgecenter/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/pc/pct_add_images_OpenStack.html)  
+[Přidání image do ICO 2.5](http://www.ibm.com/support/knowledgecenter/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/pc/pct_add_images_OpenStack.html)  
 [Cloudbase-init - tutorial](http://cloudbase-init.readthedocs.io/en/latest/tutorial.html#execution)  
-[Cludbase-init - documentation](https://media.readthedocs.org/pdf/cloudbase-init/latest/cloudbase-init.pdf)  
+[Cloudbase-init - documentation](https://media.readthedocs.org/pdf/cloudbase-init/latest/cloudbase-init.pdf)  
 **YAML**  
-[Popis YAMLu](http://docs.ansible.com/ansible/YAMLSyntax.html) - YAML Ain't Markup Language - na Ansible strankach  
-[Heat Orchestration Template](http://docs.ansible.com/ansible/YAMLSyntax.html) - [YAML](http://yaml.org/) soubor na popsani Heat obrazu  
-[Uvod do tvoreni Heat obrazu](https://support.rackspace.com/how-to/building-cloud-orchestration-templates/), [Heat obrazy1](https://developer.rackspace.com/blog/openstack-orchestration-in-depth-part-1-introduction-to-heat/) a [Heat obrazy 2](https://developer.rackspace.com/blog/openstack-orchestration-in-depth-part-2-single-instance-deployments/) na popsane naRackspace  
+[Popis YAMLu](http://docs.ansible.com/ansible/YAMLSyntax.html) - YAML Ain't Markup Language - na Ansible stránkách  
+[Heat Orchestration Template](http://docs.ansible.com/ansible/YAMLSyntax.html) - [YAML](http://yaml.org/) soubor na popsání Heat obrazu  
+[Úvod do tvorby Heat obrazu](https://support.rackspace.com/how-to/building-cloud-orchestration-templates/), [Heat obrazy 1](https://developer.rackspace.com/blog/openstack-orchestration-in-depth-part-1-introduction-to-heat/) a [Heat obrazy 2](https://developer.rackspace.com/blog/openstack-orchestration-in-depth-part-2-single-instance-deployments/) na popsané na Rackspace  
 
 ## ICO CLI
 
-[deployer](http://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.4.0.2/com.ibm.sco.doc_2.4/cc/cct_initcli.html) -h SERVER -u USER -p PASSWORD ... interaktivni mod  
-deployer -h SERVER -u USER -p PASSWORD -c "deployer.hypervisors" ... prikaz  
+[deployer](http://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.4.0.2/com.ibm.sco.doc_2.4/cc/cct_initcli.html) -h SERVER -u USER -p PASSWORD ... interaktivní mód  
+deployer -h SERVER -u USER -p PASSWORD -c "deployer.hypervisors" ... příkaz  
 deployer -h SERVER -u USER -p PASSWORD -f skript.jy a1 a2 ... jython skript s argumenty a1, a2  
 
-## Ukoly
+## Úkoly
 
-**[Pridani noveho region serveru](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/c_depl_region_server.html)**
+**[Přidání nového region serveru](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/c_depl_region_server.html)**
 mkdir -p /opt/stack/vmware/wsdl/5.0  
 cd /opt/stack/vmware/wsdl/5.0  
-for i in vimService.wsdl vim.wsdl core-types.xsd query-messagetypes.xsd query-types.xsd
-vim-messagetypes.xsd vim-types.xsd reflect-messagetypes.xsd reflect-types.xsd; do
+for i in vimService.wsdl vim.wsdl core-types.xsd query-messagetypes.xsd query-types.xsd vim-messagetypes.xsd vim-types.xsd reflect-messagetypes.xsd reflect-types.xsd; do
 wget --no-check-certificate https://$VMWAREAPI_IP/sdk/$i; done  
 opravit XML u reflect-messagetypes.xsd reflect-types.xsd  
 ds wizard  

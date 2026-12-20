@@ -66,7 +66,7 @@ Aplikace v aplikačních serverech bývají většinou zabalené v balíčcích:
 
 ### Commerce - nástroje pro obchod
 
-IBM WSC (WebSphere Commerce) ... kompletni reseni pro e-commerce postavene na WebSphere AS, IBM Http Server a DB2
+IBM WSC (WebSphere Commerce) ... kompletní řešení pro e-commerce postavené na WebSphere AS, IBM Http Server a DB2
 [FAS (Fredhopper Access Server)](fas.html)
 
 ### Informační portály
@@ -96,7 +96,7 @@ Mobicents (Red Hat) ... aplikační server pro telekomunikace
 
 Většina javovských aplikací používá obecné komponenty, které usnadňují jejich běh a vývoj.
 
-Apache Jetspeed2 ... portal od Apache pod Apache licenci
+Apache Jetspeed2 ... portál od Apache pod Apache licencí
 Apache Axis2 ... implementace SOAP od Apache pro poskytování webových služeb. Umožňuje přidat webové služby (komunikující například přes SOAP) webovým aplikacím nebo provozovat samostatné webové služby
 
 ## Testování
@@ -115,7 +115,7 @@ JRebel ... plugin do IDE pro online implementaci javovských tříd do JVM pomoc
 ## Inspekce a kontrola síťového toku
 
 [Síťový tok](network_flow.html)  
-telnet a specificky protokol viz [dev/http](../dev/http.html), smtp, ...  
+telnet a specificky protokol viz [dev/http](../dev/http.html), SMTP, ...  
 
 ## Vývoj
 

@@ -9,6 +9,7 @@ title: linux
 
 [Best practice nastaveni](lin-konfigurace)  
 [Linux pracovni stanice](lin-workstation)  
+
 ## Unixové príkazy
 
 [unixové príkazy](unix-commands)  
@@ -20,6 +21,7 @@ title: linux
 [awk](awk)  
 [bash](bash)  
 [nc](nc) ... netcat, ncat  
+
 ## Linuxové príkazy
 
 [Správa systému](lin-manage)  
@@ -37,7 +39,7 @@ title: linux
 [ssh-config](ssh-config)  
 [/proc](lin-proc) struktura  
 
-## Externí odkazy:
+## Externí odkazy
 
 [abclinuxu.cz](http://www.abclinuxu.cz)  
 [Serialy na abclinuxu.cz](http://www.abclinuxu.cz/clanky/ruzne/abcserialy)  

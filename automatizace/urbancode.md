@@ -19,7 +19,7 @@ Komponenty: UrbanCode Build, UrbanCode Deploy (uDeploy), UrbanCode Release
 [Porovnani UrbanCode s Jenkinsem a configuration managery](http://www.ranger4.com/blog/jenkins-chef-puppet-and-ansible-and-urbancode-devops-happy-together)  
 [FAQ na DW](https://developer.ibm.com/answers/smart-spaces/23/urbancode.html)  
 [SlideShare - UrbanCode Deploy course and product overview slides](http://www.slideshare.net/ibmrational/urbancode-deploy-course-and-product-overview-slides)  
-[YouTube -  IBM UrbanCode Deploy 6.0.1 Concepts and Demonstration for Beginners ](https://www.youtube.com/watch?v=uDTmFFH24Xo)  
+[YouTube -  IBM UrbanCode Deploy 6.0.1 Concepts and Demonstration for Beginners](https://www.youtube.com/watch?v=uDTmFFH24Xo)  
 [DW - UrbanCode Release and Deploy Learning Roadmap](https://www.ibm.com/developerworks/mydeveloperworks/activities/service/html/mainpage#activitypage%2C657e717a-8c4a-4835-a1c1-c65fbd226103)  
 [IBM UrbanCode Deploy: Building Continuous Delivery Pipeline](https://www.youtube.com/watch?v=ip9HxkZSGjw&t=314s) - ukazka UCD pipline  
 

@@ -28,13 +28,13 @@ https://IP:9043/ibm/console/ ... WAS Administrační konzole
 
 ## [Procesy](http://www-01.ibm.com/support/knowledgecenter/SSWSR9_11.4.0/com.ibm.pim.ins.doc/pim_con_pim_components.html?cp=SSWSR9_11.4.0%2F1-2-1-2), adresare, konfiguracni soubory
 
-admin ... Startuje a zastavuje sluzby na vzdalenych počítačích  
-eventprocessor ... dispatchuje události mezi jednotlivymy komponentyami  
-workflowengine ... zpracovává události z workflow a na základě to.o mění data v databazi  
+admin ... Startuje a zastavuje služby na vzdálených počítačích  
+eventprocessor ... dispatchuje události mezi jednotlivými komponentami  
+workflowengine ... zpracovává události z workflow a na základě toho mění data v databázi  
 scheduler ... provozuje všechny naplánované úkoly. Komunikuje s aplikaci skrz DB, filesystem a rmiregistry  
-queuemanager ... posila dokumenty z MDM CS  
-appsvr ... Aplikacni server - webove prostreni  
-rmiregistry ... registr dostupných služeb, jejich funkci a připojovacích meto. k nim  
+queuemanager ... posílá dokumenty z MDM CS  
+appsvr ... Aplikační server - webové prostředí  
+rmiregistry ... registr dostupných služeb, jejich funkcí a připojovacích metod k nim  
 
 ## Start/stop
 
@@ -123,7 +123,7 @@ Kazda zmena parametru je verzovana. Zmena se prida jako dalsi polozka do ITA, up
 
 ## Repports
 
-Jedna se o joby. Joby jsou but "import", "export", nebo "report". Reporty jsou joby ktere jsou bud napsany MDM skripto.acim jazyku (forma vbs), pripona .script, nebo skripty napsane v shelu nebo perlu na disku. "Product Manager - Repports"
+Jedna se o joby. Joby jsou buď "import", "export", nebo "report". Reporty jsou joby ktere jsou buď napsány MDM skriptovacím jazyku (forma vbs), pripona .script, nebo skripty napsané v shelu nebo perlu na disku. "Product Manager - Repports"
 
 ## Záloha
 

@@ -81,7 +81,7 @@ $DS/../DSEngine/uvconfig ... obecne parametry DS
 $DS/../../Clients/istools/cli/[istool](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_11.3.0/com.ibm.swg.im.iis.iisinfsv.assetint.doc/topics/commandset.html) ODBAdmin countdb -domain server:port -server server -username dsadm -password dspwd -upto 15 -days -verbose  
 $DS/../DSEngine/bin/uvregen ... vygeneruje binarni uvconfig  
 $DS/../DSEngine/dsenv ... promenne prostredi  
-$DS/uvodbc.config , $PROJECT/uvodbc.config ... konfigurace ODBC spojeni a driveru  
+$DS/uvodbc.config , $PROJECT/uvodbc.config ... konfigurace ODBC spojení a driveru  
 DataStageJobExecutor.properties ... pripojovaci parametry TWS plug-inu pro DS pro kontroly jobu  
 /dspx_moteur_pr/IBM/InformationServer/Server/Configurations/default.apt ... konfigurace projektu  
 Server/DSODB/DSODBConfig.cfg ... konfigurace pro kolektory dat (AppWatcher, EngMonApp, ODBQueryApp, ResMonApp)  
@@ -93,11 +93,11 @@ $DS/../DSWLM/logs/wlm.properties
 grep submitJob wlm.*.log ... vypise kdy se nastartoval jaky job
 [Logging agent](http://www-01.ibm.com/support/docview.wss?uid=swg21439251)  
 
-## prikazy
+## Příkazy
 
-$DS/ASBNode/bin/SessionAdmin.sh -url https://server_hostname:server_port -user username -password plaintext_password -kill-user-sessions ... ukonci neadministratorske pripojeni  
-$DS/ASBNode/bin/SessionAdmin -url https://server_hostname:server_port -user username -password plaintext_password -set-maint-mode ON ... zapne maintenance mode - zakaze pripojovat neadministratorskym uctum  
-$DS/ASBNode/bin/SessionAdmin -url https://server_hostname:server_port -user username -password plaintext_password -set-maint-mode OFF ... vypne maintenance mode - zakaze pripojovat neadministratorskym uctum  
+$DS/ASBNode/bin/SessionAdmin.sh -url https://server_hostname:server_port -user username -password plaintext_password -kill-user-sessions ... ukončí neadministratorské připojení  
+$DS/ASBNode/bin/SessionAdmin -url https://server_hostname:server_port -user username -password plaintext_password -set-maint-mode ON ... zapne maintenance mode - zakáže připojovat neadministrátorským účtům  
+$DS/ASBNode/bin/SessionAdmin -url https://server_hostname:server_port -user username -password plaintext_password -set-maint-mode OFF ... vypne maintenance mode - zakáže připojovat neadministrátorským účtům  
 $DS/bin/dssh ... uvsh ... Universe Shell - Administrator Command Prompt - prikazovy interface, ktery umozni pristup k objektum - historie behu jobu, datasource, ..  
 $DS/bin/dssh; LOGTO project_name; DS_CONNECT; DS_CONNECT dsn ... pripojeni do projektu, vylistovani datasourcu, pripojeni k datasourcu  
 $DS/bin/dsadmin -listprojects ... seznam projektu  

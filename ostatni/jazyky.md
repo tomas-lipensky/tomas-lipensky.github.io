@@ -6,7 +6,8 @@ title: jazyky
 
 ## Arabština
 
-[arabstina](arabstina)  
+[arabština](arabstina)  
+
 ## Francouzština
 
 ## Italština

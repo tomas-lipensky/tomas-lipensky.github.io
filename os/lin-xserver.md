@@ -47,7 +47,7 @@ xrandr --prop ... ukaze nastaveni monitoru
 system-switch-displaymanager ... vyber spravce prihlaseni  
 /etc/X11/prefdm ... konfiguracni soubor pro start spravce prihlaseni  
 
-##### [GDM](http://library.gnome.org/admin/gdm/stable/) - Gnome Desktop Manager
+#### [GDM](http://library.gnome.org/admin/gdm/stable/) - Gnome Desktop Manager
 
 [/etc/gdm/custom.conf](http://library.gnome.org/admin/gdm/stable/configuration.html.en)  
 /usr/share/xsessions/*.desktop  ... definice spravcu oken  

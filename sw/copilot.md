@@ -4,7 +4,7 @@ title: copilot
 
 ## Odkazy
 
-https://copilot.microsoft.com/
+<https://copilot.microsoft.com/>
 
 ## CLI
 
@@ -26,7 +26,7 @@ Copilot repo init
 
 používání flowchartu:
 
-```
+```flowchart
 flowchart LR
 A(["Start"])
 A --> B{"Decision"}
@@ -44,10 +44,10 @@ Používat implementační plány v lepším modelu, implementace v levnějším
 
 ## Nástroje
 
-https://github.com/obra/superpowers ... sada skillů  
-https://github.com/github/spec-kit ... sada skillů jak superpowers  
-https://github.com/JuliusBrussee/caveman ... skily, aby mluvil velmi narovinu a jednoduše  
-https://github.com/github/awesome-copilot ... Předpřipravené skilly pro konkrétní jazyky a tasky  
+<https://github.com/obra/superpowers> ... sada skillů  
+<https://github.com/github/spec-kit> ... sada skillů jak superpowers  
+<https://github.com/JuliusBrussee/caveman> ... skily, aby mluvil velmi narovinu a jednoduše  
+<https://github.com/github/awesome-copilot> ... Předpřipravené skilly pro konkrétní jazyky a tasky  
 
 ## Agenti a subagenti
 
@@ -56,7 +56,7 @@ Pro konkrétní úkoly pouštět subagenty, s omezeným kontextem a akcí, vrac�
 
 např. Agent - orchestrátor, subagent - zjistit počasí pro danou oblase, další subagent načte akce a udělá přehled, další subagent - zmixuje počasí a akce a udělá doporučení.
 
-```
+```yaml
 ---
 description:
 tools: [read, write, search, execute]

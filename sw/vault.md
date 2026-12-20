@@ -4,7 +4,7 @@ title: HashiCorp Vault
 
 ## API
 
-https://SERVER.cz:8200/ui/vault/storage/raft ... ukáže seznam nodá a který je aktivní  
+https://SERVER.cz:8200/ui/vault/storage/raft ... ukáže seznam nodů a který je aktivní  
 /v1/sys/health ... stav o zdraví služby  
 
 ### Autentifikace
@@ -27,27 +27,27 @@ curl --insecure -H "X-Vault-Request: true" -H "X-Vault-Token: AAA" "https://127.
 
 ### systém
 
-`vault secret list` ... seznam včech secret enginu  
+`vault secret list` ... seznam všech secret engineů  
 `vault list auth/token/accessors` ... seznam všech tokenů  
 `vault list identity/entity/id` ... seznam entit  
 `vault list identity/entity-alias/id` ... seznam entit  
-`vault auth list` ... seznam authentikačních mechanizmů  
-`vault auth enable -path="userpass-test" userpass` ... povolí authentifikaci userpass  
+`vault auth list` ... seznam autentifikačních mechanizmů  
+`vault auth enable -path="userpass-test" userpass` ... povolí autentifikaci userpass  
 `vault login -method=userpass user=tomas` ... přihlášení pomocí userpass  
 `vault policy list` ... seznam policy  
 `vault policy read aaa` ... ukáže definici policy aaa  
 `vault token capabilities secret/data/training_test` ... informace o možnostech tokenu na daný objekt  
-`vault write -format=json identity/entity name="bob-smith" policies="base" metadata=organization="ACME Inc."  metadata=team="QA"` ... vatvoří entitu  
+`vault write -format=json identity/entity name="bob-smith" policies="base" metadata=organization="ACME Inc."  metadata=team="QA"` ... vytvoří entitu  
 `vault write identity/entity-alias name="bob" canonical_id=$(cat entity_id.txt)  mount_accessor=$(cat accessor_test.txt)  custom_metadata=account="Tester Account"` ... vytvoří entity alias  
 `vault audit enable file file_path=/var/log/vault.txt` ... zapne auditing  
 vault event subscribe kv-v2/data-write  
 wss://VAULT:8200/v1/sys/events/subscribe/kv-v2/data-write  
 wscat -H "X-Vault-Token: $(vault print token)" --connect 'ws://127.0.0.1:8200/v1/sys/events/subscribe/kv-v2/data-write?json=true'  
 
-### Práce se secretama a hodnotama
+### Práce se secrety a hodnotami
 
 `vault kv delete aaa/bbb/ccc` ... smaže hodnoty pro secret  
-`vault kv get -field config aaa/bbb/ccc` ... vratí hodnotu pro klíc config v cestě aaa/bbb/ccc  
+`vault kv get -field config aaa/bbb/ccc` ... vrátí hodnotu pro klíč config v cestě aaa/bbb/ccc  
 `vault kv get -format=json`  ... výstup ve formě json  
 `vault kv list java/list` ... seznam secretů/složek  
 `vault kv metadata get java/list` ... získá informace o složce včetně metadat  
@@ -61,9 +61,9 @@ wscat -H "X-Vault-Token: $(vault print token)" --connect 'ws://127.0.0.1:8200/v1
 
 `vault operator step-down` ... tento node přestane být hlavní node  
 `vault status -tls-skip-verify` ... vypíše status služby, nekontroluje certifikáty  
-`vault operator unseal` ... odblokuje node z maintenance modu  
-`vault operator rekey -init -key-shares=5  -key-treshold=3` ... vydá nonce kód nutný pro rotaci unseal hesel a root hesla  
-`vault operator rekey -nonce=aaaaa` ... spustí se tolikrát, kolik je treshold, zadají je unikátní klíče a poté se vygenerují nové unseal klíče a operation nonce klíč pro generování root klíče  
+`vault operator unseal` ... odblokuje node z maintenance režimu  
+`vault operator rekey -init -key-shares=5  -key-threshold=3` ... vydá nonce kód nutný pro rotaci unseal hesel a root hesla  
+`vault operator rekey -nonce=aaaaa` ... spustí se tolikrát, kolik je threshold, zadají se unikátní klíče a poté se vygenerují nové unseal klíče a operation nonce klíč pro generování root klíče  
 `vault operator generate-root` ... zadají se 3 unseal klíče a vygeneruje se nový root klíč  
 
 ### Vault v Dockeru, backup/restore

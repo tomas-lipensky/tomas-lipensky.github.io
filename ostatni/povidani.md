@@ -2,39 +2,39 @@
 title: povidani
 ---
 
-Ahoj a dobry den,
-jak již tušíte, jmenuji se Tomáš Lipenský. Pusobim v informatice, ale drive jsem ucil a ucil se matematiku.
+Ahoj a dobrý den,
+jak již tušíte, jmenuji se Tomáš Lipenský. Působím v informatice, ale dříve jsem učil a učil se matematiku.
 
 **Matematika**  
 Vystudoval jsem odbornou matematiku a studoval jsem na doktorském
 (postgraduálním) programu Geometrie, topologie a globální analýza na
 Přírodovědecké fakultě Masarykovy univerzity v Brně. Student matematiky
-jsem se stal velikou nahodou. Chtel jsem studovat ucitelstvi,
-nebo informatiku. Pragmaticky jsem si dal i prihlasku na matematiku, jelikoz
-jsem z matematiky maturoval a koneckoncu matematika byla na vsech prijmacich zkouskach,
-kde jsem se hlasil o studium, proto zalsi prijmaci zkousky z matematiky = vetsi sance uspet v nasledujicich zkouskach.
-No a na informatiku jsem se dostal "jen" na VUT, a dale na ucitelstvi jen na F-TV a
-asi 20. cervence 1999, kdyz jsem si probiral oznameni o prijetimi doslo oznameni o prijeti na odbornou matematiku.
-Nabyl jsem pocitu, ze prirodovedecka fakulta zni velmi prestizne, a tak jsem se zcela nelogicky
-stal studentem logicke matematiky.
+jsem se stal velkými náhodou. Chtěl jsem studovat učitelství,
+nebo informatiku. Pragmaticky jsem si dal i přihlášku na matematiku, jelikož
+jsem z matematiky maturoval a koneckonců matematika byla na všech přijímacích zkouškách,
+kde jsem se hlásil o studium, proto zbylé přijímací zkoušky z matematiky = větší šance uspět v následujících zkouškách.
+Na informatiku jsem se dostal "jen" na VUT, a dále na učitelství jen na F-TV a
+asi 20. července 1999, když jsem si prohlížel oznámení o přijetí, došlo oznámení o přijetí na odbornou matematiku.
+Nabyl jsem pocitu, že přírodovědecká fakulta zní velmi prestižně, a tak jsem se zcela nelogicky
+stal studentem logické matematiky.
 
 **Sportovec**
-jsem nejspise byl v roce 1999, kdy jsem se hlasil na pedagogickou fakultu v kombinaci s
-telocvikem, tvrde trenoval atletiku, obcas gymnastiku a tymove hry.
-Od te doby se stavam sportovcem cim dal mensim, jelikoz jsem clovek liny,
-trochu u pocitace sedavy. Ale i
-tak obcas jezdim na kole, casto z praktickych duvodu (treba dojdou penize na
-tramvjenku), jindy z duvodu poteseni (vylety a jine). Take obcas hraji tymove
-hry ve stylu fotbalu, nohejbalu a volejbalu. V zime si rad zabeham na bezkach
-ci zajezdim na prkne, nebo na lyzich, ale to tak 1x rocne. Asi tolik ke sportu.
+jsem nejspíše byl v roce 1999, kdy jsem se hlásil na pedagogickou fakultu v kombinaci s
+tělocvikem, tvrdě trénoval atletiku, občas gymnastiku a týmové hry.
+Od té doby se stávám sportovcem čím dál menším, jelikož jsem člověk líný,
+trochu u počítače sedavý. Ale i
+tak občas jezdím na kole, často z praktických důvodů (třeba dojdou peníze na
+tramvajenko), jindy z důvodu potěšení (výlety a jiné). Také občas hraji týmové
+hry ve stylu fotbalu, nohejbalu a volejbalu. V zimě si rád zaběhnu na běžkách
+či zajezdím na prkně, nebo na lyžích, ale to tak 1× ročně. Asi tolik ke sportu.
 
-**Gymnazium Cechynska**
-V davne minulosti jsem navstevoval ustav gymnazia na Cechynske 19. Tento ustav jiz zmenil adresu i jmeno, ale
-krome vzpominek zustalo jeste par fragmenu, mezi nimi i [tridni stranky](http://sweb.cz/oktava/).
+**Gymnázium Čechynská**
+V dávné minulosti jsem navštěvoval ústav gymnázia na Čechynské 19. Tento ústav již změnil adresu i jméno, ale
+kromě vzpomínek zůstalo ještě pár fragmentů, mezi nimi i [třídní stránky](http://sweb.cz/oktava/).
 
-**Pocitacovy fanda**
-O tom asi svedci i slozeni techto stranek. Informace, ktere zde uverejnuji, jsou zde z lidumlinch cilu i z cilu prospecharskych. Moje hlava totiz
-odmita pamatovat si vsechny prikazy aktivne, proto sem obcas uklouzne zvedavym pohledem a nejakou tu informaci si osvezi.
+**Počítačový fanda**
+O tom asi svědčí i složení těchto stránek. Informace, které zde zveřejňuji, jsou zde z lidumilných cílů i z cílů prospěchaření. Moje hlava totiž
+odmítá pamatovat si všechny příkazy aktivně, proto sem občas uklouzne zvídavým pohledem a nějakou tu informaci si osvěží.
 
-**Manzel a rodic**
-I toto je moje soucast zivota. Vubec se za ni nestydim a uzivam si techto chvil stravenych s mymi nejblizsimi.
+**Manžel a rodič**
+I toto je moje součást života. Vůbec se za ni nestydím a užívám si těchto chvil strávených s mými nejbližšími.

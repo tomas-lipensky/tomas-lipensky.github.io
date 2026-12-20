@@ -2,11 +2,11 @@
 title: win-debug
 ---
 
-[symstore.exe](https://docs.microsoft.com/en-us/windows/desktop/debug/symstore-command-line-options) ... [symstore](https://docs.microsoft.com/en-us/windows/desktop/debug/using-symstore) je nastroj na vytvareni knihoven symbolu (symbol store). Je obsahem balicku [Debugging Tools for Windows](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/)  
+[symstore.exe](https://docs.microsoft.com/en-us/windows/desktop/debug/symstore-command-line-options) ... [symstore](https://docs.microsoft.com/en-us/windows/desktop/debug/using-symstore) je nástroj na vytváření knihoven symbolů (symbol store). Je obsahem balíčku [Debugging Tools for Windows](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/)  
 
-### SrcSrv
+## SrcSrv
 
-SrcSrv (Source Server) je nastroj na vylistovani presnych verzi zrojaku pouzitych na vytvoreni aplikace (build)
+SrcSrv (Source Server) je nástroj na vylistování přesných verzí zdrojáků použitých na vytvoření aplikace (build)
 
-[pdbstr.exe](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/the-pdbstr-tool) ... nastroj na praci s .pdb soubory (indexovani) pro [SrcSrv](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/srcsrv) (Source Server) a cteni streamu z PDB souboru  
-[srctool.exe](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/the-srctool-utility) ... seznam vsech naindexovanych souboru v PDB souboru
+[pdbstr.exe](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/the-pdbstr-tool) ... nástroj na práci s .pdb soubory (indexování) pro [SrcSrv](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/srcsrv) (Source Server) a čtení streamu z PDB souboru  
+[srctool.exe](https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/the-srctool-utility) ... seznam všech naindexovaných souborů v PDB souboru

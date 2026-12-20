@@ -4,6 +4,6 @@ title: service_mesh
 
 ## Service mesh
 
-Chytra infrastruktura, co umoznuje : Retry policy, circujit breaker, mTLS, observability, GRPC, traffic split (canary), GRSS (Ingress)
+Chytrá infrastruktura, co umožňuje: Retry policy, circuit breaker, mTLS, observability, GRPC, traffic split (canary), GRPC (Ingress)
 
-Reseni napr. Istio, Linkerd, Sonsul Connect
+Řešení např. Istio, Linkerd, Consul Connect

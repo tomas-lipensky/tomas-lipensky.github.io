@@ -4,13 +4,13 @@ title: BPM
 
 ## REST API
 
-[POST /bpm/repo/projects](https://www.ibm.com/support/knowledgecenter/SSTLXK_8.5.0/com.ibm.wbpm.ref.doc/rest/repository/bpm_repo_projects.htm) ... Import resoure  
+[POST /bpm/repo/projects](https://www.ibm.com/support/knowledgecenter/SSTLXK_8.5.0/com.ibm.wbpm.ref.doc/rest/repository/bpm_repo_projects.htm) ... Import resource  
 [GET /bpm/repo/projects/{projectId}/export](https://www.ibm.com/support/knowledgecenter/SSTLXK_8.5.0/com.ibm.wbpm.ref.doc/rest/repository/bpm_repo_projects_projectid_export.htm) ... export resource  
 
-## Prikazy
+## Příkazy
 
-wsadmin -h SERVER -user UZIVATEL -password HESLO -lang jython ... spusti wsadmina na ICO a BPM prikazy  
-[deployer](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/enablement/commandlineinterface.html#commandlineinterface__BusinessProcessManagerCommandLineIn) -h SERVER -u UZIVATEL -p HESLO -f SKRIPT -s SOUBOR ... provede skript a vstup ze souboru  
+wsadmin -h SERVER -user UŽIVATEL -password HESLO -lang jython ... spustí wsadmina na ICO a BPM příkazy  
+[deployer](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/enablement/commandlineinterface.html#commandlineinterface__BusinessProcessManagerCommandLineIn) -h SERVER -u UŽIVATEL -p HESLO -f SKRIPT -s SOUBOR ... provede skript a vstup ze souboru  
 
 ## wsadmin
 
@@ -21,9 +21,9 @@ wsadmin -h SERVER -user UZIVATEL -password HESLO -lang jython ... spusti wsadmin
 
 ## deploy skripty
 
-deployer.virtualimages.create('http://server.xyz.com/path/to/foo.ova') ... naimportuje virtualni obraz  
-deployer.applications.create ... naimportuje novy virtualni obraz do Workload Deployer komponenty  
+`deployer.virtualimages.create('http://server.xyz.com/path/to/foo.ova')` ... naimportuje virtuální obraz  
+`deployer.applications.create` ... naimportuje nový virtuální obraz do Workload Deployer komponenty  
 
-## Skipty
+## Skripty
 
-/opt/ibm/ico/pcg ... Ukazky skriptu v ICO2.5
+/opt/ibm/ico/pcg ... Ukázky skriptů v ICO2.5

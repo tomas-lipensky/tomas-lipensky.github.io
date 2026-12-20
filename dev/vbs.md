@@ -37,7 +37,7 @@ Rem komentář ... komentář, pokud je první slovo na řádku, jinak :Rem
 
 If ? then ?  Else
 
-```
+```basic
 If (A>1 And B=True) Then
 ?
 Else
@@ -45,25 +45,25 @@ Else
 End If
 ```
 
-```
+```basic
 For I = 1 To 6
 ?
 Next
 ```
 
-```
+```basic
 do
 ?
 Loop Until ?
 ```
 
-```
+```basic
 do While ?
 ?
 Loop
 ```
 
-```
+```basic
 Select Case promenna
  Case "A"
   ?
@@ -72,7 +72,7 @@ Select Case promenna
 End Case
 ```
 
-```
+```basic
 Function FUNKCE (jedenParametr, druhyParametr)
   ?
   FUNKCE=1
@@ -82,7 +82,7 @@ End Function
 Vysledek = FUNKCE (1, 2) ... volani funkce  
 Exit Function ... predcasne ukonceni funkce
 
-```
+```basic
 Sub PODPROGRAM (jedenParametr, druhyParametr)
   ?
 End Sub
@@ -116,7 +116,7 @@ FormatCurrency(3,2) ... naformatuje cislo na tisk, ze obsahuje 2 desetinna a men
 FormatNumber(Now, vbGeneralDate) ... naformatuje cas na tisk, datum i cas (vbLongDate, vbShortDate, vbLongTime, vbShortTime)  
 Rnd ... vrati nahodne cislo mezi 0 a 1  
 Randomize ... vynuluje predchozi nahodne cislo  
-Fix(6 * Rnd) + 1 ... vrati nahodne cislo mezi 1 a 6  
+`Fix(6 * Rnd) + 1` ... vrati nahodne cislo mezi 1 a 6  
 Now ... aktuální datum a cas  
 Date ... Aktualni datum  
 Time ... Aktualni cas  
@@ -155,13 +155,13 @@ Set zip = objFSO.OpenTextFile(target, 2, vbtrue) ... otevre soubor pro zapis
 zip.Write "PK" & Chr(5) & Chr(6) & String( 18, Chr(0) ) ... zapise do souboru (hlavicku ZIPu)  
 zip.Close ... uzavre soubor  
 Set zip = nothing ... odstrani vazani promenne na objekt  
-Set ObjSehll(<a href="http://msdn.microsoft.com/en-us/library/windows/desktop/bb774063%28v=vs.85%29.aspx|shell.application]])  
+Set ObjSehll|[shell.application](http://msdn.microsoft.com/en-us/library/windows/desktop/bb774063%28v=vs.85%29.aspx)  
 
 ### Pouziti v HTML
 
 &gt;SCRIPT LANGUAGE="VBSCRIPT"&lt; ... Zacatek VBScript bloku  
 &gt;!-- ... VBScript blok musí být v kometari  
-window.open "http://google.com" ... otevre URL google.com  
+`window.open "http://google.com"` ... otevre URL google.com  
 1.-&lt; ... konec komentare  
 &gt;/SCRIPT&lt;  
 

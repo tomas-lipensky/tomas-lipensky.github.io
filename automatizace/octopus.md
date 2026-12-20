@@ -12,7 +12,7 @@ Invoke-WebRequest -Uri $url -OutFile $output
 . $output  
 msiexec /i $output /quiet  
 
-### Ziskani otisku prstu ze serveru
+### Získání otisku prstu ze serveru
 
 C:\Program Files\Octopus\Tentacle\Tentacle.exe show-thumbprint --instance "Tentacle" --nologo  
 
@@ -28,12 +28,13 @@ netsh advfirewall firewall add rule "name=Octopus Deploy Tentacle" dir=in action
 ./Tentacle.exe register-with --instance "Tentacle" --server "https://OCTOPUS_SERVER" --apiKey="API-xxxxx" --role "Management" --environment "Management" --comms-style TentaclePassive --console  
 ./Tentacle.exe service --instance "Tentacle" --install --start --console
 
-## Nastroje
+## Nástroje
 
 octopack ... zabali cely framework .NET aplikaci z CI build procesu  
 [octo.exe](https://octopus.com/docs/packaging-applications/creating-packages/nuget-packages/using-octo.exe) ... dalsi balickovaci nastroj na .NET aplikace, vice flexibilni  
 [octopus.server.exe](https://octopus.com/docs/octopus-rest-api/octopus.server.exe-command-line/configure) ... nastroj na konfigurace Octopus Deploy serveru  
-## Promenne
+
+## Proměnné
 
 [Systemove promenne](https://octopus.com/docs/deployment-process/variables/system-variables)  
 

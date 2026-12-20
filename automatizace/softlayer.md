@@ -2,31 +2,31 @@
 title: softlayer
 ---
 
-## Portal
+## Portál
 
-[https://control.softlayer.com](https://control.softlayer.com) ... Portal na management uctu na SL  
-[http://www.softlayer.com/VPN-Access](http://www.softlayer.com/VPN-Access) ... rozcestinik na geograficke weby umoznujici VPN pristup  
+[https://control.softlayer.com](https://control.softlayer.com) ... Portál na management účtu na SL  
+[http://www.softlayer.com/VPN-Access](http://www.softlayer.com/VPN-Access) ... rozcestník na geografické weby umožňující VPN přístup  
 
-### Lockbox - jen pro baremetal stroje zrizene pred 2014
+### Lockbox - jen pro bare metal stroje zřízené před 2014
 
-misto na ukladani souboru dostupnych z SL sluzeb.  
-priklad na nahrani obrazu OS do lockboxu a instalaci vlastniho OS: [http://www.benmccann.com/custom-os-install-softlayer/](http://www.benmccann.com/custom-os-install-softlayer/)  
+Místo na ukládání souborů dostupných z SL služeb.  
+Příklad na nahrání obrazu OS do lockboxu a instalaci vlastního OS: [http://www.benmccann.com/custom-os-install-softlayer/](http://www.benmccann.com/custom-os-install-softlayer/)  
 
 ### IPMIView
 
-Nastroj na vzdaleni pripojeni k SL a managovani masin, vzdalene pripojeni k KVM, [mountovani ISO obrazu atd](http://knowledgelayer.softlayer.com/procedure/mount-iso-bare-metal-server).
+Nástroj na vzdálené připojení k SL a management strojů, vzdálené připojení k KVM, [montování ISO obrazů atd](http://knowledgelayer.softlayer.com/procedure/mount-iso-bare-metal-server).
 
-[ftp://ftp.supermicro.com/utility/IPMIView/](ftp://ftp.supermicro.com/utility/IPMIView/) ... stazeni IPMIView, heslo k pripojeni viditelne v portalu <a href+"http://knowledgelayer.softlayer.com/procedure/view-ipmi-credentials|takto]]  
+[ftp://ftp.supermicro.com/utility/IPMIView/](ftp://ftp.supermicro.com/utility/IPMIView/) ... stažení IPMIView, heslo k připojení viditelné v portálu view-ipmi-credentials [takto](http://knowledgelayer.softlayer.com/procedure/)  
 
 ### API
 
-[softlayer.github.io](https://softlayer.github.io/) - portal Softlayeru na githubu k API  
+[softlayer.github.io](https://softlayer.github.io/) - portál Softlayeru na GitHubu k API  
 [API k Perlu](https://github.com/softlayer/softlayer-api-perl-client)  
 [API k Pythonu](http://softlayer-python.readthedocs.io/en/latest/install.html)  
-[Pouziti slcli](https://softlayerslayers.wordpress.com/api/command-line-interface/)  
-[http://sldn.softlayer.com/reference/](http://sldn.softlayer.com/reference) ... popis API prikazu  
-[Pouziti API pomoci https](http://stackoverflow.com/questions/35171114/load-from-private-image-in-softlayer)  
+[Použití slcli](https://softlayerslayers.wordpress.com/api/command-line-interface/)  
+[http://sldn.softlayer.com/reference/](http://sldn.softlayer.com/reference) ... popis API příkazů  
+[Použití API pomocí https](http://stackoverflow.com/questions/35171114/load-from-private-image-in-softlayer)  
 
 ### Bare Metal servers
 
-Pro vzdaleny pristup k managovani serveru se pouziva: [BMC Client Management](https://docs.bmc.com/docs/display/public/BCM120/Introducing+Remote+Management)
+Pro vzdálený přístup k management serveru se používá: [BMC Client Management](https://docs.bmc.com/docs/display/public/BCM120/Introducing+Remote+Management)

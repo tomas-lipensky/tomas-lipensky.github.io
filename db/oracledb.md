@@ -22,12 +22,12 @@ SQL příkazy pro Oracle jsou na stránce [Oracle SQL](oraclesql).
 
 [Oracle Database Upgrade Guide](http://www.oracle.com/pls/db102/homepage)  
 [Oracle Database Globalization Support Guide](http://download.oracle.com/docs/cd/B19306_01/server.102/b14225/toc.htm)  
-[Pekny stručný navod na Oracle včetně RMANu](http://www.cuddletech.com/articles/oracle/node1.html)  
+[Pěkný stručný návod na Oracle včetně RMANu](http://www.cuddletech.com/articles/oracle/node1.html)  
 [Obrazek](http://a5.sphotos.ak.fbcdn.net/hphotos-ak-snc3/11039_104638359549190_100000090807855_123129_1238581_n.jpg) - jak hezké mohou být sql dotazy  
 
 ## Oracle součásti a ovládání Oracle
 
-Oracle Enterprise Manager - webova aplikace na management Oracle databazi v prostředí
+Oracle Enterprise Manager - webová aplikace na management Oracle databázi v prostředí
 
 ### I/SQL*Lnstalace
 
@@ -44,7 +44,7 @@ su - oracle
 sqlplus / AS SYSDBA  
 nebo [http://127.0.0.1:8080/apex](http://127.0.0.1:8080/apex)  
 opatch lsinventory ... výpise vsechny nainstalovane součásti  
-[opatch apply](https://taliphakanozturken.wordpress.com/tag/opatch-lsinventory/) ... aplikace pathcu  
+[opatch apply](https://taliphakanozturken.wordpress.com/tag/opatch-lsinventory/) ... aplikace patchů  
 
 ## Stop/start/status
 
@@ -570,7 +570,7 @@ UNDO_POOL ... kvoty pro UNDO prostor pro jednotlive uzivatele
 
 ==odhad velikosti Undo TS==
 
-```
+```sql
 DECLARE
   tid NUMBER;
   tname VARCHAR2(30);
@@ -594,7 +594,7 @@ FLASHBACK TABLE ... umozni uzivatelum obnovit tabulku do predchoziho casoveho bo
 
 ==Prechod na automaticky undo management==
 
-```
+```sql
 DECLARE
   utbsiz_in_MB NUMBER;
 BEGIN
@@ -709,7 +709,7 @@ RMAN> CONVERT DATADILE '/oradata/d1.dbf', '/oradata/d2.dbf' TO PLATFORM="Solaris
 
 EXPORT:
 
-```
+```bash
 # mkdir /export/oracle_exports
 # chown oracle:dba /export/oracle_exports
 create or replace directory exportdir as '/export/oracle_exports';
@@ -720,7 +720,7 @@ $ expdp system/passwd FULL=y DUMPFILE=exportdir:Oracle-Oct11-fullexp.dmp LOGFILE
 $ EXPDP system/passwd DUMPFILE=expdat.dmp DIRECTORY=dpump_dir TRANSPORT_TABLESPACES = tblspc1,tblspc2 ... exportuje data pro prenos tabulkovych prostoru mezi databazemi. Exp.dump je potrebny i spolu s datovymi soubory pro import do jine DB. Tabulkove prostory musí být v read only modu, kdyz se dela dump.  
 IMPORT:
 
-```
+```sql
 startup
 create or replace directory dump_dir as '/u01/app/oracle/DUMPS';
 $ impdp system/passwd FULL=y DIRECTORY=dump_dir DUMPFILE=Oracle-Oct11-fullexp.dmp LOGFILE=Oracle-Oct11-import.log
@@ -746,7 +746,7 @@ DBMS_FILE_TRANSFER.GET_FILE@DB1 ... prenos z jineho serveru
 
 SQL*Loader nacita data ze souboru do Oracle tabulek. Je to velice rychlaa cesta, jak nacist data do tabulek.
 
-```
+```sql
 create table sys_log_tbl (timestamp date, hostname varchar2(12), message varchar2(1024) );
 $ cat syslog.ctl 
 -- SQL*Loader Control File for Syslog

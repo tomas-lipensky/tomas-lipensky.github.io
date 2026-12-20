@@ -12,7 +12,7 @@ title: Perl
 [perl.org](http://www.perl.org/)  
 [perl.com](http://www.perl.com/)  
 [http://www.perlhowto.com/](http://www.perlhowto.com/)  
-[ - CPAN: Comprehensive Perl Archive Network ](http://www.cpan.org/)  
+[- CPAN: Comprehensive Perl Archive Network](http://www.cpan.org/)  
 [http://perldoc.perl.org/](http://perldoc.perl.org/)  
 [Kniha Modern Perl](http://www.root.cz/knihy/modern-perl/)  
 [Perl introduction](http://www.well.ox.ac.uk/~johnb/comp/perl/intro.htm)  
@@ -211,7 +211,7 @@ split [vzorek[,výraz[,limit]]]; - rozd&#283;lí výraz podle zadáného vzorku,
 substr(text,index_pocatku) ... výpise cast textu text od pismene s indexem index_pocatku. Pokud je index_pocatku zaporny, bere se pocet znaku od konce textu  
 substr(text,index_pocatku,delka) ... výpise cast textu text od pismene s indexem index_pocatku o delce delka znaku. Pokud je index_pocatku zaporny, bere se pocet znaku od konce textu. Pokud je delka zaporna, bere se delka do konce textu, a neukaze se poslednich delka znaku  
 
-## Prace s cisly:
+## Prace s cisly
 
 abs výraz; - vrací absolutní hodnotu výrazu  
 atan2 y,x; - vrací arctangens y/x v rozsahu od -pi do pi  
@@ -228,7 +228,7 @@ srand výraz; - nastavuje výchozí hodnotu pro rand
 chr výraz; - vrací znak o ASCII hodnot&#283; výrazu  
 hex výraz; - p&#345;evádí hexadecimální výraz na desítkovou hodnotu  
 
-## Cas:
+## Cas
 
 time; ... vrací UNIXový &#269;as, po&#269;et sekund od 1.1.1970 8:8  
 
@@ -261,14 +261,14 @@ eof(&lt;SOUBOR&gt;) ... test, zda je uz konec souboru
 close SOUBER; ... zavre soubor  
 Jiny zpusob nacteni vstupu z prikazu:
 
-```
+```perl
 open(PS,"ps -e -o pid,stime,args |") || [[https://www.cs.cf.ac.uk/Dave/PERL/node111.html|die]] "Chyba: $!\n"; 
 while ( &lt;PS&gt; ) { print $_ } 
 ```
 
 Zpusob, jak do prikazu presmerovat vstup:
 
-```
+```perl
 open(MAIL, "| /bin/mailx -s test user\@localhost ") || die "Chyba: $!\n";
 print MAIL "Ahoj";
 ```

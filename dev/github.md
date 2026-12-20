@@ -78,6 +78,7 @@ ctrl-enter ... otevře okno pro doplňování kódu
 .github/SUPPORT.md ... popis kanálů, jak žádat o podporu  
 .github/FUNDING.md ... vytvoří "Sponzor" tlačítko viditelné nahoře, seznam odkazů na sponzorské platformy  
 .github/linters/
+
 ## GH - GitHub CLI
 
 `gh auth login -s "admin:org"` ... přihlášení jako správce organizace  

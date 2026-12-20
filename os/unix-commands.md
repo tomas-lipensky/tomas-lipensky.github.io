@@ -1,169 +1,169 @@
 ---
-title: UNIX - Prikazy
+title: UNIX – Příkazy
 ---
 
 ## Odkazy
 
-[1-liners](https://github.com/pkrumins/bash-one-liners/blob/master/part1.txt) 1. cast jedno radkovych prikazu P.Kurminse  
-[1-liners](https://github.com/pkrumins/bash-one-liners/blob/master/part2.txt) 2. cast jedno radkovych prikazu P.Kurminse  
-[1-liners](https://github.com/pkrumins/bash-one-liners/blob/master/part4.txt) 3. cast jedno radkovych prikazu P.Kurminse  
+[1-liners](https://github.com/pkrumins/bash-one-liners/blob/master/part1.txt) 1. část jednořádkových příkazů P.Kurminsea  
+[1-liners](https://github.com/pkrumins/bash-one-liners/blob/master/part2.txt) 2. část jednořádkových příkazů P.Kurminsea  
+[1-liners](https://github.com/pkrumins/bash-one-liners/blob/master/part4.txt) 3. část jednořádkových příkazů P.Kurminsea  
 [Linuxjournal.com](http://www.linuxjournal.com/)  
 
 ## Obrazovka
 
-`echo` ... napise na obrazovku text  
+`echo` ... napíše na obrazovku text  
 
-`clear` ... vycisti screen  
-`tty` ...  ukaze, ktera konzole je aktivni  
-`stty` ... ukaze a meni parametry terminalu  
-[screen](http://www.unixwerk.de/unix/screens.html) ... multitasking terminalu v jednom procesu  
+`clear` ... vyčistí screen  
+`tty` ...  ukáže, která konzole je aktivní  
+`stty` ... ukáže a mění parametry terminálu  
+[screen](http://www.unixwerk.de/unix/screens.html) ... multitasking terminálu v jednom procesu  
 
 ## Procesy
 
-/proc/$pid/fd/* ... seznam otevrenych souboru danym procesem  
-`at` ... jednou spousteny proces  
-`batch` ... spusti se proces, kdyz system neni vytizen  
-`bg` ... rozjeti procesu a prevedeni do pozadu  
-`crontab` ... pravidelne spoustene procesy  
-`disown -h %1` ... zprosti vlastnictvi k prosesu na pozadi (proces se neukonci odlogovanim)  
-`exec skript` ... narhadi aktoualni behove prostredi (tedy napr. skript, shell atd) spustenim prikazu "skript"  
-`fg` ... navrat preruseneho procesu do popredi  
-`ipcs` ... (interprocess comunication status) ukazuje meziprocesorovou komunikaci  
-`ipcrm` ... uvolnovani meziprocesorove sdilene pameti?  
-`jobs` ... seznam prerusenych procesu  
-`kill` ... zabiti procesu  
-`kill -HUP 393442` ... restartuje proces, pokud to umi, napr. sshd  
-`kill -STOP 1234` ... pauzne proces  
-`kill -CONT 1234` ... znovu ozivi proces  
-`lsof -nP` ... seznam otevrenych souboru roznyma procesama  
-`nice` ... meni prioritu spoustenych procesu  
-`nohup` ... spusteni procesu na pozadi a ten neni dite shellu  
-`ps` ... seznam procesu  
-`ps -e f` ... podrobny stromovy seznam procesu  
-`ps xvvv` ... podrobny popis parametru u procesu (mnoztvi pameni, jez zabira atd.)  
-`ldd` ... seznam knihoven, jez uziva dany proces  
-`ldconfig` ... v danem adresari nainstaluje novou knihovnu (nejcasteji /usr/lib)  
-`LD_LIBRARY_PATH` ... promenna prostredi, kde jsou cesy ke knihovnam  
-`LIBPATH=/opt/freeware/lib/:/opt/IBM/ldap/V6.3/lib:/usr/lib` ... cesty ke knihovnam, nejlepe danou promennou exportovat (export)  
-`strace mail` ... spusti mail a zobrazuje kod  
-`strace -p 123` ... zobrazuje kod procesu s PID 123  
-`wait 1234` ... pocka az proces 1234 posle Return Code  
-`proces &` ... spusti proces na pozadi  
-`proces |&` ... spusti proces na pozadi, vstupy a vystupy jdou do procesu (napriklad ksh |&)  
-`echo $$, $!` ... napise PID aktualniho procesu a posledniho procesu na pozadi  
-`echo $-` ... prepinace aktivniho shellu  
-`$PPID` ... PID rodicovskeho procesu  
+/proc/$pid/fd/* ... seznam otevřených souborů daným procesem  
+`at` ... jednou spouštěný proces  
+`batch` ... spustí se proces, když systém není vytížen  
+`bg` ... rozjetí procesu a převedení do pozadí  
+`crontab` ... pravidelně spouštěné procesy  
+`disown -h %1` ... zproští vlastnictví k procesu na pozadí (proces se neukonči odlogováním)  
+`exec skript` ... nahradí aktuální běhové prostředí (tedy např. skript, shell atd) spuštěním příkazu "skript"  
+`fg` ... návrat přerušeného procesu do popředí  
+`ipcs` ... (interprocess communication status) ukazuje meziprocesorovou komunikaci  
+`ipcrm` ... uvolnění meziprocesorové sdílené paměti?  
+`jobs` ... seznam přerušených procesů  
+`kill` ... zabití procesu  
+`kill -HUP 393442` ... restartuje proces, pokud to umí, např. sshd  
+`kill -STOP 1234` ... pozastaví proces  
+`kill -CONT 1234` ... znovu oživí proces  
+`lsof -nP` ... seznam otevřených souborů různými procesy  
+`nice` ... mění prioritu spouštěných procesů  
+`nohup` ... spuštění procesu na pozadí a ten není dítě shellu  
+`ps` ... seznam procesů  
+`ps -e f` ... podrobný stromový seznam procesů  
+`ps xvvv` ... podrobný popis parametrů u procesů (množství paměti, kterou zabírá atd.)  
+`ldd` ... seznam knihoven, které používá daný proces  
+`ldconfig` ... v daném adresáří nainstaluje novou knihovnu (nejčastěji /usr/lib)  
+`LD_LIBRARY_PATH` ... proměnná prostředí, kde jsou cesty ke knihovnám  
+`LIBPATH=/opt/freeware/lib/:/opt/IBM/ldap/V6.3/lib:/usr/lib` ... cesty ke knihovnám, nejlépe danou proměnnou exportovat (export)  
+`strace mail` ... spustí mail a zobrazuje kód  
+`strace -p 123` ... zobrazuje kód procesu s PID 123  
+`wait 1234` ... počká až proces 1234 pošle Return Code  
+`proces &` ... spustí proces na pozadí  
+`proces |&` ... spustí proces na pozadí, vstupy a výstupy jdou do procesu (například ksh |&)  
+`echo $$, $!` ... napíše PID aktuálního procesu a posledního procesu na pozadí  
+`echo $-` ... přepínače aktivního shellu  
+`$PPID` ... PID rodičovského procesu  
 
 ## Knihovny
 
-Objekty (soubory s priponou .o) jsou zkompilovane kody - knihovny, ktere lze linkovat ke spustitelnym souborum. Josu ve formatu ELF (Executable and Linkef Format).
-Ke kompilaci a liknovani je treba tez hlavickovy soubor s priponou .h.
-Knihovny lze zabalit do archivu knihoven (program ar, koncovka .a), jsou to staticke knihovny - prilinkuji se v dobe kompilace do kodu spustitelneho programu.
-Shared object libraries (koncovka .so) jsou dynamicke knihovny, zkompilovane parametram fPIC (Position Indepencent Code), ktere se linkuji k programum dynamicky az behem zavadeni, ci behu.  
+Objekty (soubory s příponou .o) jsou zkompilovány kódy – knihovny, které lze linkovat ke spustitelným souborům. Jsou ve formátu ELF (Executable and Linked Format).
+Ke kompilaci a linkování je třeba také hlavičkový soubor s příponou .h.
+Knihovny lze zabalit do archivu knihoven (program ar, koncovka .a), jsou to statické knihovny – přilinkují se v době kompilace do kódu spustitelného programu.
+Shared object libraries (koncovka .so) jsou dynamické knihovny, zkompilovány s parametry fPIC (Position Independent Code), které se linkují k programům dynamicky až během zavádění či běhu.  
 
-`ar -t -v /usr/lib/x86_64-redhat-linux5E/lib64/libanl.a` ... ukaze obsah archivu statickych knihoven (seznam ktere knihovny obsahuje archiv .a)  
+`ar -t -v /usr/lib/x86_64-redhat-linux5E/lib64/libanl.a` ... ukáže obsah archivu statických knihoven (seznam které knihovny obsahuje archiv .a)  
 `export LIBPATH=/opt/freeware/lib/:/opt/IBM/ldap/V6.3/lib:/usr/lib` ... konfigurace cest k dynamickym knihovnam  
 `export LD_LIBRARY_PATH=/opt/freeware/lib/:/opt/IBM/ldap/V6.3/lib:/usr/lib` ... konfigurace cest k dynamickym knihovnam  
 `export LD_RUN_PATH=/opt/freeware/lib/:/opt/IBM/ldap/V6.3/lib:/usr/lib` ... konfigurace cest k dynamickym knihovnam  
-`ldd /usr/bash` ... vypise, ktere dynamicke knihovny pouziva dany binarni spustitelny soubor  
-`ld -G *.o -o libfoo.so`  ... linkuje knihvny (objekty) do libfoo.so  
-`ldconfig -p` ... vylistuje knihovny a lokace, ktere se mohou pouzivat  
-`/etc/ld.so.conf` ... konfigurace cest k dynamickym knihovnam  
-`nm /lib/ld-2.12.so` ... vypise staticke funkce a objekty ze zadane knihovny  
-`nm --dynamic` ... vylistuje dynamicke objekty (funkce, konstanty)  
-`objdump -a /usr/lib/libcupscgi.so.1` ... vylistuje z jakych knihoven se sklada archiv, ci knihovna  
-`objdump -x /usr/lib/libcupscgi.so.1` ... vylistuje hlavicky a zavislosti na jine dynamicke knihovny  
+`ldd /usr/bash` ... vypíše, které dynamické knihovny používá daný binární spustitelný soubor  
+`ld -G *.o -o libfoo.so`  ... linkuje knihovny (objekty) do libfoo.so  
+`ldconfig -p` ... vylistuje knihovny a lokace, které se mohou používat  
+`/etc/ld.so.conf` ... konfigurace cest k dynamickým knihovnám  
+`nm /lib/ld-2.12.so` ... vypíše statické funkce a objekty ze zadané knihovny  
+`nm --dynamic` ... vylistuje dynamické objekty (funkce, konstanty)  
+`objdump -a /usr/lib/libcupscgi.so.1` ... vylistuje z jakých knihoven se skládá archiv či knihovna  
+`objdump -x /usr/lib/libcupscgi.so.1` ... vylistuje hlavičky a závislosti na jiné dynamické knihovny  
 `readelf -s /usr/lib/libcupscgi.so.1` ... vylistuje funkce a objekty z knihovny (jako nm -D)  
 
-## Uzivatele
+## Uživatelé
 
-`newgrp` ... zmeni aktualni skupinu uzivatele  
-`finger` ... info o uzivateli  
-`id (uzivatel)`... zobrazi info o (aktualnim) uzivatel  
-`last` ... vypis poslednich loginu uzivatelu (/var/adm/wtmp)  
-`lastb` ... vypis poslednich spatnych prihlaseni (/var/log/btmp)  
-`logname` ... vypise id prihlaseneho uzivatele  
+`newgrp` ... změní aktuální skupinu uživatele  
+`finger` ... info o uživateli  
+`id (uzivatel)`... zobrazí info o (aktuálním) uživateli  
+`last` ... výpis posledních loginů uživatelů (/var/adm/wtmp)  
+`lastb` ... výpis posledních špatných přihlášení (/var/log/btmp)  
+`logname` ... vypíše id přihlášeného uživatele  
 `passwd` ... zmena hesla  
-`su` ... (switch user) smeni uzivatele  
-`sudo` ... pod jinym uzivatelem provede prikaz  
+`su` ... (switch user) změní uživatele  
+`sudo` ... pod jiným uživatelem provede příkaz  
 `/etc/sudoers` ... konfigurace  
 `visudo` ... editace /etc/sudoers  
-`w` ... seznam zrovna prihlasenych uzivatelu  
-`who` ... seznam zrovna prihlasenych uzivatelu  
-`whoami` ... login aktualniho uzivatele  
+`w` ... seznam právě přihlášených uživatelů  
+`who` ... seznam právě přihlášených uživatelů  
+`whoami` ... login aktuálního uživatele  
 
-## Cas
+## Čas
 
-`date` ... zobrazeni, zmena datumu  
-`cal` ... zobrazeni kalendare  
+`date` ... zobrazení, změna datumu  
+`cal` ... zobrazení kalendáře  
 
-## Disky, filesystemy
+## Disky, filesystémy
 
-`pwd` ... aktualni adresar  
-`df` ... disk free - ukaze volne misto na primountovanych discich  
-`du -smx .[!.]*` ... disk usage - ukaze kolik zabira ktery soubor v aktualnim adresari na disku, vcetne skrytych  
+`pwd` ... aktuální adresář  
+`df` ... disk free – ukáže volné místo na primountovaných discích  
+`du -smx .[!.]*` ... disk usage – ukáže kolik zabírá který soubor v aktuálním adresáři na disku, včetně skrytých  
 `fsck` ... (File system check) Kontrola a oprava struktury disku  
 `sync` ... synchronizuje disk  
-`mt` ... (magnetic tape) ovlada magnetickou pasku
-`swpon -a` ... aktivuje definovane swapdisky  
+`mt` ... (magnetic tape) ovládá magnetickou pásku
+`swpon -a` ... aktivuje definované swapdisky  
 
-## Soubory, adresare
+## Soubory, adresáře
 
-`cat` ... vypise obsah souboru  
-`cd` ... (change directory) zmena adresare  
-`chmod` ... zmena prav souboru  
-`chown` ... (change owner) zmena vlastnika souboru  
-`chgrp` ... (change group) zmeni skupinu uzivatele  
-`chroot /home/aaa` ... zmeni v prostredi korenovy adresar. / bude v /home/aaa  
-`cksum soubor` ... spocita CRC souboru soubor  
-`cmp` ... napise prvni rozdilny bit 2 zadanych souboru  
-`cp` ... (copy) kopiruje soubor do jineho adresare  
+`cat` ... vypíše obsah souboru  
+`cd` ... (change directory) změna adresáře  
+`chmod` ... změna práv souboru  
+`chown` ... (change owner) změna vlastníka souboru  
+`chgrp` ... (change group) změní skupinu uživatele  
+`chroot /home/aaa` ... změní v prostředí kořenový adresář. / bude v /home/aaa  
+`cksum soubor` ... spočítá CRC souboru soubor  
+`cmp` ... napíše první rozdílný bit 2 zadaných souborů  
+`cp` ... (copy) kopíruje soubor do jiného adresáře  
 [cpio](http://www.mppmu.mpg.de/Introduction/general/subsubsection2.5.8.2.2.html) ... copy to i/o devices  
-`cpio -idmv &lt; soubor.cpio` ... rozbali soubory z cpio archivu  
+`cpio -idmv &lt; soubor.cpio` ... rozbalí soubory z cpio archivu  
 `cpio -itv &lt; soubor.cpio` ... vylistuje archiv soubor.cpio  
-`cpio -ov &lt; filenames &gt; /dev/rfd0` ... zkopiruje soubory na disketu  
-`find . -print | cpio -ov > aaa.cpio` ... zkopiruje vsechny soubory v adresari i  podadresarich  
-`dd conv=noerror,sync if=/dev/fd0 of=(filename)` ... nacte disketu do souboru, ignoruje chyby disku  
-`diff` ... (differences) najde rozdily v zadanych souborech  
-`dump` ... zalohovani souboru a FS  
-`file` ... rozpoznani zadaneho souboru  
-[find](http://www.softpanorama.org/Tools/Find/find_mini_tutorial.shtml) /home/user -name aaa.txt ... program pro vyhladavani souboru na disku podle ruznych parametru  
-find / \( -user RO45853 -o \( -perm -0040 -o -perm -0020 -o -perm -0010 \) \( -group IBMAdmin -o -group bin -o -group sys \) \) -type d -ls ... slozitejsi podminka pro find  
+`cpio -ov &lt; filenames &gt; /dev/rfd0` ... zkopíruje soubory na disketu  
+`find . -print | cpio -ov > aaa.cpio` ... zkopíruje všechny soubory v adresáři i  podadresárich  
+`dd conv=noerror,sync if=/dev/fd0 of=(filename)` ... načte disketu do souboru, ignoruje chyby disku  
+`diff` ... (differences) najde rozdíly v zadaných souborech  
+`dump` ... zálohování souborů a FS  
+`file` ... rozpoznání zadaného souboru  
+[find](http://www.softpanorama.org/Tools/Find/find_mini_tutorial.shtml) /home/user -name aaa.txt ... program pro vyhledávání souborů na disku podle různých parametrů  
+find / \( -user RO45853 -o \( -perm -0040 -o -perm -0020 -o -perm -0010 \) \( -group IBMAdmin -o -group bin -o -group sys \) \) -type d -ls ... složitější podmínka pro find  
 `gzip` ... de/komprese do souboru gz  
-`install -m 755 soubor /kam` ... zkopiruje soubor do lokace kam a priradi mu pristupova prava  
-`ls` ... (list) vypis seznamu souboru v danem adresari  
-`ln` ... (link) vytvori zastupce k souboru  
-`mkdir` ... (make directory) vytvori adresar  
-`more` ... vypise obsah souboru s cekanim po strance  
-`mv` ... (move) presune soubor do jineho adresare  
-`ncheck` ... ukaze jmeno souboru podle idonde  
+`install -m 755 soubor /kam` ... zkopíruje soubor do lokace kam a přiřadí mu přístupová práva  
+`ls` ... (list) výpis seznamu souborů v daném adresáři  
+`ln` ... (link) vytvoří zástupce k souboru  
+`mkdir` ... (make directory) vytvoří adresář  
+`more` ... vypíše obsah souboru s čekáním po stránce  
+`mv` ... (move) přesune soubor do jiného adresáře  
+`ncheck` ... ukáže jméno souboru podle idonde  
 `rm` ... (remove) vymaze soubor  
 `pax` ... alternativa pro cpio a tar  
-`rmdir` ... (remove directory) smaze adresar  
-`stat file.txt` ... informace o souboru - velikost, inode, pristupy atd.  
+`rmdir` ... (remove directory) smaže adresář  
+`stat file.txt` ... informace o souboru – velikost, inode, přístupy atd.  
 [tar](http://www.computerhope.com/unix/utar.htm) ... (tape archiver) ulozeni souboru do jednoho souboru  
-`tar cvf - abc | gzip > abc.tar.gz` ... baleni a komprimovani jednim prikazem  
-`touch` ... vytvoreni prazdneho souboru, zmena casu prirazenych k souboru  
-`umask 077` ... nastavi defaultni prava pro nove soubory (vypne vsechny defaultni prepinace pro skupinu a ostatni)  
-`wc` ... (word count) spocite pocet bytu, slov a radku  
-`which x y` ... ktery soubor se spusti zadanim prikazu x a y  
-`whereis x y` ... kde se nachazi spustitelny soubor x a y  
-`whence x y` ... kde se nachazi, vcetne aliasu spustitelny soubor x a y  
-`zcat` (compress, uncompress) ... cteni zkompresovaneho .Z, .gz souboru, komprese, dekomprese  
+`tar cvf - abc | gzip > abc.tar.gz` ... balení a komprimování jedním příkazem  
+`touch` ... vytvoření prázdného souboru, změna času přiřazených k souboru  
+`umask 077` ... nastaví defaultní práva pro nové soubory (vypne všechny defaultní přepínače pro skupinu a ostatní)  
+`wc` ... (word count) spočítá počet bytů, slov a řádků  
+`which x y` ... který soubor se spustí zadáním příkazu x a y  
+`whereis x y` ... kde se nachází spustitelný soubor x a y  
+`whence x y` ... kde se nachází, včetně aliasu spustitelný soubor x a y  
+`zcat` (compress, uncompress) ... čtení zkompresovaného .Z, .gz souboru, komprese, dekomprese  
 `zip` ... komprese, dekomprese do .zip  
 
 ## Komunikace
 
-`mail` ... cteni posty  
-`mail a@b.c` ... napise mail na adresu a@b.c (konec ctrl-d)  
-`talk` ... chat s jinym prihlasenym uzivatelem  
-`wall` ... napise zpravu vsem prihlasenym uzivatelum (konec ctrl-d)  
-`echo Hello > /dev/pts/0` ... posle Hello na konzoli pts/0 (ukaze se v danem terminalu na obrazovce)  
-`write` ... posle radky textu prihlasenemu uzivateli (konce ctrl-d)  
+`mail` ... čtení pošty  
+`mail a@b.c` ... napíše mail na adresu a@b.c (konec ctrl-d)  
+`talk` ... chat s jiným přihlášeným uživatelem  
+`wall` ... napíše zprávu všem přihlášeným uživatelům (konec ctrl-d)  
+`echo Hello > /dev/pts/0` ... pošle Hello na konzoli pts/0 (ukáže se v daném terminálu na obrazovce)  
+`write` ... pošle řádky textu přihlášenému uživateli (konec ctrl-d)  
 
-wget http://www.seznam.cz ... stahne html stranku do soubrou  
-[curl](http://curl.haxx.se/docs/manual.html) -u user:passwd ftp://machine.domain:port/full/path/to/file ... stahne soubor s ftp serveru  
-`curl -u username: --key ~/.ssh/id_dsa --pubkey ~/.ssh/id_dsa.pub scp://shell.example.com/~/personal.txt` ... stahne soubor pres ssh  
+wget http://www.seznam.cz ... stáhne html stránku do souboru  
+[curl](http://curl.haxx.se/docs/manual.html) -u user:passwd ftp://machine.domain:port/full/path/to/file ... stáhne soubor s ftp serveru  
+`curl -u username: --key ~/.ssh/id_dsa --pubkey ~/.ssh/id_dsa.pub scp://shell.example.com/~/personal.txt` ... stáhne soubor přes ssh  
 `curl --cert cert.pfx --cert-type P12 -v https://server/` ... použije vlastní TLS klíč ke spojení, když se používá mTLS  
 `curl --cert cert.crt --key cert.key -v https://server/` ... použije vlastní TLS klíč ke spojení, když se používá mTLS, akorát v PEM formátu  
 `curl --ftp-ssl ftp://files.are.secure.com/secrets.txt` ... stahovani pres sftp  

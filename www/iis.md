@@ -12,7 +12,7 @@ net start W3SVC ... start IIS - WAS + W3SVC
 
 ## Konfigurace
 
-[https://docs.microsoft.com/en-us/iis/configuration/](https://docs.microsoft.com/en-us/iis/configuration/) ... dokumentace ke konfigurace (web.config)  
+[https://docs.microsoft.com/en-us/iis/configuration/](https://docs.microsoft.com/en-us/iis/configuration/) ... dokumentace ke konfiguraci (web.config)  
 
 ## Logy
 
@@ -22,40 +22,39 @@ Get-EventLog Application | where Source -like "w3*"
 Get-EventLog Application | where Source -like ".NET*"  
 Get-WinEvent -LogName Microsoft-IIS-Configuration/Administrative | select -first 10  
 Get-WinEvent -LogName Microsoft-IIS-Configuration/Operational | select -first 10  
-## Prikazy
 
-dir IIS:\AppPools\MyAppPool\WorkerProcesses\ | % { Stop-Process -id $_.processId } ... zabije vsechny workery  
-cd c:\windows\system32\inetsrv; .\appcmd list wp ... sezam workeru  
-cd c:\windows\system32\inetsrv; .\appcmd.exe list site ... seznam asociovanych URL  
-cd c:\windows\system32\inetsrv; .\appcmd.exe list app ... seznam asociovanych aplikaci\
-cd c:\windows\system32\inetsrv; .\appcmd.exe list apppool ... seznam asociovanych aplikacnich poolu  
-cd c:\windows\system32\inetsrv; .\appcmd.exe list module ... seznam iis modulu  
-cd c:\windows\system32\inetsrv; .\appcmd.exe list vdir ... seznam asociovanych Virtualnich adresaru  
-cd c:\windows\system32\inetsrv; .\appcmd list requests ... seznam HTTP requestu  
-cd c:\windows\system32\inetsrv; .\appcmd list requests /elapsed:5000 ... seznam HTTP requestu delsich nez 5 sekund  
-gwmi -NS 'root\WebAdministration' -class 'WorkerProcess' | select AppPoolName,ProcessId ... seznam workeru  
-.\appcmd.exe list config  -section:webFarms ... vypis vsech load balancer prvku  
+## Příkazy
+
+dir IIS:\AppPools\MyAppPool\WorkerProcesses\ | % { Stop-Process -id $_.processId } ... zabije všechny workery  
+cd c:\windows\system32\inetsrv; .\appcmd list wp ... seznam workerů  
+cd c:\windows\system32\inetsrv; .\appcmd.exe list site ... seznam asociovaných URL  
+cd c:\windows\system32\inetsrv; .\appcmd.exe list app ... seznam asociovaných aplikací  
+cd c:\windows\system32\inetsrv; .\appcmd.exe list apppool ... seznam asociovaných aplikačních poolů  
+cd c:\windows\system32\inetsrv; .\appcmd.exe list module ... seznam IIS modulů  
+cd c:\windows\system32\inetsrv; .\appcmd.exe list vdir ... seznam asociovaných Virtuálních adresářů  
+cd c:\windows\system32\inetsrv; .\appcmd list requests ... seznam HTTP requestů  
+cd c:\windows\system32\inetsrv; .\appcmd list requests /elapsed:5000 ... seznam HTTP requestů delších než 5 sekund  
+gwmi -NS 'root\WebAdministration' -class 'WorkerProcess' | select AppPoolName,ProcessId ... seznam workerů  
+.\appcmd.exe list config  -section:webFarms ... výpis všech load balancer prvků  
 .\appcmd.exe list config -section:system.webServer/rewrite/globalRules  
-.\appcmd.exe list config | select-string "^<" ... sezam vsech zakladnich sekci konfigu  
-.\appcmd.exe set config  -section:webFarms /+"[name='$($farm.name)']" /commit:apphost ... vyrvoreni web farmy  
+.\appcmd.exe list config | select-string "^<" ... seznam všech základních sekcí konfigurace  
+.\appcmd.exe set config  -section:webFarms /+"[name='$($farm.name)']" /commit:apphost ... vytvoření web farmy  
 .\appcmd.exe set config "sonarqube" -section:httpRuntime /-maxRequestLength ... odebere atribut maxRequestLength ze sekce httpRunTime  
-.\appcmd.exe set config -section:httpRuntime /maxRequestLength:102400 ... prida/zmeni atribut maxRequestLength s hodnotou 102400  
-.\appcmd.exe set config -section:system.webServer/security/requestFiltering /requestLimits.maxAllowedContentLength:"104857600" ... zmeni/prida klic a atribut  
+.\appcmd.exe set config -section:httpRuntime /maxRequestLength:102400 ... přidá/změní atribut maxRequestLength s hodnotou 102400  
+.\appcmd.exe set config -section:system.webServer/security/requestFiltering /requestLimits.maxAllowedContentLength:"104857600" ... změní/přidá klíč a atribut  
 
 ## PowerShell
 
 Get-LocalIISSite ... informace o Site  
-Get-WebConfigurationProperty -Filter "//defaultDocument/files/add" -PSPath "IIS:\Sites\D
-efault Web Site" -Name "value"  
-(get-WebConfiguration -Filter "/webFarms").Collection ... Ukaze web farmy  
-get-WebConfigurationProperty -PSPath 'MACHINE/WEBROOT/APPHOST' -Filter "webFarms/webFarm
-[@name='AsiaAdmin']/applicationRequestRouting" -name 'healthCheck' ... ukaze vlastnosti healtchecku  
-Get-WebAppPoolState ... stav aplikacnich poolu  
-Get-WebBinding ... ukaze porty navazane na IIS  
-Get-WebCentralCertProvider ... certifikacni poskytovatel  
-Get-WebConfigFile ... konfiguracni soubor  
-Get-WebGlobalModule ... sezanm modulu a odpovidajicich knihoven DLL  
+Get-WebConfigurationProperty -Filter "//defaultDocument/files/add" -PSPath "IIS:\Sites\Default Web Site" -Name "value"  
+(get-WebConfiguration -Filter "/webFarms").Collection ... Ukáže web farmy  
+get-WebConfigurationProperty -PSPath 'MACHINE/WEBROOT/APPHOST' -Filter "webFarms/webFarm[@name='AsiaAdmin']/applicationRequestRouting" -name 'healthCheck' ... ukáže vlastnosti healthchecku  
+Get-WebAppPoolState ... stav aplikačních poolů  
+Get-WebBinding ... ukáže porty navázané na IIS  
+Get-WebCentralCertProvider ... certifikační poskytovatel  
+Get-WebConfigFile ... konfigurační soubor  
+Get-WebGlobalModule ... seznam modulů a odpovídajících knihoven DLL  
 Get-WebHandler  
 Get-WebManagedModule  
-Get-Website ... seznam webovych site  
-Get-WebBinding -Port 80 -HostHeader ping -Name default | Remove-WebBinding ... odstrani binding
+Get-Website ... seznam webových sitů  
+Get-WebBinding -Port 80 -HostHeader ping -Name default | Remove-WebBinding ... odstraní binding

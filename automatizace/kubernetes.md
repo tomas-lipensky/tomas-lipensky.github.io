@@ -12,15 +12,15 @@ Kubernetes běží nad konternerizační službou, jako Docker, ContainerD, cri-
 
 Master nody - CP nody - **Control plane nody** obsahují procesy:
 * kube-apiserver - kontejner který příjímá všechna api volání, validuje je a předává dalším komponentám. Jediný má přístup do etcd
-* etcd - kontejner který databaze stavu konfigurace, clusteru, sítě, storage atd., jediná persistentní komponenta, protože uchovává stav. Je etcd leader a followers, kterí replikují, případně převezmou roli leadra
-* kube-scxheduler - kontejner který rozhoduje na kterých nodech poběží pod, binduje volumy atd.
-* kube-controller-manager - kontejner který zjištuje stav objektů a když nesedí, tak je opravuje API instrukcema
-* (coud-controller-manager - ccm) - volitelná komponenta - komunikuje s externími nástroji pro správu a reporting, předává zprocesované věci kubecontroler-managerem. Lze vyvinout vlastní
-**Worker nody** - hostuje servisní pody:
-* kubelet - proces, který komunikuje s kontejnerizační služnou a dohlíží a startuje pody a komponenty. Příjímá API volání pro Pod specifikace (PodSpec), konfiguruje pody, nahrává secrety, config mapy, mountuje volumy a vrací stav apiserveru, případně komunikuje s Topology manager komponentou pro extra featury jako akcelerace
-* kube-proxy - kontejner který zajištuje komunikaci podů, služeb a endpointů pomocí iptables a ipvs (IP Virtual Server - ipvsadm)
-* CoreDNS - kontejner který nahradil kube-dns, DNS služba rozšířítelná o puginy
-* (supervisord) - pouze na systémech bez Systemd - monitoruje procesy, konternery a kontejnerizační službu
+* etcd - kontejner který databáze stavu konfigurace, clusteru, sítě, storage atd., jediná persistentní komponenta, protože uchovává stav. Je etcd leader a followers, kterí replikují, případně převezmou roli leadera
+* kube-scheduler - kontejner který rozhoduje na kterých nodech poběží pod, binduje volumy atd.
+* kube-controller-manager - kontejner který zjišťuje stav objektů a když nesedí, tak je opravuje API příkazy
+* (cloud-controller-manager - ccm) - volitelná komponenta - komunikuje s externími nástroji pro správu a reporting, předává zpracované věci kube-controller-managerem. Lze vyvinout vlastní
+**Worker nody** - hostují servisní pody:
+* kubelet - proces, který komunikuje s kontejnerizační službou a dohlíží a startuje pody a komponenty. Příjímá API volání pro Pod specifikace (PodSpec), konfiguruje pody, nahrává secrety, config mapy, mountuje volumy a vrací stav apiserveru, případně komunikuje s Topology manager komponentou pro extra features jako akcelerace
+* kube-proxy - kontejner který zajišťuje komunikaci podů, služeb a endpointů pomocí iptables a ipvs (IP Virtual Server - ipvsadm)
+* CoreDNS - kontejner který nahradil kube-dns, DNS služba rozšiřitelná o pluginy
+* (supervisord) - pouze na systémech bez Systemd - monitoruje procesy, kontejnery a kontejnerizační službu
 
 API zapisuje do ETCD, kube-scheduler to zpracovava a planuje workload. Node pooly - ruzne priority, napriklad podle ceny. Pody - schranky pro kontejnery s definicema/prepisama, co ma definovane limity, predpisy...  
 skalovani, bud HPA (Horizotal Pod Autoscaler), podle statistik CPU a Mem, nebo custom metrkia, co jde do metric serveru, nebo VMSS (Virtual Machine Scaling Set), potrebuje featuru doinstalovat (v azuru i samo z Gui), ktera kontroluje vytizenost, node za cca 4 min)  
@@ -43,9 +43,9 @@ registry.k8s.io/pause kontejnery ... pomocné kontejnery zajišťující kontinu
 Storage provisioner - poskytovatel trvalých diskových uložišť  
 storageclass -  
 Calico - síťový doplnek na toky mezi namespacema atd. používá Container Network Interface ([CNI](https://github.com/containernetworking/cni)), pody: calico-kube-controler a calico-node, příkaz calicoctl  
-Flannel - Síťový plugin (CNI)  
-WeaveNet - Síťový plugin (CNI)  
-Romana - Síťový plugin (CNI)  
+Flannel - síťový plugin (CNI)  
+WeaveNet - síťový plugin (CNI)  
+Romana - síťový plugin (CNI)  
 Kube-router - CNI  
 
 #### Cilium
@@ -56,24 +56,24 @@ kubectl -n kube-system describe configmap cilium-config
 #### Karpenter
 
 [Karpenter](https://karpenter.sh/docs/getting-started/getting-started-with-karpenter/) škáluje Kubernetes nahoru a dolů - nody
-k get nodepool -n karpenter  
+kubectl get nodepool -n karpenter  
 
 [Trivy](https://trivy.dev/) ... Trivy opensource image scanner - zjišťuje zranitelnosti obrazů  
 `docker run aquasec/trivy image chainguard/kube-state-metrics`  
-Istio - service mesh - doplnek na bezbecnost mezi podama (kdo s kym muze a nesmi)  
-Gremlin ... doplnek na testovani bezpecnosti, provede utok na CPU, pamet a overi dobre nastaveni Kubernetes clusteru  
-[Keda](https://keda.sh/) ... Kubernetes Event-driven Autoscaling - Event-based skalovani, umoznuje skalovani od 0 podu, skalovani podle http requestu, poctu zprav ve fronte atd.  
-DAPR - Distributted APplication Runtime - nabizi okolni zdroje (aplikace - Service mash, hesla, storage, fronty) jako localhost:xxxxx/neco URL (sidekara k aplikaci)  
-Osiris ... doplnek na skalovani od 0 podu  
+Istio - service mesh - doplněk na bezpečnost mezi pody (kdo s kým může a nesmí)  
+Gremlin ... doplněk na testování bezpečnosti, provede útok na CPU, paměť a ověří dobré nastavení Kubernetes clusteru  
+[Keda](https://keda.sh/) ... Kubernetes Event-driven Autoscaling - Event-based škálování, umožňuje škálování od 0 podů, škálování podle http requestů, počtu zpráv ve frontě atd.  
+DAPR - Distributed Application Runtime - nabízí okolní zdroje (aplikace - Service mesh, hesla, storage, fronty) jako localhost:xxxxx/něco URL (sidecar k aplikaci)  
+Osiris ... doplněk na škálování od 0 podů  
 [automatizace:helm](helm) templatovací jazyk pro kubernetes  
-Knative serving ... skalovani od 0 podu, byuziva Istio  
-Linkerd ... jak istio, nebo Aspen,, ale lehci  
-[kustomize](https://kustomize.io/) ... Kubernetes configuration management, umí se odkazovat na sdílený kód mezi aplikacema, nepoužívá parametry (temlaty) jako helm  
+Knative serving ... škálování od 0 podů, používá Istio  
+Linkerd ... jako Istio nebo Aspen, ale lehčí  
+[kustomize](https://kustomize.io/) ... Kubernetes configuration management, umí se odkazovat na sdílený kód mezi aplikacema, nepoužívá parametry (templates) jako helm  
 [Kyverno](https://kyverno.io/) ... policy pro Kubernetes  
-[Flagger](https://flagger.app/) ... rozhazovani trafficu na ruzne verze podu - AB testovani, canary, atd  
+[Flagger](https://flagger.app/) ... rozházení traffiku na různé verze podů - AB testování, canary, atd  
 [NFS subdir external provider](https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner)  
 [stakater/reloader](https://github.com/stakater/Reloader) ... automatický restart podu, když se změní config mapa, nebo secret  
-fluentd - logovaní služba na sběr logů. Kubernetes nedisponuje sbíráním logů  
+fluentd - logovací služba na sběr logů. Kubernetes nedisponuje sbíráním logů  
 prometheus - logování, monitoring, alerting  
 OpenTelemetry - poskytuje tracing a metriky dalším nástrojům  
 Jaeger ... konzumuje metriky  
@@ -91,12 +91,12 @@ Lens ... Web GUI na spravu Kubernetes clusteru
 [kubernetes-dashboard](https://github.com/kubernetes/dashboard) ... Kubernetes Dashboard - WEB GUI na správu kubernetes  
 k9s ... interaktivni GUI v konzoli na správu kubernetes  
 
-##### Managovane Kubernetí clustery
+##### Spravované Kubernetes clustery
 
 AKS ... Azure Kubernetes Service  
 EKS ... Elastic Kubernetes Services - Od Amazonu  
 GKE ... Google Kubernetes Engine  
-Google Anthos ... Mutli-cloud, nebo hybrid cloud management, ktery umi managovat Kubernetes on-prem  
+Google Anthos ... Multi-cloud, nebo hybrid cloud management, který umí spravovat Kubernetes on-prem  
 
 #### parametry
 

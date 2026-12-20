@@ -6,9 +6,9 @@ title: Cognos TM1
 
 [IBM Knowledge Center pro Cognos TM1](http://www-01.ibm.com/support/knowledgecenter/SS9RXT/welcome)  
 [Users guide](http://czm.fel.cvut.cz/vyuka/A4M33CPM/Download/tm1_ug.pdf) pro TM1  
-[youtube - Introducing IBM Cognos TM1 ](https://www.youtube.com/watch?v=xZsWPWEX8qE)  
-[youtube - What is IBM Cognos TM1? ](https://www.youtube.com/watch?v=GlEn8SwDniU)  
-[youtube - Creating Applications with IBM Cognos TM1 ](https://www.youtube.com/watch?v=iKxH_PKUXyY)  
+[youtube - Introducing IBM Cognos TM1](https://www.youtube.com/watch?v=xZsWPWEX8qE)  
+[youtube - What is IBM Cognos TM1?](https://www.youtube.com/watch?v=GlEn8SwDniU)  
+[youtube - Creating Applications with IBM Cognos TM1](https://www.youtube.com/watch?v=iKxH_PKUXyY)  
 [Youtube - Cognos TM1 - Installing TM1 Server Architect Perspective - Part 27 of 27](https://www.youtube.com/watch?v=16kROQVpI0o&list=PLyD1XCIRA3gS5XS3q_M6wntnub_H26hhX&index=5)
 
 ## Konfigurace

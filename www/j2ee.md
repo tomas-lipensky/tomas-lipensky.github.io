@@ -2,14 +2,14 @@
 title: J2EE
 ---
 
-[Java procesy (JVM) obecne](../sw/java.html)  
-[Programovani v java obecne](../dev/java.html)  
+[Java procesy (JVM) obecně](../sw/java.html)  
+[Programování v Javě obecně](../dev/java.html)  
 
-## Webove aplikace
+## Webové aplikace
 
-[Zdrojove kody aplikace Timesheet.war](ftp://ftp.linuxjournal.com/pub/lj/listings/issue197/10810.tgz)
+[Zdrojové kódy aplikace Timesheet.war](ftp://ftp.linuxjournal.com/pub/lj/listings/issue197/10810.tgz)
 
-### Zakladni servlet Hello
+### Základní servlet Hello
 
 ```java
 import java.io.*;
@@ -30,7 +30,7 @@ javac -classpath /usr/share/tomcat6/lib/tomcat6-servlet-2.5-api-6.0.26.jar -d /u
 ### Servlet HelloHtml
 
 ```java
-package www1; // nazev adresare, do ktereho se to pak zkompiluje
+package www1; // název adresáře, do kterého se to pak zkompiluje
 
 import java.io.*;
 import javax.servlet.*;

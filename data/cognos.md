@@ -62,7 +62,7 @@ $COGHOME/bin/[ij.sh](http://www.ibm.com/support/knowledgecenter/SSWGNW_8.0.0/com
 ## Logy
 
 $COGDIR/cogserver.log ... sloupce: HostID;PID;Time;TZ;SessionID;RequestID;SubrequestID;StepID;Thread;Component;BuildNb;Level;Logger;Operation;Object;Status;Message;LogData  
-egrep "[A-Z]+-[A-Z]+-[0-9]+" cogserver.log* | sed -e 's/.*[^A-Z]\([A-Z]*-[A-Z]*-[0-9][0-9]*\).*/\1/' ... ukáže chybové kódy  
+`egrep "[A-Z]+-[A-Z]+-[0-9]+" cogserver.log* | sed -e 's/.*[^A-Z]\([A-Z]*-[A-Z]*-[0-9][0-9]*\).*/\1/'` ... ukáže chybové kódy  
 
 ## Nástroje
 

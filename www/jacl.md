@@ -2,15 +2,15 @@
 title: WebSphere Application Server - JACL
 ---
 
-Seznam aplikaci:
+Seznam aplikací:
 
-```
+```tcl
 $AdminApp list
 ```
 
 Status nodeagenta:
 
-```
+```tcl
 set nodeagent_status
 [$AdminControl queryNames cell=myCell,node=myNode,server=nodeagent,*]
 
@@ -22,9 +22,9 @@ else
 puts "nodeagent is not running, all application status is not available" 
 ```
 
-Status aplikacniho serveru:
+Status aplikačního serveru:
 
-```
+```tcl
 set server_status
 [$AdminControl queryNames cell=myCell,node=myNode, server=myServer,*]
 if {[llength $server_status] != 0}
@@ -37,7 +37,7 @@ puts "server $server_status is not running, all application status is not availa
 
 Status aplikace (jede/nejede):
 
-```
+```tcl
 set myRunningApp [$AdminControl queryNames type,Application,name=myApp,*]
 if {[llength $myRunningApp] != 0}
 {
@@ -49,7 +49,7 @@ puts "App myApp is not running"
 
 Restart aplikace:
 
-```
+```tcl
 set appManager [$AdminControl querynames cell=myCell,node=myNode, type=ApplicationManager,process=myServer,*]
 
 AdminControl invoke $appManager stopApplication myApp
@@ -57,9 +57,9 @@ AdminControl invoke $appManager stopApplication myApp
 AdminControl invoke $appManager startApplication myApp 
 ```
 
-Stop vsech aplikaci:
+Stop všech aplikací:
 
-```
+```tcl
 foreach app $apps {set appName [$AdminControl getAttribute $app name];
  $AdminControl invoke $appManager stopApplication $appName}
 ```

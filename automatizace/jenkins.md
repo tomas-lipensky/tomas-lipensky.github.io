@@ -2,11 +2,11 @@
 title: Jenkins
 ---
 
-Integracni nastroj postaveny na Jave (frontend bezi na Tomcatu). Podporuje SCM (Source Contrl Management):  
+Integrační nástroj postavený na Javě (frontend běží na Tomcatu). Podporuje SCM (Source Control Management):  
 AccuRev, CVS, Subversion, Git, Mercurial, Perforce, Clearcase and RTC  
-a ruyne typy nasazeni: Apache Ant, Apache Maven, shell a batch skripty  
+a různé typy nasazení: Apache Ant, Apache Maven, shell a batch skripty  
 
-[Male edu o Jenkins](http://w3.devops.ibm.com/devops/#/toolchain/advanced/jenkins)  
+[Malé edu o Jenkinsovi](http://w3.devops.ibm.com/devops/#/toolchain/advanced/jenkins)  
 [Prezentace o Jenkinsovi](http://www.slideshare.net/dstine4/jenkins-and-chef-infrastructure-ci-and-automated-deployment)  
 
 ## Dokumentace
@@ -19,7 +19,7 @@ JENKINS_URL/env-vars.html ... popis preddefinovanych promennych
 
 ## Jenkins CLI
 
-java -jar jenkins-cli.jar -s http://jenkins-test.oskarmobil.cz/ -noCertificateCheck -http -auth user:password  groovy = <plugins.groovy  
+java -jar jenkins-cli.jar -s http://jenkins-test.oskarmobil.cz/ -noCertificateCheck -http -auth user:password  groovy = $(cat /dev/stdin < plugins.groovy  
 ## API
 
 curl -u UZIVATEL:TOKEN -k https://SERVER/cesta  
@@ -27,12 +27,12 @@ curl -u $juser:$token -k https://SERVER/job/CESTA/job/JOB/1201/doDelete -v -X PO
 
 https://SERVER/job/SLOZKA/job/SLOZKA/job/JOB/457/api/json ... informace o jobu 457 v json formě  
 https://SERVER/job/SLOZKA/job/SLOZKA/job/JOB/457/api/xml ... informace o jobu 457 v XML formě  
-xml?xpath=/*/*[0] ... selekce pomocí xpath  
-xml?tree=jobs[name],views[name,jobs[name]] ... podobjekt  
+xml?xpath=/*/*[0] ... výběr pomocí xpath  
+xml?tree=jobs[name],views[name,jobs[name]] ... podobjekty  
 json?tree=jobs[name]  
-json?tree=jobs[name]{0,10} ... 0 až 10 prvek z pole  
+json?tree=jobs[name]{0,10} ... 0 až 10 prvků z pole  
 json?depth=4  
-json?pretty=true&tree=result ... hezký výpis a výpis pouze objektu result  
+json?pretty=true&tree=result ... pěkný výpis a výpis pouze objektu result  
 python?pretty=true  
 https://SERVER/job/SLOZKA/job/SLOZKA/job/deployer/457/consoleText ... výstup z konzole jobu 457 v textové formě  
 https://SERVER/job/SLOZKA/job/SLOZKA/job/deployer/457/consoleFull ... výstup z konzole jobu 457 v HTML formě  
@@ -75,13 +75,13 @@ node {
 
 #### sekce agent
 
-label "docker" || "linux" ... selekce agenta podle labelu  
+label "docker" || "linux" ... výběr agenta podle labelu  
 
-any ... jakykoliv
+any ... jakýkoliv
 
 none ... žádný agent se nealokuje
 
-node {} ... jak label, ale umožňuje další možnosti, vice na [https://www.jenkins.io/doc/book/pipeline/syntax/](https://www.jenkins.io/doc/book/pipeline/syntax/)
+node {} ... jak label, ale umožňuje další možnosti, více na [https://www.jenkins.io/doc/book/pipeline/syntax/](https://www.jenkins.io/doc/book/pipeline/syntax/)
 
 ```groovy
 docker {
@@ -93,7 +93,7 @@ registryCredentialsId 'myPredefinedCredentialsInJenkins'
 }
 ```
 
-dockerfile {} ... vice na [https://www.jenkins.io/doc/book/pipeline/syntax/](https://www.jenkins.io/doc/book/pipeline/syntax/)
+dockerfile {} ... více na [https://www.jenkins.io/doc/book/pipeline/syntax/](https://www.jenkins.io/doc/book/pipeline/syntax/)
 
 ```groovy
 kubernetes {
@@ -111,16 +111,16 @@ sekce v pipeline, nainstaluje pro běh na agentovi nástroj dané verze: maven, 
 
 cron cron('H */4 * * 1-5') ... časové spouštění
 
-pollSCM('H */4 * * 1-5')
+pollSCM('H */4 * * 1-5') ... hlasitost SCM
 
-upstream(upstreamProjects: 'job1,job2', threshold: hudson.model.Result.SUCCESS) ... když skončí specifikované joby specifikovaným tresholdem
+upstream(upstreamProjects: 'job1,job2', threshold: hudson.model.Result.SUCCESS) ... když skončí specifikované joby se zadaným prahem
 
 #### sekce options
 
 Parametry celkového běhu, komplet popis viz [https://www.jenkins.io/doc/book/pipeline/syntax/](https://www.jenkins.io/doc/book/pipeline/syntax/)
 
 disableConcurrentBuilds()  
-buildDiscarder(logRotator(numToKeepStr: '40', artifactNumToKeepStr: '40'))  
+buildDiscarder(logRotator(numToKeepStr: '40', artifactNumToKeepStr: '40')) ... mazání starých builů  
 timeout(time: 3, unit: 'HOURS')  
 timestamps ()  
 
@@ -161,26 +161,28 @@ expression { !params.SPUSTIT && BRANCH ==~ /(dev|test|PR-.*)/ }
 
 #### sekce steps
 
-script {} ... umožnuje vnořit akce, včetně smyček atd.  
-if (sharedTools.shouldRun("build")) {} .. podmínka, provede akce v {} když je podmínka spněna  
+script {} ... umožňuje vnořit akce, včetně smyček atd.  
+if (sharedTools.shouldRun("build")) {} ... podmínka, provede akce v {} když je podmínka splněna  
 dir('android') {} ... provede akce v {} v adresáři android  
 script {} ... posloupnost akcí v {}  
-echo '' ... nativni Jenkins funkce pro echo  
+echo '' ... nativní Jenkinsova funkce pro echo  
 sh 'echo ahoj' ... shell skript  
 
-withCredentials() {} ... obsah {} se provede s kredencema načtenýma ze secretu, přiřazenýmá do proměnné  
-withCredentials([file(credentialsId: "AA${BB}", variable: 'VAR')]) { writeFile file: '.env.'+ ENV_TYPE.toLowerCase(), text: readFile(VAR) }  
-withCredentials([ string(credentialsId: 'AA', variable: 'BB'), string(credentialsId: 'CC', variable: 'DD') ]) { echo "${CC} ${DD}"}
-withCredentials([ usernamePassword(credentialsId: 'dxl-cz-github-user', usernameVariable: 'username', passwordVariable: 'password') ]) {sh 'git remote set-url origin "https://${username}:${password}@github.vodafone.com/VFCZ-DXL/${microserviceName}.git"' }  
-withNPM(npmrcConfig: 'npmrcs-cz') {} ... použije file npmrcs-cz a udělá z něj .npmrc  
-checkout([$class: 'GitSCM', branches: [name: 'develop'](name/ 'develop'), extensions: [$class: 'CleanBeforeCheckout']($class/ 'CleanBeforeCheckout'),userRemoteConfigs: [credentialsId: 'secret1',url: 'https://user@github.bbb.com/ccc/ddd.git'](credentialsId/ 'secret1',url/ 'https///user@github.bbb.com/ccc/ddd.git')])  
-withDockerRegistry([credentialsId: 'aaa', url: "https://REPOSITORY"]) ... provede docker login s kredencema
+withCredentials() {} ... obsah {} se provede s kredencema načtenýma ze secretu, přiřazenýma do proměnné  
+withCredentials([file(credentialsId: "AA${BB}", variable: 'VAR')]) { writeFile file: '.env.' + ENV_TYPE.toLowerCase(), text: readFile(VAR) }  
+withCredentials([ string(credentialsId: 'AA', variable: 'BB'), string(credentialsId: 'CC', variable: 'DD') ]) { echo "${BB} ${DD}" }
+withCredentials([ usernamePassword(credentialsId: 'dxl-cz-github-user', usernameVariable: 'username', passwordVariable: 'password') ]) { sh 'git remote set-url origin "https://${username}:${password}@github.vodafone.com/VFCZ-DXL/${microserviceName}.git"' }  
+withNPM(npmrcConfig: 'npmrcs-cz') {} ... použije soubor npmrcs-cz a udělá z něj .npmrc  
+checkout([$class: 'GitSCM', branches: [[name: 'develop']], extensions: [[$class: 'CleanBeforeCheckout']], userRemoteConfigs: [[credentialsId: 'secret1', url: 'https://user@github.bbb.com/ccc/ddd.git']]])  
+withDockerRegistry([credentialsId: 'aaa', url: "https://REPOSITORY"]) {} ... provede docker login s kredencema
 
 ```groovy
 configFileProvider([fileId:'conf_file', variable:'soubor']) {
-      script {
-        echo "Ctu soubor '${soubor}' ..." 
-        servers = readJSON(file:soubor)  } }
+  script {
+    echo "Čtu soubor '${soubor}' ..." 
+    servers = readJSON(file: soubor)
+  }
+}
 ```
 
 #### sekce post

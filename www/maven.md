@@ -2,68 +2,68 @@
 title: Java aplikace - Maven
 ---
 
-Apache Maven - nastroj na spravu projektu. Umoznuje vest projekt od definice projektu, kompilaci zdrojovych kodu v Jave, testovani kodu, vytvareni dokumentaci, vytvareni internetovych stranek a distribuci balicku.
+Apache Maven - nástroj na správu projektu. Umožňuje vést projekt od definice projektu, kompilaci zdrojových kódů v Javě, testování kódu, vytváření dokumentace, vytváření internetových stránek a distribuci balíčků.
 
 ## Externi odkazy
 
 [maven.apache.org](http://maven.apache.org/)  
 
-## Zalozeni projektu a uvod od aplikace Maven
+## Založení projektu a úvod od aplikace Maven
 
-maven -b  -p POM.xml -d ~/maven -o AKCE1 AKCE2 ... spusti akce AKCE1 a AKCE2, nezobrazi logo (-b), zpracuje projekt POM.xml v adresari ~/maven, bude pracovat v offline modu (-o)  
-maven -b gennapp ... (maven-genapp-plugin) Vytvori novy projekt - vytvori project.xml a prvotni adresarovou strukturu  
-project.xml ... Definice obecnych vlastnosti projektu  
+maven -b  -p POM.xml -d ~/maven -o AKCE1 AKCE2 ... spustí akce AKCE1 a AKCE2, nezobrazí logo (-b), zpracuje projekt POM.xml v adresáři ~/maven, bude pracovat v offline módu (-o)  
+maven -b gennapp ... (maven-genapp-plugin) Vytvoří nový projekt - vytvoří project.xml a prvotní adresářovou strukturu  
+project.xml ... Definice obecných vlastností projektu  
 
-## Prace s projektem
+## Práce s projektem
 
 maven -b pom:contentvalidate ... (maven-pom-plugin) zkontroluje platnost POMu v projekt.xml  
-maven -b pom:validate ... (maven-pom-plugin) zkontroluje posloupnost xml znacek, nepovinne, ale zlepsi prehlednost POMu  
-maven -b pom:deploy ... zazalohuje POM do centralni databaze, ve jmenu bude verze  
-maven -b pom:deploy-snapshot ... zazalohuje POM do centralni databaze, ve jmenu bude datum  
-maven -b pom:install ... zazalohuje POM do lokalni databaze, ve jmenu bude verze  
-maven -b pom:install-snapshot ... zazalohuje POM do lokalni databaze, ve jmenu bude datum  
-maven -b java:preparefilesystem ... (maven-java-plugin) Pripravi adresarovou strukturu pro kompilaci - tato procedura je obsazena i v java:compile  
-maven -b java:compile ... provede prelozeni kodu  
-maven -b java:jar-resources ... zkopiruje zavislosti do adresare s prelozenym kodem  
-maven -b pmd:report ... provede otestovani zdrojovych kodu programem pmd pravidly v souboru urcenym vlastnosti maven.pom.rulesetfiles  
-maven -b pmd:cpd-report ... vyhledava stejne zdrojove kody  
-maven -b test:compile ... (maven-test-plugin) provede preklad testovacich modulu  
-maven -Dtestmatch=\*kus_nazvu\* test:match ... spusti jen testy s konkretnim kusem nazbu  
-maven -b test:prepare-filesystem ... pripravi adresarovou strukturu pro testy  
+maven -b pom:validate ... (maven-pom-plugin) zkontroluje posloupnost XML značek, nepovinné, ale zlepší přehlednost POMu  
+maven -b pom:deploy ... zazálohuje POM do centrální databáze, ve jménu bude verze  
+maven -b pom:deploy-snapshot ... zazálohuje POM do centrální databáze, ve jménu bude datum  
+maven -b pom:install ... zazálohuje POM do lokální databáze, ve jménu bude verze  
+maven -b pom:install-snapshot ... zazálohuje POM do lokální databáze, ve jménu bude datum  
+maven -b java:preparefilesystem ... (maven-java-plugin) Připraví adresářovou strukturu pro kompilaci - tato procedura je obsažena i v java:compile  
+maven -b java:compile ... provede přeložení kódu  
+maven -b java:jar-resources ... zkopíruje závislosti do adresáře s přeloženým kódem  
+maven -b pmd:report ... provede otestování zdrojových kódů programem pmd pravidly v souboru určeným vlastností maven.pom.rulesetfiles  
+maven -b pmd:cpd-report ... vyhledává stejné zdrojové kódy  
+maven -b test:compile ... (maven-test-plugin) provede překlad testovacích modulů  
+maven -Dtestmatch=\*kus_nazvu\* test:match ... spustí jen testy s konkrétním kusem názvu  
+maven -b test:prepare-filesystem ... připraví adresářovou strukturu pro testy  
 maven -Dtestcase=TEST1 test:single ... provede pouze 1 test  
-maven -b test:test ... provede vsechny testy  
-maven -b test:test-resources ... provede zkopirovani zavislosti potrebnych pro testy  
-maven -b test:ui ... spusti graficky interface pro testy  
-maven -b junit-report:report ... provede konverzi vysledku testu do jednoho souboru junit-report.xml  
-maven -b jcoverage:on ... spusti analyzu pokryti zdrojoveho kodu testy  
-maven -b jcoverage:html-report ... zkonvertuje zpravu z jcoverage:on do html  
-maven -b jar:jar ... vytvori archiv ze zkompilovanych souboru
-maven -b jar:snapshot ... provede shapshot archiv - archiv s casovym udajem v nazvu  
-maven -b jar:deploy(-snapshot) ... umisti archiv do cetralniho uloziste  
-maven -b jar:install(-snapshot) ... umisti archiv do lokalniho uloziste  
-maven -b javadoc:generate ... provede vygenerovani dokumentace  
-maven -b javadoc:deploy(-snapshot) ... provede nahrani dokumentace do centralniho uloziste  
-maven -b javadoc:install(-snapshot) ... provede nahrani dokumentace do lokalniho uloziste  
-maven -b xdoc:init ... vytvori adresarovou struktoru  
-maven -b xdoc:validate ... zkontroluje vytvorene dokumenty xdoc (z javadoc)  
-maven -b xdoc:generate-from-pom ... nacte data z POMu  
+maven -b test:test ... provede všechny testy  
+maven -b test:test-resources ... provede zkopírování závislostí potřebných pro testy  
+maven -b test:ui ... spustí grafický interface pro testy  
+maven -b junit-report:report ... provede konverzi výsledků testů do jednoho souboru junit-report.xml  
+maven -b jcoverage:on ... spustí analýzu pokrytí zdrojového kódu testy  
+maven -b jcoverage:html-report ... zkonvertuje zprávu z jcoverage:on do HTML  
+maven -b jar:jar ... vytvoří archiv ze zkompilovaných souborů
+maven -b jar:snapshot ... provede snapshot archiv - archiv s časovým údajem v názvu  
+maven -b jar:deploy(-snapshot) ... umístí archiv do centrálního úložiště  
+maven -b jar:install(-snapshot) ... umístí archiv do lokálního úložiště  
+maven -b javadoc:generate ... provede vygenerování dokumentace  
+maven -b javadoc:deploy(-snapshot) ... provede nahrání dokumentace do centrálního úložiště  
+maven -b javadoc:install(-snapshot) ... provede nahrání dokumentace do lokálního úložiště  
+maven -b xdoc:init ... vytvoří adresářovou strukturu  
+maven -b xdoc:validate ... zkontroluje vytvořené dokumenty xdoc (z javadoc)  
+maven -b xdoc:generate-from-pom ... načte data z POMu  
 maven -b xdoc:transform ... provede transformace dokumentace  
-maven -b site:generate ... vygeneruje webove stranky projektu  
-maven -b site:run-reports ... provede vybrane testy a zaktualizuje jejich vysledky na webobove strance  
-maven -b site:ftpdeploy ... nahraji se stranky pres ftp  
-maven -b site:sshdeploy ... nahraji se stranky pres ssh  
-maven -b site:fsdeploy ... nahraji se stranky v ramci FS  
-maven -b site:deploy ... provede site:generate + nahrani stranek  
-maven -b dist:build ... vytvori archiv se zdrojovymi kody i s programem + s dokumentaci pomoci maven-javadoc-pluginu  
-maven -b dist:build-bin ... vytvori archiv s progrramem a dalsi s dokumentaci  
-maven -b dist:build-src ... vytvori archiv se zdrojovymi kody  
-maven -b dist:build-setup ... pripravi adresarovou strukturu (danou vlastnosti maven.dist.dir)  
-maven -b dist:prepare-bin-filesystem ... pripravi adresare pro archivy s programy  
-maven -b dist:prepare-src-filesystem ... pripravi adresare pro archivy se zdroji  
-maven -b dist:deploy ... provede prenos archivu na vzdaleny server  
-maven -b dist:deploy-bin ... prenese pouze archiv s binarkou  
-maven -b dist:deploy-snapshot ... prenese pouze archiv s aktualnim obrazem stavu projektu  
-maven -b dist:deploy-src ... prenese pouze archiv se zdroji  
+maven -b site:generate ... vygeneruje webové stránky projektu  
+maven -b site:run-reports ... provede vybrané testy a zaktualizuje jejich výsledky na webových stránkách  
+maven -b site:ftpdeploy ... nahrají se stránky přes FTP  
+maven -b site:sshdeploy ... nahrají se stránky přes SSH  
+maven -b site:fsdeploy ... nahrají se stránky v rámci FS  
+maven -b site:deploy ... provede site:generate + nahrání stránek  
+maven -b dist:build ... vytvoří archiv se zdrojovými kódy i s programem + s dokumentací pomocí maven-javadoc-pluginu  
+maven -b dist:build-bin ... vytvoří archiv s programem a další s dokumentací  
+maven -b dist:build-src ... vytvoří archiv se zdrojovými kódy  
+maven -b dist:build-setup ... připraví adresářovou strukturu (danou vlastností maven.dist.dir)  
+maven -b dist:prepare-bin-filesystem ... připraví adresáře pro archivy s programy  
+maven -b dist:prepare-src-filesystem ... připraví adresáře pro archivy se zdroji  
+maven -b dist:deploy ... provede přenos archivu na vzdálený server  
+maven -b dist:deploy-bin ... přenese pouze archiv s binarkou  
+maven -b dist:deploy-snapshot ... přenese pouze archiv s aktuálním obrazem stavu projektu  
+maven -b dist:deploy-src ... přenese pouze archiv se zdroji  
 
 ## Vlastni cile
 

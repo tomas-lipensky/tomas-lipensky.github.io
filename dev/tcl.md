@@ -75,7 +75,7 @@ array donesearch POLE1 ... ukončí prohledávání indexů pole POLE1 a zruší
 if  boolean  then  body1  else  body2 ... podmínky  
 if ![info exists a] {set a 0} else {incr a} ... podmínka – pokud neexistuje proměnná, definuje ji a přiřadí jí číslo nula. Jinak ji zvětší  
 switch  flags  value  {pat1  body1  pat2  body2  ...} ... podmínka s výběrem  
-switch  -exact  --  $HODNOTA  { 1  { incr(A) } 2	{ incr(A); incr(A) } default  { return A } } ... příklad podmínky s výběrem  
+switch  -exact  --  $HODNOTA  { 1  { incr(A) } 2 { incr(A); incr(A) } default  { return A } } ... příklad podmínky s výběrem  
 
 ## Cykly
 
