@@ -2,50 +2,52 @@
 title: Helm
 ---
 
-## Bloky/Akce
+## Bloky/akce
 
-### komentáře
+### Komentáře
 
-```helm
+```yaml
 {{ */ komentář /* }}
 ```
 
-### define/include
+### Define/include
 
-definice funkce
+Definice funkce
 
-```helm
+```yaml
 {{- define "TL.vypisObraz" -}}
 velikost: .Values.obraz.velikost
 {{- end -}}
 obraz: {{ include "TL.vypisObraz" $ }}
 ```
 
-## {{ if eq .Values.hodnota "ahoj"}}
+```yaml
+{{ if eq .Values.hodnota "ahoj"}}
   # Něco
 {{ else if eq .Values.hodnota "cau" }}
   # Něco
 {{ else }}
   # Jinak
 {{ end }}
+```
 
-### with
+### With
 
-změní rozsah operátoru .; tzn. blok
+Změní rozsah operátoru ., tedy blok.
 
-```helm
+```yaml
 {{ with .Values.doma }}
   vKuchyni: {{.vkuchyni}}
 {{end}}
 ```
 
-tedy v bloku .vkuchyni je jako bez bloku .Values.doma.vkuchyni
+V bloku je `.vkuchyni` dostupné jako `.Values.doma.vkuchyni`.
 
-### range
+### Range
 
-for-each blok
+Blok for-each
 
-```helm
+```yaml
 barvy: |-
     {{- range .Values.barvy }}
     - {{ . | title | quote }}
@@ -54,47 +56,47 @@ barvy: |-
 
 ## Operátory
 
-`velikost: ![ required "Je potřeba zadat velikost" .Values]( required "Je potřeba zadat velikost" .Values.velikost )` ... validace, zda proměnná je nadefinovaná
+`velikost: ![ required "Je potřeba zadat velikost" .Values]( required "Je potřeba zadat velikost" .Values.velikost )` ... validace, zda je proměnná definovaná
 
-```helm
+```yaml
 {{- if not (has .Values.lidi "Tom") }}
 {{- fail "proměnná lidi musí obsahovat Toma" }}
 {{- end }}
 ```
 
- ... vyskočení z běhu se zprávou, určená např. k validaci proměnných  
+ ... ukončení běhu se zprávou, určené např. k validaci proměnných  
 
-### proměnné
+### Proměnné
 
-$promenna := "aaa" ... nastavení proměnné  
-.Value.aaa.bbb ... reference na proměnnou z values aaa.bbb  
-index "aaa" "bbb.ccc" ... reference na proměnnou, když obsahuje "divné" znaky, jako tečky, pomlčky atd.  
+`$promenna := "aaa"` ... nastavení proměnné  
+`.Value.aaa.bbb` ... odkaz na proměnnou z values aaa.bbb  
+`index "aaa" "bbb.ccc"` ... odkaz na proměnnou, pokud obsahuje „divné“ znaky, jako jsou tečky, pomlčky atd.  
 
-### seznamy - list
+### Seznamy - list
 
-splitList "/" $.Values.image.name ... rozseká řetězec na seznam, oddělovač "/"  
-last ... vrátí poslední prvek pole/seznamu  
-first ... vrátí první prvek pole/seznamu  
-list $ .  
+`splitList "/" $.Values.image.name` ... rozseká řetězec na seznam, oddělovač "/"  
+`last` ... vrátí poslední prvek pole/seznamu  
+`first` ... vrátí první prvek pole/seznamu  
+`list $ .`  
 
-### logické
+### Logické operátory
 
-contains "rn" "Brno" ... true, když řetězec obsahuje podřetězec rn  
-hasPrefix "Brn" .Value.mesto ... true, když řetězec obsahuje prefix Brn  
-hasSuffix "no" "Brno" ... true, když řetězec obsahuje koncovku no  
-and () () ... logický a operátor  
-or () () ... logické nebo  
-not () ... negace  
+`contains "rn" "Brno"` ... true, když řetězec obsahuje podřetězec rn  
+`hasPrefix "Brn" .Value.mesto` ... true, když řetězec obsahuje prefix Brn  
+`hasSuffix "no" "Brno"` ... true, když řetězec obsahuje koncovku no  
+`and () ()` ... logický a operátor  
+`or () ()` ... logické nebo  
+`not ()` ... negace  
 
-### řetězce
+### Řetězce
 
-cat "ahoj" "muj" "kamaráde" ... spojí texty do jednoho řetězce, tedy "ahoj muj kamarade"  
-indent 2 ... udělá odsazení text 2 mezerama  
+`cat "ahoj" "muj" "kamaráde"` ... spojí texty do jednoho řetězce, tedy „ahoj můj kamaráde“  
+`indent 2` ... udělá odsazení textu dvěma mezerami  
 nindent 4 ... udělá nový řádek a odsazení 4 mezery  
-randAlphaNum uses 0-9a-zA-Z
-randAlpha uses a-zA-Z
-randNumeric uses 0-9
-randAscii uses all printable ASCII characters
-replace " " "-" ... nahradí řetězec řetězcem, např "jsi nej kamarád" přepíše na "jsi-nej-kamarad"  
-quote ... vloží text do dvojitých uvozovek  
-squote ... vloží text do jednoduchých uvozovek
+`randAlphaNum` používá znaky 0-9, a-z a A-Z  
+`randAlpha` používá znaky a-z a A-Z  
+`randNumeric` používá znaky 0-9  
+`randAscii` používá všechny tisknutelné znaky ASCII  
+`replace " " "-"` ... nahradí řetězec řetězcem, např. „jsi nej kamarád“ přepíše na „jsi-nej-kamarad“  
+`quote` ... vloží text do dvojitých uvozovek  
+`squote` ... vloží text do jednoduchých uvozovek

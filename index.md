@@ -8,7 +8,7 @@ Na stránkách se nachází především stručný průřez mými znalostmi a zk
 
 ## Sítě a operační systémy
 
-[OS](os/index): [AIX](os/aix), [Linux](os/linux), [bsd](os/bsd), [hpux](os/hpux), [Solaris/SunOS](os/sunos), [Unix obecně](os/unix), [MacOS](os/macos), [Windows](os/Windows)/[PowerShell](os/win-ps)  
+[OS](os/index): [AIX](os/aix), [Linux](os/linux), [bsd](os/bsd), [hpux](os/hpux), [Solaris/SunOS](os/sunos), [Unix obecně](os/unix), [MacOS](os/macos), [Windows](os/windows)/[PowerShell](os/win-ps)  
 [Sítě](net/networking): [DNS](net/dns), [Cisco](net/Cisco), [OpenWRT](net/OpenWRT), [F5 Big-IP – WAF](net/f5), [mitmproxy](net/mitmproxy), pfSense – open-source bezpečnostní řešení  
 Operační systémy pro telefony: [Android](os/android)  
 
@@ -21,10 +21,10 @@ Operační systémy pro telefony: [Android](os/android)
 [Automatizace](automatizace/index):  
 Veřejné cloudy: [Azure](automatizace/azure), [IBM Cloud](automatizace/ibmcloud), [AWS](automatizace/aws), [Google Cloud](automatizace/google)  
 Abstrakce a správa virtualizace a cloudu: [Terraform](automatizace/terraform), [IBM Cloud Orchestrator](automatizace/ico), [OpenStack](automatizace/openstack), [Vagrant](automatizace/vagrant), OpenShift nad Kubernetes  
-Správa konfigurace (configuration management): [Ansible](automatizace/Ansible), [Chef](automatizace/chef), [DSC](automatizace/dsc), Puppet, SaltStack, CFEngine  
+Správa konfigurace (configuration management): [Ansible](automatizace/ansible), [Chef](automatizace/chef), [DSC](automatizace/dsc), Puppet, SaltStack, CFEngine  
 Orchestrace kontejnerů: [kubernetes](automatizace/kubernetes), [helm](automatizace/helm) pro Kubernetes, Docker Swarm, OpenShift, Apache Mesos, EKS, AKS, ...  
-Privátní cloudy: [IBM Cloud Manager](automatizace/ICM), [IBM Cloud Private](automatizace/icp)  
-[CI/CD](automatizace/cicd): [Jenkins](automatizace/jenkins), [Octopus](automatizace/octopus), [UrbanCode](automatizace/urbancode), [VSTS](automatizace/vsts), [Liquibase](automatizace/liquibase), Travis, Bamboo, Teamcity, [Github actions](automatizace/github), Gitlab, [Argo CD](automatizace/argocd)  
+Privátní cloudy: [IBM Cloud Manager](automatizace/icm), [IBM Cloud Private](automatizace/icp)  
+CI/CD: [Jenkins](automatizace/jenkins), [Octopus](automatizace/octopus), [UrbanCode](automatizace/urbancode), [VSTS](automatizace/vsts), [Liquibase](automatizace/liquibase), Travis, Bamboo, Teamcity, [Github actions](automatizace/github), Gitlab, [Argo CD](automatizace/argocd)  
 Artefaktové repozitáře: [nuget](automatizace/nuget)
 
 ## Databáze
@@ -34,10 +34,10 @@ Nerelační: [CouchDB](db/couchdb), [Berkeley DB](db/bdb), [MongoDB](db/mongodb)
 
 ## Webové technologie
 
-Webové servery a aplikační servery: [Apache/IHS](www/apache), [WebSphere Application Server](www/was), [JBoss](www/JBoss), [Tomcat](www/Tomcat), [IIS](www/iis), [nginx](www/nginx)  
+Webové servery a aplikační servery: [Apache/IHS](www/apache), [WebSphere Application Server](www/was), [JBoss](www/jboss), [Tomcat](www/tomcat), [IIS](www/iis), [nginx](www/nginx)  
 Webové testování: [Pingdom](https://tools.pingdom.com/), [site24x7](https://www.site24x7.com/web-page-analyzer.html) – nástroje pro testování doby načítání, Selenide – UI testy, JMeter – výkonnostní testy, Selenium, Sauce Labs, Cucumber, Mocha (Node.js), TestEngine, MSTest, Appium Xcode  
 Mocking - HTTP server s pravidly pro odpovědi a testování (např. statické odpovědi, přeposílání): WireMock  
-Messaging: [MQ](www/MQ), RabbitMQ, [Kafka](sw/Kafka)  
+Messaging: [MQ](www/mq), RabbitMQ, [Kafka](sw/Kafka)  
 E-commerce: [Fredhopper Application Server](www/fas)  
 [API](sw/api): GraphQL, [webhook.site](https://webhook.site) - testování webhooků  
 Content management: [Sitecore](www/Sitecore)  

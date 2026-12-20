@@ -2,7 +2,7 @@
 title: Azure
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [docs.microsoft.com/en-us/learn/](https://docs.microsoft.com/en-us/learn/)  
 [docs.microsoft.com/en-us/azure/](https://docs.microsoft.com/en-us/azure/)  
@@ -10,26 +10,26 @@ title: Azure
 [azure.microsoft.com/en-us/solutions/architecture/](https://azure.microsoft.com/en-us/solutions/architecture/)  
 [azureinteractives.azurewebsites.net/Azure101Cards](http://azureinteractives.azurewebsites.net/Azure101Cards/default.html?wt.mc_id=AID625426_QSG_SCL_242981)  
 [Migrace VM z ASM do ARM](https://blogs.technet.microsoft.com/diegoviso/2015/12/10/migrating-azure-virtual-machines-from-asm-to-arm/)  
-[Vice info k priprave](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/migration-classic-resource-manager-overview)  
+[Více informací k přípravě](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/migration-classic-resource-manager-overview)  
 [azureinteractives.azurewebsites.net/CloudDesignPatterns/default.html](https://azureinteractives.azurewebsites.net/CloudDesignPatterns/default.html)  
-[MS Channel 9](https://channel9.msdn.com/) ... portal videi or vyvojaru z Microsoftu  
+[MS Channel 9](https://channel9.msdn.com/) ... portál videí pro vývojáře z Microsoftu  
 [Microsoft Virtual Academy](https://mva.microsoft.com/)  
-[Cenova kalkulacka mezi datacentry](https://azureprice.net/?region=southindia)  
-[Omezeni a limitace](https://docs.microsoft.com/cs-cz/azure/azure-subscription-service-limits) predplatnych v ARM Azure  
-[CCO Dashboard](https://github.com/Azure/ccodashboard) ... Power BI dashboard s prehledem zdroju v predplatnych  
-[https://feedback.azure.com/](https://feedback.azure.com/) ... User voice - misto na zadavani novych napadu k Azure a k hlasovani o nich  
-[https://play.google.com/store/apps/details?id=com.microsoft.azure](https://play.google.com/store/apps/details?id=com.microsoft.azure) ... Androidi aplikace na sledovani udalosti z Azure  
-[https://status.azure.com/en-us/status/history/](https://status.azure.com/en-us/status/history/) ... historie stavu, problemu a vypadku Azure  
-[https://www.azurenotes.tech/](https://www.azurenotes.tech/) ... Novinky v Azure  
-[https://azurecharts.com/](https://azurecharts.com/) ... Azure Heat Map - analyza nejcasteji se menicich funkci Azure  
+[Cenová kalkulačka mezi datacentry](https://azureprice.net/?region=southindia)  
+[Omezení a limity](https://docs.microsoft.com/cs-cz/azure/azure-subscription-service-limits) předplatných v ARM Azure  
+[CCO Dashboard](https://github.com/Azure/ccodashboard) ... Power BI dashboard s přehledem zdrojů v předplatných  
+[https://feedback.azure.com/](https://feedback.azure.com/) ... UserVoice - místo pro zadávání nových nápadů k Azure a hlasování o nich  
+[https://play.google.com/store/apps/details?id=com.microsoft.azure](https://play.google.com/store/apps/details?id=com.microsoft.azure) ... Androidí aplikace pro sledování událostí z Azure  
+[https://status.azure.com/en-us/status/history/](https://status.azure.com/en-us/status/history/) ... historie stavů, problémů a výpadků Azure  
+[https://www.azurenotes.tech/](https://www.azurenotes.tech/) ... novinky v Azure  
+[https://azurecharts.com/](https://azurecharts.com/) ... Azure Heat Map - analýza nejčastěji se měnících funkcí Azure  
 
-[https://github.com/Azure-Samples/aci-helloworld](https://github.com/Azure-Samples/aci-helloworld) ... php hello world aplikace do App Service, repozitar obsahuje mnoho demonstracnich kodu  
-[https://github.com/MicrosoftLearning](https://github.com/MicrosoftLearning) ... Microsoft learning cviceni  
-[https://github.com/godeploy/](https://github.com/godeploy/) ... Cviceni pro godeploy  
+[https://github.com/Azure-Samples/aci-helloworld](https://github.com/Azure-Samples/aci-helloworld) ... PHP aplikace Hello World pro App Service, repozitář obsahuje mnoho demonstračních kódů  
+[https://github.com/MicrosoftLearning](https://github.com/MicrosoftLearning) ... cvičení Microsoft Learning  
+[https://github.com/godeploy/](https://github.com/godeploy/) ... cvičení pro GoDeploy  
 
-## Dodatecne nastroje
+## Dodatečné nástroje
 
-[azcopy](https://azure.microsoft.com/cs-cz/blog/azcopy-5-1-release/) ... nastroj na kopirovani do/z Azure Blob, File, Table  
+[azcopy](https://azure.microsoft.com/cs-cz/blog/azcopy-5-1-release/) ... nástroj pro kopírování do/z Azure Blob, File a Table  
 
 ## Interni odkazy
 
@@ -40,100 +40,100 @@ title: Azure
 [azure-runbook](azure-runbook)  
 [azure-arm](azure-arm)  
 
-### Komponenty, agenti
+### Komponenty a agenti
 
 [azure agenti](azure-agent)
 
-## Webove nastroje
+## Webové nástroje
 
 [portal.azure.com](https://portal.azure.com)  
-[https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FGoDeploy%2FAZ300%2Fmaster%2Fxg-azure-master%2FmainTemplate.json](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FGoDeploy%2FAZ300%2Fmaster%2Fxg-azure-master%2FmainTemplate.json) ... spusteni ARM template (sablony) z portalu  
+[https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FGoDeploy%2FAZ300%2Fmaster%2Fxg-azure-master%2FmainTemplate.json](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FGoDeploy%2FAZ300%2Fmaster%2Fxg-azure-master%2FmainTemplate.json) ... spuštění šablony ARM z portálu  
 [resources.azure.com](https://resources.azure.com/)  
 [ARM Vizualizer for Azure Templates](http://armviz.io/designer)  
-http://169.254.169.254/metadata/instance?api-version=2019-08-01 ... URL aktivni z managovaneho VM na zjisteni metadat o sobe samem  
+http://169.254.169.254/metadata/instance?api-version=2019-08-01 ... aktivní URL z virtuálního počítače pro zjištění metadat o sobě  
 
-## Nastroje na lokalni pocitac
+## Nástroje na lokální počítač
 
-[SSMS](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) … SQL Server Management Studio - graficke prochazeni MSSQL a Azure database  
-Microsoft Azure Storage Explorer … graficke prochazeni Account storage, tabulek, souboru atd
-[Portal](https://preview.portal.azure.com/app/Download) ... lokalni aplikace s Azure Portalem  
+[SSMS](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017) … SQL Server Management Studio - grafické procházení MSSQL a Azure Database  
+Microsoft Azure Storage Explorer … grafické procházení úložiště účtu, tabulek, souborů atd.
+[Portal](https://preview.portal.azure.com/app/Download) ... lokální aplikace s Azure Portalem  
 
-## Funkcionalita
+## Funkce
 
-[PIM](https://docs.microsoft.com/en-us/azure/active-directory/privileged-identity-management/pim-configure) - docasne prideleni vyssich prav uzivateli  
-[Update management](https://docs.microsoft.com/cs-cz/azure/automation/pre-post-scripts) vcetne pre/post sckriptu na updatovani WIndows/Linux OS  
+[PIM](https://docs.microsoft.com/en-us/azure/active-directory/privileged-identity-management/pim-configure) - dočasné přidělení vyšších práv uživateli  
+[Update management](https://docs.microsoft.com/cs-cz/azure/automation/pre-post-scripts) včetně pre/post skriptu pro aktualizaci Windows/Linux OS  
 
 ## PowerShell Az
 
-[Install-Module Az](https://azure.microsoft.com/en-us/blog/azure-powershell-cross-platform-az-module-replacing-azurerm/) ... Instalace Az modulu (Win, Lin, ...) jede na vsech platformach  
-Login-AzAccount ... pripojeni na Azure  
-Get-AzSubscription ... seznam predplatnych  
-Get-AzSubscription … seznam predplatnych  
-Set-AzContext $(Get-AzSubscription -SubscriptionName AAA) … vyber predplatneho  
-`Enable-AzAlias [-Module <string>] [-Scope Process | CurrentUser | LocalMachine]` ... nastaveni kompatibility Az a Az pomoci aliasu  
-Disable-AzAlias [-Module <string[]>] [-Scope Process | CurrentUser | LocalMachine] ... vypnuti aliasu  
+[Install-Module Az](https://azure.microsoft.com/en-us/blog/azure-powershell-cross-platform-az-module-replacing-azurerm/) ... instalace modulu Az (Win, Linux, ...) funguje na všech platformách  
+Login-AzAccount ... připojení k Azure  
+Get-AzSubscription ... seznam předplatných  
+Get-AzSubscription … seznam předplatných  
+Set-AzContext $(Get-AzSubscription -SubscriptionName AAA) … výběr předplatného  
+`Enable-AzAlias [-Module <string>] [-Scope Process | CurrentUser | LocalMachine]` ... nastavení kompatibility mezi Az a AzureRM pomocí aliasu  
+Disable-AzAlias [-Module <string[]>] [-Scope Process | CurrentUser | LocalMachine] ... vypnutí aliasu  
 
 ## PowerShell AzureRm
 
-`Login-AzureRmAccount` ... pripojeni na Azure  
+`Login-AzureRmAccount` ... připojení k Azure  
 `Add-AzureRmAccount`  
-`Get-AzureRmSubscription` ... seznam predplatnych  
-`Set-AzureRmContext $(Get-AzureRmSubscription -SubscriptionName AAA)` ... vyber predplatneho  
-`Select-AzureRmSubscription -SubscriptionId "yoursubscriptionid"` ... vyber subsciption  
+`Get-AzureRmSubscription` ... seznam předplatných  
+`Set-AzureRmContext $(Get-AzureRmSubscription -SubscriptionName AAA)` ... výběr předplatného  
+`Select-AzureRmSubscription -SubscriptionId "yoursubscriptionid"` ... výběr předplatného  
 
-## Resources a Resource groups (zdroje a skupiny/mnoziny zdroju)
+## Resources a Resource groups (zdroje a skupiny/množiny zdrojů)
 
-`Get-AzResourceGroup` ... seznam vsech Resource group  
-Get-AzResourceGroup | Export-AzResourceGroup -IncludeParameterDefaultValue ... ulozi Resource groupy jako JSON template  
+`Get-AzResourceGroup` ... seznam všech skupin prostředků  
+Get-AzResourceGroup | Export-AzResourceGroup -IncludeParameterDefaultValue ... uloží skupiny prostředků jako šablonu JSON  
 Get-AzResource -ResourceGroupName ExampleGroup -ResourceType Microsoft.ClassicCompute/virtualMachines ...  
 
-## Virtualni stroje - Virtual Machine
+## Virtuální stroje - Virtual Machine
 
 Get-AzVm -ResourceGroupName RGtlipensky -name VMtlipensky ... informace o VM  
-Get-AzVMDiagnosticsExtension -ResourceGroupName RGtlipensky -vmname VMtlipensky ... ukaze diagnosticke rozsireni ([skript na aktivaci rozsirenych metrik](https://github.com/Cloudyn/azure-enable-diagnostics))  
-Get-AzPublicIpAddress -Name $publicIpName -ResourceGroupName $rgName … seznam verejnych adres  
-[Invoke-AzVMRunCommand](https://docs.microsoft.com/en-us/powershell/module/az.compute/invoke-azvmruncommand?view=azps-1.4.0) -ResourceGroupName RG -VMName VM -CommandId 'RunPowerShellScript' -ScriptPath 'C:\a.ps1' ... spusti skript na serveru (z Azure agenta)  
-`Set-AzVMCustomScriptExtension -ResourceGroupName az104-08-rg01 -VMName az104-08-vm0 -Location EastUS -ExtensionName "IIS" -FileURI 'https://raw.githubusercontent.com/godeploy/AZ104/master/Module08/az104-08-install_IIS.ps1' -Run 'az104-08-install_IIS.ps1'` ... prida custom script rozsireni a provede jim dany skrip  
+Get-AzVMDiagnosticsExtension -ResourceGroupName RGtlipensky -vmname VMtlipensky ... ukáže diagnostické rozšíření ([skript na aktivaci rozšířených metrik](https://github.com/Cloudyn/azure-enable-diagnostics))  
+Get-AzPublicIpAddress -Name $publicIpName -ResourceGroupName $rgName … seznam veřejných adres  
+[Invoke-AzVMRunCommand](https://docs.microsoft.com/en-us/powershell/module/az.compute/invoke-azvmruncommand?view=azps-1.4.0) -ResourceGroupName RG -VMName VM -CommandId 'RunPowerShellScript' -ScriptPath 'C:\a.ps1' ... spustí skript na serveru (z agenta Azure)  
+`Set-AzVMCustomScriptExtension -ResourceGroupName az104-08-rg01 -VMName az104-08-vm0 -Location EastUS -ExtensionName "IIS" -FileURI 'https://raw.githubusercontent.com/godeploy/AZ104/master/Module08/az104-08-install_IIS.ps1' -Run 'az104-08-install_IIS.ps1'` ... přidá rozšíření Custom Script a provede jím daný skript  
 
 ## Audit - Activity log
 
-Get-AzLog -StartTime 2018-10-10T10:30 | where-object { $_.HttpRequest.Method -eq "DELETE" } | select-object Caller,EventTimestamp,Authorization ... vypis DELETE akci  
-Get-AzLog -StartTime (Get-Date).AddDays(-7) | Where-Object {$_.Authorization.Action -like 'Microsoft.sql/servers/*'} ... vypis za posledni tyden na MSSQL serverech  
+Get-AzLog -StartTime 2018-10-10T10:30 | where-object { $_.HttpRequest.Method -eq "DELETE" } | select-object Caller,EventTimestamp,Authorization ... výpis akcí DELETE  
+Get-AzLog -StartTime (Get-Date).AddDays(-7) | Where-Object {$_.Authorization.Action -like 'Microsoft.sql/servers/*'} ... výpis za poslední týden na serverech MSSQL  
 
-## Databaze
+## Databáze
 
-Find-AzResource -ResourceType 'Microsoft.Sql/servers' ... seznam databazi  
-(Find-AzResource).ResourceType | Sort-Object -Unique ... seznam vsech objektu v predplatnem  
+Find-AzResource -ResourceType 'Microsoft.Sql/servers' ... seznam databází  
+(Find-AzResource).ResourceType | Sort-Object -Unique ... seznam všech objektů v předplatném  
 
-## Automations
+## Automatizace
 
-[Find-WhoAmI.ps1](https://github.com/azureautomation/runbooks/blob/master/Utility/ARM/Find-WhoAmI) ... zjisti jaky automatizacni account spustil Runbook a ktery runbook
+[Find-WhoAmI.ps1](https://github.com/azureautomation/runbooks/blob/master/Utility/ARM/Find-WhoAmI) ... zjistí, který automatizační účet spustil runbook a který runbook
 
-Automatizace Azure prostredku, casovani. Vytvoreni noveho spojeni s jinym uctem popisuje [blog](https://blogs.endjin.com/2015/02/generating-and-using-a-certificate-to-authorise-azure-automation/).
+Automatizace prostředků Azure a plánování. Vytvoření nového spojení s jiným účtem popisuje [blog](https://blogs.endjin.com/2015/02/generating-and-using-a-certificate-to-authorise-azure-automation/).
 
-Get-AzAutomationAccount ... seznam automatizacnich uctu  
-[Get-AzureRmAutomationConnection](https://docs.microsoft.com/cs-cz/azure/automation/automation-connections) ...  seznam Automatizacnich spojeni (na jiny ucet v predplatnem)  
-[Get-AzureRmAutomationCertificate](https://docs.microsoft.com/cs-cz/azure/automation/automation-certificates) ... seznam Automatizacnich certifikatu  
-[Get-AzureAutomationCredential](https://docs.microsoft.com/cs-cz/azure/automation/automation-credentials)\\ ... Manazovane kredence automatizacniho uctu  
-[Get-AzureRmAutomationVariable](https://docs.microsoft.com/cs-cz/azure/automation/automation-variables) ... seznam promennych automatizacniho uctu  
-Get-AzAutomationRunbook RG AutomationAccount ... seznam runbooku  
-Get-AzAutomationSchedule RG AutomationAccount ... seznam naplanovanych uloh  
-Get-AzAutomationJob RG AutomationAccount -StartTime ( (Get-Date).AddHours(-1)) ... ukoly za posledni hodinu  
-[New-AzureRmAutomationCertificate](https://docs.microsoft.com/en-us/azure/automation/automation-certificates) ... Vytvoreni noveho certifikatu  
-`Connect-AzAccount -ServicePrincipal -ApplicationId  "http://my-app" -Credential $pscredential -TenantId $tenantid` ... pripoji se jako Service Principal  
-[Register-AzAutomationScheduledRunbook](https://docs.microsoft.com/en-us/powershell/module/az.automation/register-azautomationscheduledrunbook?view=azps-1.2.0) -ResourceGroupName RG -AutomationAccountName AutomAccount -RunbookName cisteni_db   -ScheduleName kazdou_hodinu ... Nastaveni schedule (casovani) pro runbook v automatizacnim uctu  
-Unregister-AzAutomationScheduledRunbook -ResourceGroupName RG -AutomationAccountName AutomAccount -JobScheduleId 123143 ... zruseni casovani pro runbook  
-Get-AzAutomationScheduledRunbook -ResourceGroupName RG -AutomationAccountName AutomAccount ... seznam casovani runbooku ([Vice o schedulingu](https://docs.microsoft.com/en-us/azure/automation/automation-schedules))  
-Get-AzAutomationJob ... seznam jobu (provedeni runbooku)  
+Get-AzAutomationAccount ... seznam automatizačních účtů  
+[Get-AzureRmAutomationConnection](https://docs.microsoft.com/cs-cz/azure/automation/automation-connections) ... seznam automatizačních spojení (na jiný účet v předplatném)  
+[Get-AzureRmAutomationCertificate](https://docs.microsoft.com/cs-cz/azure/automation/automation-certificates) ... seznam automatizačních certifikátů  
+[Get-AzureAutomationCredential](https://docs.microsoft.com/cs-cz/azure/automation/automation-credentials)\\ ... spravované přihlašovací údaje automatizačního účtu  
+[Get-AzureRmAutomationVariable](https://docs.microsoft.com/cs-cz/azure/automation/automation-variables) ... seznam proměnných automatizačního účtu  
+Get-AzAutomationRunbook RG AutomationAccount ... seznam runbooků  
+Get-AzAutomationSchedule RG AutomationAccount ... seznam naplánovaných úloh  
+Get-AzAutomationJob RG AutomationAccount -StartTime ( (Get-Date).AddHours(-1)) ... úlohy za poslední hodinu  
+[New-AzureRmAutomationCertificate](https://docs.microsoft.com/en-us/azure/automation/automation-certificates) ... vytvoření nového certifikátu  
+`Connect-AzAccount -ServicePrincipal -ApplicationId  "http://my-app" -Credential $pscredential -TenantId $tenantid` ... připojí se jako Service Principal  
+[Register-AzAutomationScheduledRunbook](https://docs.microsoft.com/en-us/powershell/module/az.automation/register-az-automationscheduledrunbook?view=azps-1.2.0) -ResourceGroupName RG -AutomationAccountName AutomAccount -RunbookName cisteni_db   -ScheduleName kazdou_hodinu ... nastavení plánu pro runbook v automatizačním účtu  
+Unregister-AzAutomationScheduledRunbook -ResourceGroupName RG -AutomationAccountName AutomAccount -JobScheduleId 123143 ... zrušení plánování runbooku  
+Get-AzAutomationScheduledRunbook -ResourceGroupName RG -AutomationAccountName AutomAccount ... seznam plánů runbooků ([Více o plánování](https://docs.microsoft.com/en-us/azure/automation/automation-schedules))  
+Get-AzAutomationJob ... seznam úloh (provedení runbooku)  
 
-## Certifikaty
+## Certifikáty
 
-### Vygenerovani korenoveho certifikatu
+### Vygenerování kořenového certifikátu
 
 New-SelfSignedCertificate -Type Custom -KeySpec Signature -Subject "CN=P2SRootCert" -KeyExportPolicy Exportable `
 1.HashAlgorithm sha256 -KeyLength 2048 -CertStoreLocation "Cert:\CurrentUser\My" -KeyUsageProperty Sign -KeyUsage CertSign
 
-#### Vygenerovani klientskeho certifikatu
+#### Vygenerování klientského certifikátu
 
 New-SelfSignedCertificate -Type Custom -DnsName P2SChildCert -KeySpec Signature `
 1.Subject "CN=P2SChildCert" -KeyExportPolicy Exportable -HashAlgorithm sha256 -KeyLength 2048 `
@@ -142,118 +142,118 @@ New-SelfSignedCertificate -Type Custom -DnsName P2SChildCert -KeySpec Signature 
 
 ## Role
 
-Get-AzRoleDefinition | FT Name, Description ... seznam [roli](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/directory-assign-admin-roles)  
-Get-AzRoleAssignment -ResourceGroupName pharma1 ... seznam prirazeni roli v resource grupe  pharma1  
-`Get-AzRoleAssignment -SignInName tomas@example.com` ... seznam prirazenych roli pro cloveka  
-Get-AzRoleAssignment | where {$_.RoleDefinitionName -eq "User Access Administrator" -and $_.Scope -eq "/"} ... vypis globalnich roli  
-[New-AzRoleAssignment](https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-powershell) -SignInName tomas@a.b -RoleDefinitionName "Reader" -ResourceGroupName RG … priradi parvo Reader uzivateli na resource grupu RG  
-`Remove-AzRoleAssignment -SignInName tomas@aaa.bbb` -RoleDefinitionName "User Access Administrator" -Scope "/" ... odebrani globalni role  
-$scope = (Get-AzRoleAssignment -RoleDefinitionName 'Support Request Contributor (Custom)').Scope .... najde role Supprot Request Contributor  
-Remove-AzRoleAssignment -ObjectId '[object_ID]' -RoleDefinitionName 'Support Request Contributor (Custom)' -Scope $scope ... odstrani role  
+Get-AzRoleDefinition | FT Name, Description ... seznam [rolí](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/directory-assign-admin-roles)  
+Get-AzRoleAssignment -ResourceGroupName pharma1 ... seznam přiřazení rolí ve skupině prostředků pharma1  
+`Get-AzRoleAssignment -SignInName tomas@example.com` ... seznam přiřazených rolí pro uživatele  
+Get-AzRoleAssignment | where {$_.RoleDefinitionName -eq "User Access Administrator" -and $_.Scope -eq "/"} ... výpis globálních rolí  
+[New-AzRoleAssignment](https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-powershell) -SignInName tomas@a.b -RoleDefinitionName "Reader" -ResourceGroupName RG … přiřadí roli Reader uživateli ve skupině prostředků RG  
+`Remove-AzRoleAssignment -SignInName tomas@aaa.bbb` -RoleDefinitionName "User Access Administrator" -Scope "/" ... odebrání globální role  
+$scope = (Get-AzRoleAssignment -RoleDefinitionName 'Support Request Contributor (Custom)').Scope .... najde roli Support Request Contributor  
+Remove-AzRoleAssignment -ObjectId '[object_ID]' -RoleDefinitionName 'Support Request Contributor (Custom)' -Scope $scope ... odstraní roli  
 Remove-AzRoleDefinition -Name 'Support Request Contributor (Custom)' -Force  
 
 ## Azure Active Directory
 
-Get-AzADApplication ... seznam AAD aplikace  
-Get-AzADServicePrincipal -SearchString "aad"... seznam AAD Service Principal s podretezcem aad ve jmene  
-Get-AzureADServicePrincipal -All $true ... seznam vsech SP  
-Get-AzADGroup -SearchString admins ... seznam skupin s podretezcem "admins"  
-Get-AzADUser -SearchString Tomas ... seznam uzivatelu s podretezcem Tomas ve jmene nebo ID  
-Get-AzADGroupMember -GroupObjectId 792dac6f-12bc-4f40-a9e0-ea58e795d0324 ... seznam clenu skupiny  
-New-AzRoleAssignment -ObjectId 7777 -RoleDefinitionName "Reader" -Scope /subscriptions/00000 ... prida aplikaci ID 7777 nebo skupine ID 7777 roli Reader v subscription 0000  
-`New-AzRoleAssignment -SignInName tomas@example.com -RoleDefinitionName "Virtual Machine Contributor" -ResourceGroupName pharma1 -ResourceName TomasVM` ... prida prava uzivateli  
+Get-AzADApplication ... seznam aplikací AAD  
+Get-AzADServicePrincipal -SearchString "aad"... seznam Service Principal AAD s podřetězcem aad ve jménu  
+Get-AzureADServicePrincipal -All $true ... seznam všech SP  
+Get-AzADGroup -SearchString admins ... seznam skupin s podřetězcem „admins“  
+Get-AzADUser -SearchString Tomas ... seznam uživatelů s podřetězcem Tomas ve jménu nebo ID  
+Get-AzADGroupMember -GroupObjectId 792dac6f-12bc-4f40-a9e0-ea58e795d0324 ... seznam členů skupiny  
+New-AzRoleAssignment -ObjectId 7777 -RoleDefinitionName "Reader" -Scope /subscriptions/00000 ... přidá aplikaci nebo skupině s ID 7777 roli Reader v předplatném 0000  
+`New-AzRoleAssignment -SignInName tomas@example.com -RoleDefinitionName "Virtual Machine Contributor" -ResourceGroupName pharma1 -ResourceName TomasVM` ... přidá uživateli práva  
 `Remove-AzRoleAssignment -SignInName tomas@example.com` -RoleDefinitionName "Virtual Machine Contributor" -ResourceGroupName pharma1 ... odebere roli  
 
-### Nastaveni nove aplikace a uctu Service Principal
+### Nastavení nové aplikace a účtu Service Principal
 
-Add-Type -Assembly System.Web … Iniciuje modul na generovani hesla  
-$password = [System.Web.Security.Membership]::GeneratePassword(16,3) ## vyganeruje heslo  
-$securePassword = ConvertTo-SecureString -Force -AsPlainText -String $password … vytvori zakodovany retezec  
-`$ap = new-AzADApplication -DisplayName "AAD:perf-monitoring-stgasia" -IdentifierUris "http://localhost/AADperf-minitoring-stgasia" -Password $securePassword` ## vytvori novou aplikaci  
-$sp=[New-AzADServicePrincipal](https://docs.microsoft.com/en-us/powershell/azure/create-azure-service-principal-azureps?view=Azps-6.11.0) -ApplicationId $ap.ApplicationId -Password $securePassword ## vytvori noveho Service Principal (SP)  
-New-AzRoleAssignment -ObjectId $sp.Id -RoleDefinitionName "Reader" -ResourceGroupName RG ## Priradi roli na resource grupu pro SP  
-$s = Get-AzSubscription -SubscriptionId a-b-c-d ## ziska tenantID z predplatneho  
-$mycreds = New-Object System.Management.Automation.PSCredential ($ap.ApplicationId, $securePassword) ## vytvori promennou s kredencemi  
-Connect-AzAccount -ServicePrincipal -Credential $mycreds -TenantId $s.TenantI  ## pripoji se jako service principal  
+Add-Type -Assembly System.Web … iniciuje modul pro generování hesla  
+$password = [System.Web.Security.Membership]::GeneratePassword(16,3) ## vygeneruje heslo  
+$securePassword = ConvertTo-SecureString -Force -AsPlainText -String $password … vytvoří zašifrovaný řetězec  
+`$ap = new-AzADApplication -DisplayName "AAD:perf-monitoring-stgasia" -IdentifierUris "http://localhost/AADperf-minitoring-stgasia" -Password $securePassword` ## vytvoří novou aplikaci  
+$sp=[New-AzADServicePrincipal](https://docs.microsoft.com/en-us/powershell/azure/create-azure-service-principal-azureps?view=Azps-6.11.0) -ApplicationId $ap.ApplicationId -Password $securePassword ## vytvoří nový Service Principal (SP)  
+New-AzRoleAssignment -ObjectId $sp.Id -RoleDefinitionName "Reader" -ResourceGroupName RG ## přiřadí roli skupině prostředků pro SP  
+$s = Get-AzSubscription -SubscriptionId a-b-c-d ## získá tenant ID z předplatného  
+$mycreds = New-Object System.Management.Automation.PSCredential ($ap.ApplicationId, $securePassword) ## vytvoří proměnnou s přihlašovacími údaji  
+Connect-AzAccount -ServicePrincipal -Credential $mycreds -TenantId $s.TenantI  ## připojí se jako Service Principal  
 
-#### Nastaveni nove role a prav
+#### Nastavení nové role a práv
 
-[Nastaveni nove role](https://docs.microsoft.com/en-us/azure/role-based-access-control/custom-roles-powershell)
+[Nastavení nové role](https://docs.microsoft.com/en-us/azure/role-based-access-control/custom-roles-powershell)
   $role = Get-AzRoleDefinition "Virtual Machine Operator"
 $role.Actions.Add("Microsoft.Insights/diagnosticSettings/*")
   Set-AzRoleDefinition -Role $role
-$svcprincipal.AppRoles | FT ID, DisplayName ... ukaze aplikacni prava  
-$svcprincipal.Oauth2Permissions | FT ID, UserConsentDisplayName ... ukaze delegovana prava  
-$reqGraph = New-Object -TypeName "Microsoft.Open.AzureAD.Model.RequiredResourceAccess" ... Objekt reprezentujici pristup k Microsoft Graph  
-[pekny clanek o nastaveni prav](http://blog.octavie.nl/index.php/2017/09/19/create-azure-ad-app-registration-with-powershell-part-2)
+$svcprincipal.AppRoles | FT ID, DisplayName ... ukáže aplikační práva  
+$svcprincipal.Oauth2Permissions | FT ID, UserConsentDisplayName ... ukáže delegovaná práva  
+$reqGraph = New-Object -TypeName "Microsoft.Open.AzureAD.Model.RequiredResourceAccess" ... objekt reprezentující přístup k Microsoft Graph  
+[Pěkný článek o nastavení práv](http://blog.octavie.nl/index.php/2017/09/19/create-azure-ad-app-registration-with-powershell-part-2)
 
-## Storage account
+## Stoorage account
 
-$storageAccount = Get-AzStorageAccount -ResourceGroupName RG -Name SA … najde storage account  
-Install-Module [AzStorageTable](https://docs.microsoft.com/en-us/azure/storage/tables/table-storage-how-to-use-powershell) … Nainstaluje modul pro Storage table  
-Install-Module [AzStorageTable.TravisEz13](https://www.powershellgallery.com/packages/AzStorageTable.TravisEz13/1.0.3) ... to same pro AZ. Ostatni moduly nejedou  
-$storageTable = Get-AzureStorageTable –Name TABULKA –Context $storageAccount.Context … Vybere tabulku  
-Get-AzureStorageTableRowAll -table $storageTable … vsechny zaznamy z tabulky  
-Get-AzureStorageTableRowByColumnName -table $storageTable -columnName "jmeno" -value "Tomas" -operator Equal … zaznamy kde hodnota sloupce "jmeno" je "Tomas"  
-Get-AzureStorageTableRowByCustomFilter -table $storageTable -customFilter "(roky eq 1)"… zaznamy kde hodnota sloupce "roky" je 1  
+$storageAccount = Get-AzStorageAccount -ResourceGroupName RG -Name SA … najde účet úložiště  
+Install-Module [AzStorageTable](https://docs.microsoft.com/en-us/azure/storage/tables/table-storage-how-to-use-powershell) … nainstaluje modul pro Storage Table  
+Install-Module [AzStorageTable.TravisEz13](https://www.powershellgallery.com/packages/AzStorageTable.TravisEz13/1.0.3) ... totéž pro Az. Ostatní moduly nefungují  
+$storageTable = Get-AzureStorageTable –Name TABULKA –Context $storageAccount.Context … vybere tabulku  
+Get-AzureStorageTableRowAll -table $storageTable … všechny záznamy z tabulky  
+Get-AzureStorageTableRowByColumnName -table $storageTable -columnName "jmeno" -value "Tomas" -operator Equal … záznamy, kde je hodnota sloupce "jmeno" rovna "Tomas"  
+Get-AzureStorageTableRowByCustomFilter -table $storageTable -customFilter "(roky eq 1)"… záznamy, kde je hodnota sloupce "roky" rovna 1  
 $ctx=New-AzureStorageContext -StorageAccountName STORAGEACCOUNT -StorageAccountKey 'KEY'  
-Set-AzureStorageBlobContent -Container BLOBKONTEJNER -Context $ctx -Blob CESTA_V_BLOBU -File SOUBOR ... nahrani souboru na Blob  
+Set-AzureStorageBlobContent -Container BLOBKONTEJNER -Context $ctx -Blob CESTA_V_BLOBU -File SOUBOR ... nahrání souboru do Blobu  
 
-## Metriky, statistiky VM, Logy a Alerty
+## Metriky, statistiky VM, logy a upozornění
 
-Get-AzActionGroup ... seznam skupin akci  
-Get-AzActivityLogAlert ... seznam log alert resources  
-Get-AzAlertHistory ... historie alertu  
-Get-AzAlertRule ... seznam alertovych pravidel  
-Get-AzAutoscaleHistory ... historie automatickeho skalovani  
-Get-AzAutoscaleSetting ... Nastaveni automatickeho skalovani  
-Get-AzDiagnosticSetting ... ziska logovaci kategorie a casovani  
-Get-AzLog ... zobrazeni logu  
-Get-AzLogProfile ... logovaci profily  
-Get-AzMetricDefinition –ResourceId (Get-Azvm RG VM).Id ... [seznam metrik](https://docs.microsoft.com/en-us/azure/log-analytics/log-analytics-azure-storage) pro dany resource  
-Get-AzMetric -ResourceId (Get-AzVM RG VM).Id -DetailedOutput -StartTime (get-date).AddMinutes(-5) -MetricName "Network In" | Select-Object -expand data ... Vypis metriky Network In za poslednich 5 minut  
-Get-AzDiagnosticSetting … zobrazi nastaveni Diagnostiky (boot diagnostika, logy ...)  
-Set-AzDiagnosticSetting -ResourceId x/y/z … zobrazi nastaveni Diagnostiky (boot diagnostika, ...) pro x/y/z VM  
-$actionEmail = New-AzAlertRuleEmail -CustomEmail me@contoso.com … vytvoreni noveho emailu pro alertovaci pravidla  
-Add-AzLogAlertRule -Name StartAlert -Location 'East Asia' -ResourceGroup myRG -OperationName Microsoft.Compute/virtualMachines/start/action -TargetResourceGroup myRG -Actions $actionEmail … nastaveni alertu pri startu VM  
+Get-AzActionGroup ... seznam skupin akcí  
+Get-AzActivityLogAlert ... seznam prostředků upozornění v protokolu  
+Get-AzAlertHistory ... historie upozornění  
+Get-AzAlertRule ... seznam pravidel upozornění  
+Get-AzAutoscaleHistory ... historie automatického škálování  
+Get-AzAutoscaleSetting ... nastavení automatického škálování  
+Get-AzDiagnosticSetting ... získá kategorie protokolů a plánování  
+Get-AzLog ... zobrazení protokolu  
+Get-AzLogProfile ... profily protokolů  
+Get-AzMetricDefinition –ResourceId (Get-Azvm RG VM).Id ... [seznam metrik](https://docs.microsoft.com/en-us/azure/log-analytics/log-analytics-azure-storage) pro daný prostředek  
+Get-AzMetric -ResourceId (Get-AzVM RG VM).Id -DetailedOutput -StartTime (get-date).AddMinutes(-5) -MetricName "Network In" | Select-Object -expand data ... výpis metriky Network In za posledních 5 minut  
+Get-AzDiagnosticSetting … zobrazí nastavení diagnostiky (boot diagnostika, protokoly ...)  
+Set-AzDiagnosticSetting -ResourceId x/y/z … zobrazí nastavení diagnostiky (boot diagnostika, ...) pro VM x/y/z  
+$actionEmail = New-AzAlertRuleEmail -CustomEmail me@contoso.com … vytvoření nového e-mailu pro pravidla upozornění  
+Add-AzLogAlertRule -Name StartAlert -Location 'East Asia' -ResourceGroup myRG -OperationName Microsoft.Compute/virtualMachines/start/action -TargetResourceGroup myRG -Actions $actionEmail … nastavení upozornění při spuštění VM  
 Add-AzMetricAlertRule -Name "Cpu_pres_90" -Location westus -ResourceGroup RG
 1.Description "CPU > 90" -SendToServiceOwners -RuleType Metric -Operator GreaterThan -Threshold 90
-2.WindowSize 00:05:00 -ResourceId '/sub/a/resGr/RG/prov/aaa/VM' -MetricName '\Processor(_Total)\% Processor Time' -TimeAggregationOperator Average …  … vytvoreni alertu na CPU pres 90%  
+2.WindowSize 00:05:00 -ResourceId '/sub/a/resGr/RG/prov/aaa/VM' -MetricName '\Processor(_Total)\% Processor Time' -TimeAggregationOperator Average …  … vytvoření upozornění na CPU přes 90 %  
 
-### =Tagy
+### Tagy
 
-Get-AzVm | Where-Object { $_.tags['tagkey'] -eq 'aaa' } ... filtrace VM podle tagu  
-Get-AzTag ... seznam objekty s danym tag name  
+Get-AzVm | Where-Object { $_.tags['tagkey'] -eq 'aaa' } ... filtrování VM podle značky  
+Get-AzTag ... seznam objektů s daným názvem značky  
 $VM-AzVm -Name Server -ResourceGroupName RG  
 $VM.Tags.Add("jmeno", "hodnota")  
 $VM.Tags['jmeno'] = "jina hodnota"  
-Set-AzResource -Tag $VM.Tags -ResourceId $VM.Id -Force .. ulozeni  
+Set-AzResource -Tag $VM.Tags -ResourceId $VM.Id -Force .. uložení  
 
 ## Analytic Log Workspace
 
-Get-AzOperationalInsightsSavedSearch ... Vylistovani/informace o ulozenych hledanich (log dotazech)  
-Set-AzOperationalInsightsSavedSearch ... vytvoreni/uprava ulozenych dotazu - nepodporuje nove Kusto query. Podpora Kusto query je v API verzi 2017-03-10-preview  
+Get-AzOperationalInsightsSavedSearch ... vypsání/informace o uložených hledáních (dotazech v protokolu)  
+Set-AzOperationalInsightsSavedSearch ... vytvoření/úprava uložených dotazů - nepodporuje nové dotazy Kusto. Podpora dotazů Kusto je v API verzi 2017-03-10-preview  
 
-## Webove sluzby - App service
+## Webové služby - App Service
 
-[skripty of Octavie van Haaften](http://blog.octavie.nl/index.php/assets) pro manipulaci s Webovymi sluzbami  
-azverify.subdomena.domena.naddomena ... DNS zaznam, ktery umozni vytvorit Custom Domain pro App Service bez outage  
+[Skripty Octavie van Haaften](http://blog.octavie.nl/index.php/assets) pro manipulaci s webovými službami  
+azverify.subdomena.domena.naddomena ... DNS záznam, který umožní vytvořit vlastní doménu pro App Service bez výpadku  
 
-## CDN sluzby
+## Služby CDN
 
-cdnverify.subdomena.domena.naddomena ... DNS zaznam, ktery umozni vytvorit Custom Domain pro CDN endpoint  
+cdnverify.subdomena.domena.naddomena ... DNS záznam, který umožní vytvořit vlastní doménu pro koncový bod CDN  
 
 ## Managed Identity
 
-`Invoke-RestMethod -Uri 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fmanagement.azure.com%2F' -Headers @{Metadata="true"}` ... ziskani tokenu pro System assigned identity  
+`Invoke-RestMethod -Uri 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fmanagement.azure.com%2F' -Headers @{Metadata="true"}` ... získání tokenu pro systémově přiřazenou identitu  
 `$content=Invoke-RestMethod -Uri 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02
 1.01&client_id=aaaabbbb-cccc-dddd-eeee-111122223333&resource=https%3A%2F%2Fmanagement.azure.com%2F' -Headers @{Metadata="
-true"}` ... ziskani tokenu pro jinou identitu - user assigned identity  
-`$access_token = $content.access_token ... ziskani bareer kodu  
-Invoke-WebRequest -Uri 'https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/resourceGroups/<RESOURCE-GROUP>/providers/Microsoft.Compute/virtualMachines/<VM-NAME>?api-version=2017-12-01' -Method GET -ContentType "application/json" -Headers @{ Authorization ="Bearer $access_token"}` ... pouziti bareer kodu  
+true"}` ... získání tokenu pro jinou identitu - uživatelem přiřazenou identitu  
+`$access_token = $content.access_token ... získání nosného tokenu  
+Invoke-WebRequest -Uri 'https://management.azure.com/subscriptions/<SUBSCRIPTION-ID>/resourceGroups/<RESOURCE-GROUP>/providers/Microsoft.Compute/virtualMachines/<VM-NAME>?api-version=2017-12-01' -Method GET -ContentType "application/json" -Headers @{ Authorization ="Bearer $access_token"}` ... použití nosného tokenu  
 
 ``response=$(curl 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fmanagement.azure.com%2F' -H Metadata:true -s)  
-access_token=$(echo $response | python -c 'import sys, json; print (json.load(sys.stdin)["access_token"])')`` ... curl priklad  
+access_token=$(echo $response | python -c 'import sys, json; print (json.load(sys.stdin)["access_token"])')`` ... příklad použití curl  
 
 ## Vault
 
@@ -264,11 +264,11 @@ $secret = Set-AzKeyVaultSecret -VaultName 'Contoso-Vault2' -Name 'ExamplePasswor
 
 ## Scaling Sets
 
-[https://raw.githubusercontent.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator/master/Allfiles/Labs/08/az104-08-configure_VMSS_disks.ps1](https://raw.githubusercontent.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator/master/Allfiles/Labs/08/az104-08-configure_VMSS_disks.ps1) ... pridani VM rozsireni na pouziti datovych disku  
+[https://raw.githubusercontent.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator/master/Allfiles/Labs/08/az104-08-configure_VMSS_disks.ps1](https://raw.githubusercontent.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator/master/Allfiles/Labs/08/az104-08-configure_VMSS_disks.ps1) ... přidání rozšíření VM pro použití datových disků  
 
 ## Virtual Network
 
-### P2S spojeni
+### P2S spojení
 
 `apt-get install -y strongswan libcharon-extra-plugins libcharon-standard-plugins libstrongswan-standard-plugins libstrongswan-extra-plugins  
 https://docs.microsoft.com/en-us/azure/storage/files/storage-files-configure-p2s-vpn-linux`

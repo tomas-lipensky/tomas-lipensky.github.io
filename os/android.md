@@ -2,26 +2,26 @@
 title: android
 ---
 
-## Externi Odkazy
+## Externí odkazy
 
 [www.linuxreaders.com/category/android](http://www.linuxreaders.com/category/android)  
 
-## IDE, utility, Propojeni Android a PC
+## IDE, utility, propojení Androidu a PC
 
 [Android Studio](https://developer.android.com/studio/index.html)  
-[Jak nastavit prostredi pro (na MobileFirst tuturialu)](https://mobilefirstplatform.ibmcloud.com/tutorials/en/foundation/7.1/setting-up-your-development-environment/setting-up-the-android-development-environment/)
+[Jak nastavit prostředí (v tutoriálu MobileFirst)](https://mobilefirstplatform.ibmcloud.com/tutorials/en/foundation/7.1/setting-up-your-development-environment/setting-up-the-android-development-environment/)
 
 ## Odkazy na aplikace
 
 [www.freewarelovers.com/android](http://www.freewarelovers.com/android)  
 [market.android.com](http://market.android.com/)  
 
-## Google sluzby
+## Služby Google
 
-https://www.google.com/android/devicemanager ... Device manager najde telefon, zablokuje atd.  
-https://www.google.com/landing/now ... chytra upozorneni podle casu, mista atd.  
+https://www.google.com/android/devicemanager ... Device Manager najde telefon, zablokuje ho atd.  
+https://www.google.com/landing/now ... chytrá upozornění podle času, místa atd.  
 
-## Oblibene aplikace
+## Oblíbené aplikace
 
 Barnacle Wifi Tether  
 Advanced Task Killer  
@@ -29,55 +29,55 @@ APG
 DroidWall  
 [STDroid](https://w3.tap.ibm.com/tap/app/2126)  
 [Android WiFi LEAP Configuration Manager](https://w3.tap.ibm.com/tap/app/1689)  
-airdroid ... pripojeni se k androidu z PC + nasledne ovladani  
+AirDroid ... připojení k Androidu z PC a následné ovládání  
 
-## Prikazy v terminalu
+## Příkazy v terminálu
 
-netcfg ... seznam sitovych karet  
+netcfg ... seznam síťových karet  
 
-## Pripojeni LG GT540 k pocitaci - Linux
+## Připojení LG GT540 k počítači - Linux
 
-[Navod jak nainstalovat SDK a udelat testovaci aplikaci](http://www.if-not-true-then-false.com/2010/android-sdk-and-eclipse-adt-on-fedora-centos-red-hat-rhel/)  
+[Návod, jak nainstalovat SDK a vytvořit testovací aplikaci](http://www.if-not-true-then-false.com/2010/android-sdk-and-eclipse-adt-on-fedora-centos-red-hat-rhel/)  
 
-- Stahnout: [Android SDK](http://developer.android.com/sdk/index.html) + [fastboot](http://developer.htc.com/adp.html)
+- Stáhnout: [Android SDK](http://developer.android.com/sdk/index.html) + [fastboot](http://developer.htc.com/adp.html)
 - Na telefonu:
-  - vypnout Nastaveni - SDKarta - "USB Mass Storage"
-  - zapnout Nastaveni - Aplikace - Vyvoj - Ladeni USB
-- Rozbalit android sdk treba do /usr/local/, spustin /usr/local/android-sdk*/tools/android a nainstalovat Android SDK tool - adb (v $SDK/platform-tools)
+  - vypnout Nastavení - SD karta - „USB Mass Storage“
+  - zapnout Nastavení - Aplikace - Vývoj - Ladění USB
+- Rozbalit Android SDK třeba do /usr/local/, spustit /usr/local/android-sdk*/tools/android a nainstalovat nástroj Android SDK - adb (v $SDK/platform-tools)
 - rozbalit fastboot do /usr/local/android-sdk*/tools
-- nastavit udev, aby mohli k zarizeni pristupovat i jini uzivatele nez root:
+- nastavit udev, aby k zařízení mohli přistupovat i jiní uživatelé než root:
 
   ```sh
   echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1004", ATTRS{idProduct}=="618e", MODE="0666"
   SUBSYSTEM=="usb", SYSFS{idVendor}=="1004", MODE="0666"' > /etc/udev/rules.d/51-android.rules
   ```
 
-- pripojit LG pomoci USB
-- otestovat pripojeni: lsusb; dmesg | tail -10
+- připojit LG pomocí USB
+- otestovat připojení: lsusb; dmesg | tail -10
 
 ### [adb](http://android-dls.com/wiki/index.php?title=ADB) - Android Debug Bridge
 
-adb devices ... seznam pripojenych zarizeni (musi mit zapnuto debug USB na telefonu)  
-adb shell ... ziskam interaktivni shell z telefonu  
-adb push ... prenese soubor na Android  
-adb pull ... prenese soubor z androidu  
+adb devices ... seznam připojených zařízení (musí být zapnuté ladění USB na telefonu)  
+adb shell ... získá interaktivní shell z telefonu  
+adb push ... přenese soubor do Androidu  
+adb pull ... přenese soubor z Androidu  
 adb reboot  
 adb shell  
-adb [logcat](http://www.androidcentral.com/android-201-10-basic-terminal-commands-you-should-know) ... vypise ruzne logy Adnroidu  
+adb [logcat](http://www.androidcentral.com/android-201-10-basic-terminal-commands-you-should-know) ... vypíše různé logy Androidu  
 
-### bosboot
+### fastboot
 
-Po nabootovani telefonu do fastbootu, specialniho rezimu, ktery umoznuje napriklad modifikaci bootsekvence, se pracuje v fastbootu pomoci prikazu [fastboot](http://android-jotting.blogspot.com/2010/11/how-to-use-fastboot-on-ubuntu.html). Rezim fastboot je umoznen jen v nekterych romkach  
+Po nabootování telefonu do fastbootu, speciálního režimu, který umožňuje například modifikaci spouštěcí sekvence, se ve fastbootu pracuje pomocí příkazu [fastboot](http://android-jotting.blogspot.com/2010/11/how-to-use-fastboot-on-ubuntu.html). Režim fastboot je umožněn jen v některých ROM.  
 
-## Vyvoj aplikaci pro Android v Android SDK
+## Vývoj aplikací pro Android v Android SDK
 
-[Hello word.apk](http://blog.firszt.eu/index.php?post/2011/02/09/Hello-World%2C-my-first-android-application-in-3-staeps-%28CLI-only%29)  
+[Hello World.apk](http://blog.firszt.eu/index.php?post/2011/02/09/Hello-World%2C-my-first-android-application-in-3-staeps-%28CLI-only%29)  
 
-## Struktura souboru
+## Struktura souborů
 
-/sdcard/Android/data/ ... data aplikaci  
-/sdcard/Android/data/com.google.apps.docs>files>pinned_docs_files_do_not_edit ... zrcadlene soubory Google drive  
+/sdcard/Android/data/ ... data aplikací  
+/sdcard/Android/data/com.google.apps.docs>files>pinned_docs_files_do_not_edit ... zrcadlené soubory Google Drive  
 
-## Prikazy
+## Příkazy
 
 [https://github.com/jackpal/Android-Terminal-Emulator/wiki/Android-Shell-Command-Reference](https://github.com/jackpal/Android-Terminal-Emulator/wiki/Android-Shell-Command-Reference)

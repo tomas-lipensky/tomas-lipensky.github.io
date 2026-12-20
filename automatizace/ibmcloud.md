@@ -10,49 +10,49 @@ title: IBM Cloud
 
 ## Portal
 
-[https://console.bluemix.net/](https://console.bluemix.net/) ... Portal IBM Cloudu (byvala komponenta BlueMix)  
-[https://control.softlayer.com](https://control.softlayer.com) ... Portal na na SL softlayer cast IBM Cloudu  
-[http://www.softlayer.com/VPN-Access](http://www.softlayer.com/VPN-Access) ... rozcestinik na geograficke weby umoznujici VPN pristup  
+[https://console.bluemix.net/](https://console.bluemix.net/) ... portál IBM Cloudu (bývalá komponenta BlueMix)  
+[https://control.softlayer.com](https://control.softlayer.com) ... portál SoftLayeru, součást IBM Cloudu  
+[http://www.softlayer.com/VPN-Access](http://www.softlayer.com/VPN-Access) ... rozcestník na geografické weby umožňující VPN přístup  
 
-#### Lockbox - jen pro baremetal stroje zrizene pred 2014
+#### Lockbox - jen pro bare-metal stroje zřízené před rokem 2014
 
-misto na ukladani souboru dostupnych z SL sluzeb.  
-priklad na nahrani obrazu OS do lockboxu a instalaci vlastniho OS: [http://www.benmccann.com/custom-os-install-softlayer/](http://www.benmccann.com/custom-os-install-softlayer/)  
+místo pro ukládání souborů dostupných ze služeb SL.  
+příklad nahrání obrazu OS do Lockboxu a instalace vlastního OS: [http://www.benmccann.com/custom-os-install-softlayer/](http://www.benmccann.com/custom-os-install-softlayer/)  
 
 #### IPMIView
 
-Nastroj na vzdaleni pripojeni k SL a managovani masin, vzdalene pripojeni k KVM, [mountovani ISO obrazu atd](http://knowledgelayer.softlayer.com/procedure/mount-iso-bare-metal-server).
+Nástroj pro vzdálené připojení k SL a správu strojů, vzdálené připojení ke KVM, [připojení obrazu ISO atd.](http://knowledgelayer.softlayer.com/procedure/mount-iso-bare-metal-server).
 
 ### Bluemix
 
 [https://clis.ng.bluemix.net/](https://clis.ng.bluemix.net/) ... CLI API download  
 ./install_bluemix_cli ... instalace CLI API bx  
 bx -v ... verzi bx CLI API  
-bx api https://api.eu-gb.bluemix.net ... vyber regionu pod kterym budu pracovat (UK)  
-bx login -sso -u USER -o ORG -s PROS ... prihlasine pod uzivatelem USER, organizace ORG, prostor PROS  
-bx iam spaces ... seznam prostoru (seskupeni aplikaci)  
-bx iam space-create cloud-4-dev ... vytovori novy prostor pro aplikace  
-bx target ... ukaze aktualni umisteni (ucet, organizace, prostor)  
-bx target -s cloud-4-dev ... zmeni prostor na cloud-4-dev  
-bx iam org ORG ... ukaze info o organizaci vcetne kvot  
+bx api https://api.eu-gb.bluemix.net ... výběr regionu, ve kterém budu pracovat (UK)  
+bx login -sso -u USER -o ORG -s PROS ... přihlášení uživatele USER, organizace ORG, prostoru PROS  
+bx iam spaces ... seznam prostorů (seskupení aplikací)  
+bx iam space-create cloud-4-dev ... vytvoří nový prostor pro aplikace  
+bx target ... ukáže aktuální umístění (účet, organizace, prostor)  
+bx target -s cloud-4-dev ... změní prostor na cloud-4-dev  
+bx iam org ORG ... ukáže informace o organizaci včetně kvót  
 
-#### aplikace
+#### Aplikace
 
-bx app push ... nahraje aplikaci v aktualnim adresari  
-bx app list ... seznam aplikaci v aktualnim prostoru  
-bx app show APP1 ... informace o aplikace APP1  
-bx app logs APP1 --recent ... ukaze posledni logy aplikace  
-bx app stop APP1 ... zastavi aplikaci APP1  
-bx app start APP1 ... nastartuje aplikaci APP1  
-bx app delete APP1 ... smaze aplikaci  
+bx app push ... nahraje aplikaci v aktuálním adresáři  
+bx app list ... seznam aplikací v aktuálním prostoru  
+bx app show APP1 ... informace o aplikaci APP1  
+bx app logs APP1 --recent ... ukáže poslední logy aplikace  
+bx app stop APP1 ... zastaví aplikaci APP1  
+bx app start APP1 ... spustí aplikaci APP1  
+bx app delete APP1 ... smaže aplikaci  
 
-#### sluzby
+#### Služby
 
-bx service offerings ... seznam nabidek  
+bx service offerings ... seznam nabídek  
 bx service create language_translator lite "Language Translator-x1"  
 bx service list  
 bx service bind APP1 "Language Translator-x1"  
-bx app restage APP1 ... prekompiluje aplikaci pro novou sluzby  
+bx app restage APP1 ... překompiluje aplikaci pro novou službu  
 
 ### Routy
 
@@ -60,19 +60,19 @@ bx app routes ... 	seznam
 
 ### Cloud foundry
 
-cf target -o "tomas.lipensky@cz.ibm.com" -s "cloud-4-dev" ... prepne to noveho prostoru  
+cf target -o "tomas.lipensky@cz.ibm.com" -s "cloud-4-dev" ... přepne do nového prostoru  
 
-[ftp://ftp.supermicro.com/utility/IPMIView/](ftp://ftp.supermicro.com/utility/IPMIView/) ... stazeni IPMIView, heslo k pripojeni viditelne v portalu <a href+"http://knowledgelayer.softlayer.com/procedure/view-ipmi-credentials|takto]]  
+[ftp://ftp.supermicro.com/utility/IPMIView/](ftp://ftp.supermicro.com/utility/IPMIView/) ... stažení IPMIView, heslo k připojení viditelné v portálu [zde](http://knowledgelayer.softlayer.com/procedure/view-ipmi-credentials)  
 
 #### API
 
 [softlayer.github.io](https://softlayer.github.io/) - portal Softlayeru na githubu k API  
 [API k Perlu](https://github.com/softlayer/softlayer-api-perl-client)  
 [API k Pythonu](http://softlayer-python.readthedocs.io/en/latest/install.html)  
-[Pouziti slcli](https://softlayerslayers.wordpress.com/api/command-line-interface/)  
-[http://sldn.softlayer.com/reference/](http://sldn.softlayer.com/reference) ... popis API prikazu  
-[Pouziti API pomoci https](http://stackoverflow.com/questions/35171114/load-from-private-image-in-softlayer)  
+[Použití slcli](https://softlayerslayers.wordpress.com/api/command-line-interface/)  
+[http://sldn.softlayer.com/reference/](http://sldn.softlayer.com/reference) ... popis příkazů API  
+[Použití API pomocí HTTPS](http://stackoverflow.com/questions/35171114/load-from-private-image-in-softlayer)  
 
 #### Bare Metal servers
 
-Pro vzdaleny pristup k managovani serveru se pouziva: [BMC Client Management](https://docs.bmc.com/docs/display/public/BCM120/Introducing+Remote+Management)
+Pro vzdálený přístup ke správě serverů se používá: [BMC Client Management](https://docs.bmc.com/docs/display/public/BCM120/Introducing+Remote+Management)

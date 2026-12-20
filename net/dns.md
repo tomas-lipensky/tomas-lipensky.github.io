@@ -1,6 +1,6 @@
 ---
-title: dns
+title: DNS
 ---
 
-[https://mxtoolbox.com](https://mxtoolbox.com) ... Online DNS informacni nastroj  
-10.1.2.3.xip.io ... prelozi lokalni IP adresy na jmena, sluzba provozovana [http://xip.io/](http://xip.io/)
+[https://mxtoolbox.com](https://mxtoolbox.com) … online informační nástroj DNS  
+10.1.2.3.xip.io … přeloží lokální IP adresy na jména; službu provozuje [http://xip.io/](http://xip.io/)
