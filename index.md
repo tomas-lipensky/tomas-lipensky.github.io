@@ -40,16 +40,16 @@ Mocking - HTTP server s pravidly pro odpovědi a testování (např. statické o
 Messaging: [MQ](www/mq), RabbitMQ, [Kafka](sw/Kafka)  
 E-commerce: [Fredhopper Application Server](www/fas)  
 [API](sw/api): GraphQL, [webhook.site](https://webhook.site) - testování webhooků  
-Content management: [Sitecore](www/Sitecore)  
+Content management: [Sitecore](www/sitecore)  
 Wiki a publikační technologie: [DokuWiki](https://www.dokuwiki.org), [mdWiki](https://dynalon.github.io/mdwiki/)
 
 ## Data management, Business intelligence, Big data
 
-Reporting: [Cognos BI](data/cognos), [Hyperion](data/Hyperion), [EssBase](data/EssBase), [BIRT](data/BIRT), [Pentaho](data/Pentaho), [SapBI](data/SapBI), [TM1](data/TM1)  
-ETL nástroje: [DataStage](data/Datastage), [InformaticaMDM](data/InformaticaMDM), [Streams](data/Streams)  
+Reporting: [Cognos BI](data/cognos), [Hyperion](data/hyperion), [EssBase](data/essbase), [BIRT](data/birt), [Pentaho](data/pentaho), [SapBI](data/sapbi), [TM1](data/tm1)  
+ETL nástroje: [DataStage](data/datastage), [InformaticaMDM](data/informaticamdm), [Streams](data/streams)  
 MDM: [Infosphere MDM CS](data/mdm), [Informatica ETL](data/informatica)  
-Bezpečnost dat: [GDE](data/GDE)  
-Ostatní: [Hadoop](data/Hadoop), [obi](data/obi), [obid](data/obid), [odi](data/odi), [owb](data/owb)
+Bezpečnost dat: [GDE](data/gde)  
+Ostatní: [Hadoop](data/hadoop), [obi](data/obi), [obid](data/obid), [odi](data/odi), [owb](data/owb)
 
 ## Ostatní aplikace
 
@@ -66,7 +66,7 @@ Veritas Cluster
 Instant Messaging: [teams](sw/teams)  
 Kancelář: Office 365, LibreOffice, [MS Outlook](sw/outlook/MS Outlook)  
 Alertovací konzole: Alerta  
-Analýza obrazu: [OpenCV](sw/OpenCV)  
+Analýza obrazu: [OpenCV](sw/opencv)  
 Process management, logic management: [bpm](automatizace/bpm)  
 Business rules, decision management system: JSON Rules - JSON Rules Engine, OpenRules  
 [Active Directory](sw/ad)  
