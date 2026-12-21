@@ -2,44 +2,44 @@
 title: AIX - HACMP - High Availability Cluster Multi-Processing
 ---
 
-## start/stop
+## Start/stop
 
-smitty clstart ... 
+smitty clstart ...  
 (/usr/es/sbin/cluster/utilities/clstart)  
-smitty clstop ... 
+smitty clstop ...  
 (/usr/es/sbin/cluster/utilities/clstop)  
 
-## info
+## Info
 
 lssrc g cluster
 lssrc -a | grep cluster
 ps ax | grep cluster
 /usr/sbin/cluster/clstat
 
-lssrc -ls clstrmgrES ... Cluster Information Services - info o jedoucim clusteru  
-lssrc -ls grpsvcs ... detailni informace o Group Services - demon, co kontroluje Volume Groupy v clusteru
-lssrc -ls gsclvmd ... Concurrent Logical Volume Manager - VGID atd
-/usr/es/sbin/cluster/utilities/cltopinfo ... info o nadefinovanem clusteru  
-/usr/es/sbin/cluster/utilities/clRGinfo ... ktere Resources Group jsou kde online  
-/usr/es/sbin/cluster/utilities/clshowsrv -v ... ukaze bezici sluzby pro Cluster  
+lssrc -ls clstrmgrES ... Cluster Information Services – info o běžícím clusteru  
+lssrc -ls grpsvcs ... detailní informace o Group Services – démon, který kontroluje Volume Groupy v clusteru
+lssrc -ls gsclvmd ... Concurrent Logical Volume Manager – VGID atd.
+/usr/es/sbin/cluster/utilities/cltopinfo ... info o nadefinovaném clusteru  
+/usr/es/sbin/cluster/utilities/clRGinfo ... které Resource Groups jsou kde online  
+/usr/es/sbin/cluster/utilities/clshowsrv -v ... ukáže běžící služby pro Cluster  
 /usr/es/sbin/cluster/clinfo
 /usr/es/sbin/cluster/clstat
-/usr/es/sbin/cluster/utilities/cldisp ... ukaze Resources a ktere skripty je spousti  
+/usr/es/sbin/cluster/utilities/cldisp ... ukáže Resources a které skripty je spouští  
 /usr/es/sbin/cluster/samples/clverify
 /usr/es/sbin/cluster/diag/clver -c -V normal -t -r -V normal
 cat /var/hacmp/clverify/clverify.log
-/usr/es/sbin/cluster/utilities/get_local_nodename ... jmeno node 
+/usr/es/sbin/cluster/utilities/get_local_nodename ... jméno node 
 ps -ef | grep $(lsvg dataVG | grep IDETNTIFIER | cut -d":" -f3) ... informace o tom, zda dataVG je v clusteru
-netmon.cf ... monitoruje sitove spojeni s ostatnimi clustery
+netmon.cf ... monitoruje síťové spojení s ostatními clustery
 
-## kontrola, verifikace
+## Kontrola, verifikace
 
 smitty clverify
 /usr/sbin/cluster/diag/clverify cluster topology check
 /usr/sbin/cluster/diag/clverify cluster config networks
 /usr/sbin/cluster/diag/clverify cluster config resources
 
-## logy
+## Logy
 
 Problem Determination Tools - HACMP Log Viewing and Management - Change/Show a Cluster Log Directory  
 odmget -q HACMPlogs  
@@ -47,54 +47,54 @@ tail /var/hacmp/adm/cluster.log
 tail /tmp/hacmp.out  
 ls -lt /var/hacmp/log/ | head  
 tail f50 /tmp/hacmp.out
-/usr/sbin/cluster/history/cluster.mmddyyyy  ... if crasshed
+/usr/sbin/cluster/history/cluster.mmddyyyy  ... pokud spadl
 
-## operace
+## Operace
 
-smitty cm_hacmp_resource_group_and_application_management_menu ... prenaseni sluzeb  
-smitty cm_change_a_resource_group_select ... hacmp failover policy setting  
-smitty cm_change_show_resource_distribution_preferen ... adjust rules how service IP should behave at network cards during failovers  
-smitty cm_change_resources_for_a_rg_select ... do mutual cross nfs mounts  
-smitty cm_cfg_snap_menu ... delani snapu  
-smitty cm_config_hacmp_communication_interfaces_devices_menu_dmn ... setup heartbeat over disk  
+smitty cm_hacmp_resource_group_and_application_management_menu ... přenášení služeb  
+smitty cm_change_a_resource_group_select ... nastavení HACMP failover policy  
+smitty cm_change_show_resource_distribution_preferen ... úprava pravidel, jak se má service IP chovat na síťových kartách při failoveru  
+smitty cm_change_resources_for_a_rg_select ... vytvoření vzájemných křížových NFS mountů  
+smitty cm_cfg_snap_menu ... dělání snapshotů  
+smitty cm_config_hacmp_communication_interfaces_devices_menu_dmn ... nastavení heartbeatu přes disk  
 /usr/es/sbin/cluster/utilities/clRGmove -s 'false'  -u -i -g 'DB_DEV_R -G' -n 'odadev2006' ... nastartuje resource DB_DEV_R na node odadev2006  
 /exploit/HACMP/scripts/HA_environment
 
-## demoni
+## Démoni
 
 clstrmgr
 grpsvcs
 snmpd
 
-## nastaveni
+## Nastavení
 
-#### disky
+#### Disky
 
 /etc/cluster/disktype.lst ... ['lsdev -Cc disk -l hdisk9 -F PdDvLn' SCSIDISK|SSA|FCPARRAY|ARRAY|FCSCSI]
-/etc/cluster/lunreset.lst ... [
-/etc/cluster/conraid.dat ... pro concurent mode ve starem HACMP
+/etc/cluster/lunreset.lst ...  
+/etc/cluster/conraid.dat ... pro concurrent mode ve starém HACMP
 
-v /etc/enviroment:
+v /etc/environment:
 MISSINGPV_VARYON=TRUE ... Force varyon
 HACMP_MIRROR_VARYON=TRUE ... HACMP force varyon
 /usr/sbin/cluster/sbin/cl_updatevg ... update clusteru?
 
-#### klienti
+#### Klienti
 
 /usr/es/sbin/cluster/etc/clinfo.rc
 
-#### [RSCT RM](http://post.doit.wisc.edu/library/aix51/nav/Books/nav_8.htm) - resource monitoring
+#### [RSCT RM](http://post.doit.wisc.edu/library/aix51/nav/Books/nav_8.htm) – resource monitoring
 
 /var/ct/IW/log/mc ... log soubory
-/usr/sbin/rsct/cfg ... konfiguracni soubory
-/usr/sbin/rsct/bin ... binarni soubory
+/usr/sbin/rsct/cfg ... konfigurační soubory
+/usr/sbin/rsct/bin ... binární soubory
 IBM.AuditRM ... (Audit Log resource manager)
 IBM.ERRM ... (Event Response resource manager)
 IBM.FSRM ... (File System resource manager)
 IBM.HostRM ... (Host resource manager)
 ctrmc ... (Resource Monitoring and Control subsystem) 
 
-## [Balicky - announcement letter](http://www-03.ibm.com/systems/p/advantages/ha/)
+## [Balíčky – announcement letter](http://www-03.ibm.com/systems/p/advantages/ha/)
 
 lslpp -L cluster.*  
 Prerekvizity:
@@ -113,7 +113,7 @@ cluster.license
 cluster.man.en_US.es
 cluster.man.en_US.cspoc
 cluster.msg.en_US.es
-**Dalsi**
+**Další**
 cluster.doc.en_US.es
 cluster.es.cfs
 cluster.es.nfs
@@ -134,11 +134,11 @@ smitty cm_cfg_snap_menu
 /usr/es/sbin/cluster/snapshots/*.info  
 tail -f /var/hacmp/adm/cluster.log  
 
-## problemy
+## Problémy
 
-Resource ve stavu RELEASING ... Zkontrolovat hacmp.out, zjistit, zda skript na stop uz skoncil, najit proces /bin/ksh /usr/es/sbin/cluster/events/config_too_long 360 TE_FAIL_NODE a zabit, reboot serveru  
+Resource ve stavu RELEASING ... zkontrolovat hacmp.out, zjistit, zda skript na stop už skončil, najít proces /bin/ksh /usr/es/sbin/cluster/events/config_too_long 360 TE_FAIL_NODE a zabít ho, rebootovat server  
 
-#### odkazy
+#### Odkazy
 
 http://www.emc.com/interoperability/matrices/EMCSupportMatrix.pdf
 http://www.storage.ibm.com

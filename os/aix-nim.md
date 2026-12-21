@@ -2,8 +2,8 @@
 title: AIX - NIM
 ---
 
-[NIM Howto](http://www.unixwerk.eu/aix/nim-howto.html) - Pekne HOWTO, seznam nim prikazu  
+[NIM Howto](http://www.unixwerk.eu/aix/nim-howto.html) - Pěkné HOWTO, seznam NIM příkazů  
 
 lsnim  
-/usr/sbin/nimconfig ... inicializace a konfigurace nimu  
-nimol ... nim on Linux
+/usr/sbin/nimconfig ... inicializace a konfigurace NIM  
+nimol ... NIM on Linux

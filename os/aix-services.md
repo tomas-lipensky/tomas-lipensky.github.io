@@ -1,74 +1,74 @@
 ---
-title: AIX - Sluzby
+title: AIX - Služby
 ---
 
-lssrc -a - list system resource center - list of services, which are on and off
-refresh -s syslogd ... znovun nacte demona syslogd
-startsrc -l lpd ... start service lpd
-stopsrc -s syslogd ... stop service
+lssrc -a - list system resource center - seznam služeb, které běží a neběží
+refresh -s syslogd ... znovu načte démona syslogd
+startsrc -l lpd ... start služby lpd
+stopsrc -s syslogd ... stop služby
 
 ## /etc/inittab
 
-chitab ... zmeni zaznam v inittabu
-mkitab ... vytvori zaznam v inittabu
-rmitab ... smaze zaznam v inittabu
-telinit n ... zmeni runlevel na cislo n
+chitab ... změní záznam v inittabu
+mkitab ... vytvoří záznam v inittabu
+rmitab ... smaže záznam v inittabu
+telinit n ... změní runlevel na číslo n
 
-## nfs
+## NFS
 
 startsrc -g nfs ... start nfs service  
 lssrc -g nfs ... list nfs services  
 stopsrc ... stop nfs services  
-/etc/services (mountd) ... nastavi privilegovany port pro mountd  
+/etc/services (mountd) ... nastaví privilegovaný port pro mountd  
 mknfs ... make nfs - start nfs
 rmnfs ... remove nfs - stop nfs
 chnfs ... change nfs - change options of nfs
 mknfsexp ... make nfs export
 mknfsmnt ... make nfs mount
-/usr/sbin/mknfsexp -d '/export/mksysb' '-B' -S 'sys' -t 'rw' -h '10.10.20.0/24' -c '10.10.20.0/24' -r '10.10.20.0/24' ... prida mountpoint do /etc/exports  
-/etc/xtab ... FS, ktere jsou namountovane na klienty (ktere pouziva nfs.mountd)  
+/usr/sbin/mknfsexp -d '/export/mksysb' '-B' -S 'sys' -t 'rw' -h '10.10.20.0/24' -c '10.10.20.0/24' -r '10.10.20.0/24' ... přidá mountpoint do /etc/exports  
+/etc/xtab ... FS, které jsou namountované na klienty (které používá nfs.mountd)  
 
-## automounter
+## Automounter
 
 automount
 stopsrc -s automount
 
-## nis
+## NIS
 
-chypdom - change nis domain
+chypdom - change NIS domain
 ypset
 
-## ldap
+## LDAP
 
 start-secldapclntd  
 stop-secldapclntd  
 restart-secldapclntd  
 ls-secldapclntd  
 
-/etc/security/ldap/ldap.cfg ... knfiguracni soubor LDAP klienta  
-/etc/ldap.conf ... konfiguracni soubor sudosasu  
+/etc/security/ldap/ldap.cfg ... konfigurační soubor LDAP klienta  
+/etc/ldap.conf ... konfigurační soubor sudoers  
 
-gsk7cmd -keydb -create -db /usr/ldap/etc/clientkey.kdb -pw PASSWD -type cms ... Vytvori certifikacni soubor s klicem  
+gsk7cmd -keydb -create -db /usr/ldap/etc/clientkey.kdb -pw PASSWD -type cms ... vytvoří certifikační soubor s klíčem  
 gsk7cmd -keydb -stashpw -db /usr/ldap/etc/clientkey.kdb -pw PASSWD  
-gsk7cmd -cert -add -db /usr/ldap/etc/clientkey.kdb -pw PASSWD -file FILE.cer -format ascii -label gsnixldap1 -trust enable ... prida certifikat duveryhodneho serveru  
-gsk7cmd -cert -list -db /usr/ldap/etc/clientkey.kdb -pw PASSWD ... vylistuje duveryhodne servery  
+gsk7cmd -cert -add -db /usr/ldap/etc/clientkey.kdb -pw PASSWD -file FILE.cer -format ascii -label gsnixldap1 -trust enable ... přidá certifikát důvěryhodného serveru  
+gsk7cmd -cert -list -db /usr/ldap/etc/clientkey.kdb -pw PASSWD ... vypíše důvěryhodné servery  
 
-idsldapsearch -h gsnixldap1 -D "cn=SI4,cn=Clients,ou=unix,ou=SI4,dc=customers,dc=fr,dc=ibm,dc=com" -w ANTKaf4! -p 636 -Z -K /usr/ldap/etc/clientkey.kdb -P PASSWD -s sub  -b "" objectclass=* ... vylistuje data z ldap serveru  
-mksecldap -c -h gsnixldap1,gsnixldap2 -p 389 -a "cn=SI4,cn=Clients,ou=unix,ou=SI4,dc=customers,dc=fr,dc=ibm,dc=com" -p PASSWD -d "cn=aixdata,ou=unix,ou=SI4,dc=customers,dc=fr,dc=ibm,dc=com" -t 60 -A ldap_auth ... zmeni nastaveni ldap klienta  
+idsldapsearch -h gsnixldap1 -D "cn=SI4,cn=Clients,ou=unix,ou=SI4,dc=customers,dc=fr,dc=ibm,dc=com" -w ANTKaf4! -p 636 -Z -K /usr/ldap/etc/clientkey.kdb -P PASSWD -s sub  -b "" objectclass=* ... vypíše data z LDAP serveru  
+mksecldap -c -h gsnixldap1,gsnixldap2 -p 389 -a "cn=SI4,cn=Clients,ou=unix,ou=SI4,dc=customers,dc=fr,dc=ibm,dc=com" -p PASSWD -d "cn=aixdata,ou=unix,ou=SI4,dc=customers,dc=fr,dc=ibm,dc=com" -t 60 -A ldap_auth ... změní nastavení LDAP klienta  
 
 ibmslapd
 mksecldap
 
-## dhcp
+## DHCP
 
 startsrc -s hdcpcd
 
-## nim
+## NIM
 
-lsnim ... (list of Network Installer Manager) vypise seznam definovanych objektu
-nimclient ... klient nimu
-nim ... master nimu
-nimconfig ... nastaveni nim masteru
+lsnim ... (list of Network Installer Manager) vypíše seznam definovaných objektů
+nimclient ... klient NIM
+nim ... master NIM
+nimconfig ... nastavení NIM masteru
 
 ## Listener
 
@@ -98,17 +98,17 @@ stopsap_argisdb1_00
 stopsap_argisas1_01
 **Status:**
 startsap check
-**Nastaveni a umisteni:**
-/usr/sap/PS1 ... sap adresar
+**Nastavení a umístění:**
+/usr/sap/PS1 ... SAP adresář
 
 ## munin
 
-Bezi na portu 4949
+Běží na portu 4949
 **Start**
 /munin/sbin/munin-node config /munin/etc/munin-node.conf
 **Stop**
 kill -9 $(ps -aef|grep munin|grep -v grep|awk '{print $2}')
-**informace o sluzbe**
+**Informace o službě**
 homepage: [http://munin.projects.linpro.no/](http://munin.projects.linpro.no/)
 
 ## ESM
@@ -125,56 +125,56 @@ homepage: [http://munin.projects.linpro.no/](http://munin.projects.linpro.no/)
 
 hmmon -GQs 1:0 ... informace o zdroji ?
 
-## audit
+## Audit
 
-**start:**
+**Start:**
 /usr/sbin/audit start
-**stop:**
+**Stop:**
 /usr/sbin/audit shutdown
-**status:**
+**Status:**
 ps -ef|grep auditbin
-**info**
-audit query ... ukaze nastaveni  
+**Info**
+audit query ... ukáže nastavení  
 /etc/security/audit/* ... konfigurace  
-auditpr &lt; trail ... vypise systemove udalosti
-auditselect -e "event == FILE_Write && date >= 05/03/99" trail | auditpr -h e,l,R,t,c,r,p,P,h,T -v ... vyselektuje jen eventy FILE_Write  
+auditpr < trail ... vypíše systémové události
+auditselect -e "event == FILE_Write && date >= 05/03/99" trail | auditpr -h e,l,R,t,c,r,p,P,h,T -v ... vybere jen eventy FILE_Write  
 
 ## Proxy - squid
 
 **Start:**
 echo "/usr/sbin/squid -D >/dev/console 2>&1" | at now
 
-## pcpmm - testovaci software na funkcnost stranek
+## pcpmm – testovací software na funkčnost stránek
 
-/usr/lpp/pcpmm/instance/tecad/etc/pcpmmtecad start ... Spousti nejakou cast pcpmm - tecad_logfile
+/usr/lpp/pcpmm/instance/tecad/etc/pcpmmtecad start ... spouští nějakou část pcpmm – tecad_logfile
 
-## [accounting](http://docstore.mik.ua/orelly/networking/puis/ch10_02.htm)
+## [Accounting](http://docstore.mik.ua/orelly/networking/puis/ch10_02.htm)
 
-**start/stop**
-/usr/lib/acct/startup ... spusteni auditovani procesu  
-**configure/info**
-lastcomm ... vypis v minulosti spustench procesu s casem spusteni  
-acctcom ... vypis v minulosti spustenych procesu s informaci o vyuziti cpu/mem  
-/var/adm/pacct ... datovy soubor s informacemi o spustenych procesech v minulosti  
+**Start/stop**
+/usr/lib/acct/startup ... spuštění auditování procesů  
+**Configure/info**
+lastcomm ... výpis v minulosti spuštěných procesů s časem spuštění  
+acctcom ... výpis v minulosti spuštěných procesů s informací o využití CPU/paměti  
+/var/adm/pacct ... datový soubor s informacemi o spuštěných procesech v minulosti  
 /var/adm/acct  
 
 ## RSCT (real scalar cluster technology)
 
-**start**
-startsrc -s ctrmc ... start CSM (Cluste System Management) v /etc/inittab  
-**status**
+**Start**
+startsrc -s ctrmc ... start CSM (Cluster System Management) v /etc/inittab  
+**Status**
 lssrc -g rsct  
 lssrc -g rsct_rm  
-**zdroje/odkazy**
+**Zdroje/odkazy**
 REDBOOKS: A Practical Guide for Resource Monitoring and Control (RMC)  
 http://post.doit.wisc.edu/library/aix51/usr/share/man/info/en_US/a_doc_lib/aixbman/rsct/rsct02.htm  
-**popis soucasti**
+**Popis součástí**
 **CSM resource managers:**
-IBM.DMSRM ... Domaind Management System RM (MS) - ridi INM.ManagedNode, IBM.NodeGroup, IBM.NodeAuthentificate, IBM.DmsCtrl  
+IBM.DMSRM ... Domain Management System RM (MS) – řídí INM.ManagedNode, IBM.NodeGroup, IBM.NodeAuthentificate, IBM.DmsCtrl  
 IBM.HWCTRLRM ... Hardware Control RM (MS)  
 IBM.CSMAgentRM ... CSM Client Resource Agent RM (Nodes)  
 **Reacting to events**
-IBM.ERRM ... Event Esponse RM  
+IBM.ERRM ... Event Response RM  
 IBM.ServiceRM ... Service RM  
 **Monitoring data**
 IBM.FSRM ... Filesystem RM  
@@ -185,9 +185,9 @@ IBM.WLM ... Workload Manager RM
 IBM.AuditRM ... Audit Log RM  
 **Further resource managers**
 IBM.ConfigRM ... Configuration RM  
-**nezarazene**
+**Nezařazené**
 IBM.DRM ... (Lazy daemon)  
 
-## Ostatni
+## Ostatní
 
 [SNA/Communications Server](http://www-01.ibm.com/software/network/commserver/aix/library/publications.html)

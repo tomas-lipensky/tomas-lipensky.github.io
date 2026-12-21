@@ -5,14 +5,14 @@ title: aix
 ## Interni odkazy
 
 [ERRPT](aix-errpt) - errpt chyby  
-[FS](aix-fs) - Souborove systemy, LVM, disky a data  
+[FS](aix-fs) - Souborové systémy, LVM, disky a data  
 [HACMP](aix-hacmp) - HA/clustering  
 [LPAR](aix-lpar) - LPARy, HMC, VIO a virtualizace  
-[MANAGE](aix-manage) - Sprava systemu - uzivatele, balicky, jadro, logy...  
-[NET](aix-net) - Sitove veci  
+[MANAGE](aix-manage) - Sprava systemu - uživatelé, balíčky, jádro, logy...  
+[NET](aix-net) - Síťové věci  
 [NIM](aix-nim)  
 [PRINT](aix-print) - Tisk  
-[SERVICES](aix-services) - Sluzby  
+[SERVICES](aix-services) - Služby  
 [WPAR](aix-wpar)  
 [aix-parts](aix-parts)  
 [aix-testlab](aix-testlab)  
