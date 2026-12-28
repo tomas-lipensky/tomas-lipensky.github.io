@@ -1,17 +1,22 @@
+---
+title: FS.cfg
+---
+
+```conf
 #OWNER;TAG;DRIVE;MODE;LTHR;LSEV;MTHR;MSEV;HTHR;HSEV;WeekdayStart;WeekdayEnd;TimeStart;TimeEnd;
 #
 #Owner	Responsible department / application
 #Tag	Responsible team
-#Drive	Logical drive name (support both drive letter and path name – for drives mounted on a directory name). For example: 
+#Drive	Logical drive name (support both drive letter and path name ï¿½ for drives mounted on a directory name). For example: 
 #	C:
 #	C:\NewLogical
 #	Other possible value is:
-#	LOCAL – for all local drives (WMI drivetype=3)
+#	LOCAL ï¿½ for all local drives (WMI drivetype=3)
 #Mode	MonitoringType: M | P | N
 #	(M: Free MB,
 #	P: Percent Space Free,
 #	N: No Monitoring)
-#LSEV	Severity if disk space is below low threshold – LTHR 
+#LSEV	Severity if disk space is below low threshold ï¿½ LTHR 
 #	Possible values: 
 #	HARMLESS; WARNING; MINOR; CRITICAL; FATAL
 #	If - or empty then WARNING
@@ -19,7 +24,7 @@
 #	Possible values: 
 #	HARMLESS; WARNING; MINOR; CRITICAL; FATAL
 #	If - or empty then MINOR
-#HSEV	Severity if disk space is below high threshold – HTHR 
+#HSEV	Severity if disk space is below high threshold ï¿½ HTHR 
 #	Possible values: 
 #	HARMLESS; WARNING; MINOR; CRITICAL; FATAL
 #	If - or empty then CRITICAL
@@ -33,3 +38,4 @@
 #
 someOWNER;someTAG;LOCAL;P;15;HARMLESS;10;WARNING;5;CRITICAL;0;6;0000;2359
 someOWNER;anotherTAG;G:;M;200;MINOR;50;CRITICAL;20;FATAL;0;6;0000;2359
+```

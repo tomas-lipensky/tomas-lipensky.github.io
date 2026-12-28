@@ -2,12 +2,14 @@
 title: Helm
 ---
 
+{% raw %}
+
 ## Bloky/akce
 
 ### Komentáře
 
 ```yaml
-{{ */ komentář /* }}
+{{ /* komentář */ }}
 ```
 
 ### Define/include
@@ -100,3 +102,5 @@ nindent 4 ... udělá nový řádek a odsazení 4 mezery
 `replace " " "-"` ... nahradí řetězec řetězcem, např. „jsi nej kamarád“ přepíše na „jsi-nej-kamarad“  
 `quote` ... vloží text do dvojitých uvozovek  
 `squote` ... vloží text do jednoduchých uvozovek
+
+{% endraw %}
