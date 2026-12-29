@@ -7,7 +7,7 @@ Seznam programovacích jazyků, se kterými jsem se setkal a používal je na r�
 Nástroje na management vývoje a projektu
 
 [Jira](https://www.atlassian.com/software/jira?_mid=650d1ec8c12a9adeaf0857e0f40fa379&gclid=CKCzusjIr8UCFSXHtAodkkMAQQ)
-TFS - Team Fountation Server
+TFS - Team Foundation Server
 
 ## Reprezentace designu
 
@@ -23,23 +23,23 @@ Team Foundation Version Control
 
 Geany ... rychlé IDE pro Linux a Windows
 Sublime / Visual Studio Code ... jednoduché, nenáročné a rychlé IDE pro Lin/Win/iOS
-Komodo Editor ... umí zvýrazňovat, naseptávat, nabízet funkce, manažovat projekty, ...
+Komodo Editor ... umí zvýrazňovat, našeptávat, nabízet funkce, manažovat projekty, ...
 Eclipse ... IDE - Programátorské prostředí pro vývoj - podpora různých jazyků a doplňků
  JBDS ... JBoss Development Studio - Sada nástrojů postavených na Eclipse od RedHatu, obsahující další balíčky, jako JBoss Tools
- JBoss tools ... sada doplňků pro Eclipse of JBoss projektu
+ JBoss tools ... sada doplňků pro Eclipse od JBoss projektu
 
 ## Porovnávání kódu
 
-tkdiff ... grafické porovnávání souborů, často integrované v IDE
+`tkdiff` ... grafické porovnávání souborů, často integrované v IDE
 meld
 diff
 compare
 
 ## Testování kódu
 
-JUnit ... Testování framework napsaný v Javě - sada nástrojů na testování
-[ Hudson a Unit testy](http://wiki.hudson-ci.org/display/HUDSON/Unit+Test)
-[ Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/Unit+Test) a Unit testy
+JUnit ... Testovací framework napsaný v Javě - sada nástrojů na testování
+[Hudson a Unit testy](http://wiki.hudson-ci.org/display/HUDSON/Unit+Test)
+[Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/Unit+Test) a Unit testy
 
 **[Programovací jazyky](http://www.whoishostingthis.com/resources/programming/):**
  [C](c.html)
@@ -62,7 +62,7 @@ JUnit ... Testování framework napsaný v Javě - sada nástrojů na testován�
   [javascript](javascript.html)
   [mobilní aplikace](mobilap.html)
   [j2ee aplikace](../www/j2ee.html)
-  [Java programování pro web - tutorial na linux zone](http://www.linuxzone.cz/index.phtml?ids=2&amp;idc=179)
+  [Java programování pro web - tutorial na linux zone](http://www.linuxzone.cz/index.phtml?ids=2&idc=179)
 
 ## Infrastruktura pro vývoj produktu
 

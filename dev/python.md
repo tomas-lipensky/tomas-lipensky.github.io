@@ -54,7 +54,7 @@ Jython je implementace Pythonu, celá napsaná v Javě.
 `pip install mitmproxy` ... nainstaluje balíček mitmproxy - buď globálně, nebo do aktivovaného virtuálního prostředí  
 `python3 -m pip install -r requirements.txt` ... instalace z **requirements.txt** souboru  
 `python3.12 -m pip install --user ddgs==1.2` ... jiný způsob instalace balíčku, jen pro daného uživatele  
-[pipx](https://github.com/pypa/pipx) install pycowsay ... nainstaluje knihovnu lokálně pro daného uživatele (nemusí se používat venv)  
+`pipx install pycowsay` ... nainstaluje knihovnu lokálně pro daného uživatele (nemusí se používat venv, [pipx](https://github.com/pypa/pipx))  
 `pipx list` ... seznam nainstalovaných knihoven  
 `pipx run skript parametry` ... spustí Python aplikaci s parametry a nainstalovanými knihovnami  
 [uv](https://pypi.org/project/uv/) ... jeden nástroj na nahrazení pip, poetry, pyenv, twine, virtualenv  
@@ -105,19 +105,19 @@ str, unicode, list, tuple, type(object)
 `repr(32)` ... převede na řetězec pro vývojáře (uzavřený v uvozovkách)  
 `u"á".encode('utf-8')` ... překóduje Unicode do UTF-8  
 
-TTEXT=str([1, 2, "text"])+TEXT ... převede seznam na text a sloučí jej s proměnnou TEXT  
-string.upper("ahoj") ... převede na velká písmena AHOJ  
-string.capitalize("ahoj") ... převede na první velké písmeno Ahoj  
-string.capwords("ahoj pane") ... první písmena budou velká: Ahoj Pane  
-string.center("Ahoj") ... zarovná text na prostředek řádku  
-string.rjust("text", 10) ... zarovná text zprava tak, aby měl 10 znaků  
-string.ljust("text", 10) ... zarovná text zleva tak, aby měl 10 znaků  
-string.zfill('-2',5) ... doplní číslo nulami na 5 pozic  
-TEXT.split() ... rozdělí řetězec na pole, oddělovačem je mezera  
-TEXT.split("\n") ... rozdělí řetězec na pole, oddělovačem je nový řádek  
+`TTEXT=str([1, 2, "text"])+TEXT` ... převede seznam na text a sloučí jej s proměnnou TEXT  
+`string.upper("ahoj")` ... převede na velká písmena AHOJ  
+`string.capitalize("ahoj")` ... převede na první velké písmeno Ahoj  
+`string.capwords("ahoj pane")` ... první písmena budou velká: Ahoj Pane  
+`string.center("Ahoj")` ... zarovná text na prostředek řádku  
+`string.rjust("text", 10)` ... zarovná text zprava tak, aby měl 10 znaků  
+`string.ljust("text", 10)` ... zarovná text zleva tak, aby měl 10 znaků  
+`string.zfill('-2',5)` ... doplní číslo nulami na 5 pozic  
+`TEXT.split()` ... rozdělí řetězec na pole, oddělovačem je mezera  
+`TEXT.split("\n")` ... rozdělí řetězec na pole, oddělovačem je nový řádek  
 
 `TEXT.rstrip()` ... odstraní windowsový znak „\r“  
-`TEYT.strip()` ... ořízne prázdné znaky ze začátku i konce textu  
+`TEXT.strip()` ... ořízne prázdné znaky ze začátku i konce textu  
 `TEXT.find("podtext")` ... najde pozici výskytu řetězce podtext v řetězci TEXT, jinak -1  
 `TEXT.startswith("aaa")` ... vrátí True, pokud řetězec TEXT začíná řetězcem „aaa“  
 `ord('a')` ... vypíše ASCII číslo znaku a  
@@ -130,78 +130,78 @@ TEXT.split("\n") ... rozdělí řetězec na pole, oddělovačem je nový řádek
 `a[2:]=[]` ... odstraní se 2. až poslední prvek pole  
 `a[0:5]=1` ... prvních 5 prvků se nahradí prvkem 1  
 `a[:0]=2` ... přidá 2 na začátek seznamu  
-a[-1] ... poslední prvek pole  
-a[:] ... celý seznam  
-"aa" in B ... vrátí True, pokud je „aa“ prvkem seznamu  
-range(65, 71) ... vytvoří pole s čísly 65–71  
-[filter](http://docs.python.org/library/functions.html#filter)(funkce, pole) ... výstupem jsou prvky pole, které po dosazení do funkce vrátí True  
+`a[-1]` ... poslední prvek pole  
+`a[:]` ... celý seznam  
+`"aa" in B` ... vrátí True, pokud je „aa“ prvkem seznamu  
+`range(65, 71)` ... vytvoří pole s čísly 65–71  
+`filter(funkce, pole)` ... výstupem jsou prvky pole, které po dosazení do funkce vrátí True ([dokumentace](http://docs.python.org/library/functions.html#filter))  
 
-map(abs, range(0,5)) ... vrátí pole, sestávající z návratových hodnot funkce abs z pole range(0,5)  
-reduce(funkce, seznam) ... na dvojici ze seznamu aplikuje funkci. Na výsledek a další prvek aplikuje funkci  
-[ x*x for x in range(4) ] ... vrátí seznam druhých mocnin čísel 0–3  
-[ x*x for x in range(4) if x > 2 ] ... vrátí seznam druhých mocnin čísel 0–3, pokud jsou větší než 2  
-1 in a ... vyhodnotí, zda je 1 obsažena v poli a  
-b=list("Ahoj") ... převede řetězec na pole  
-a+b ... sloučí pole a a b  
-a.append(6) ... přidá 6 na konec pole  
-a.count('b') ... spočítá počet výskytů „b“  
+`map(abs, range(0,5))` ... vrátí pole, sestávající z návratových hodnot funkce abs z pole range(0,5)  
+`reduce(funkce, seznam)` ... na dvojici ze seznamu aplikuje funkci. Na výsledek a další prvek aplikuje funkci  
+`[ x*x for x in range(4) ]` ... vrátí seznam druhých mocnin čísel 0–3  
+`[ x*x for x in range(4) if x > 2 ]` ... vrátí seznam druhých mocnin čísel 0–3, pokud jsou větší než 2  
+`1 in a` ... vyhodnotí, zda je 1 obsažena v poli a  
+`b=list("Ahoj")` ... převede řetězec na pole  
+`a+b` ... sloučí pole a a b  
+`a.append(6)` ... přidá 6 na konec pole  
+`a.count('b')` ... spočítá počet výskytů „b“  
 
-a.extend([1,2,3,4]) ... (totéž jako a[len(a):]=[1,2,3,4]) přidá na konec pole další prvky  
-a.index(3) ... napíše, který index pole obsahuje číslo 3  
-a.index('a') ... napíše, který index pole obsahuje písmeno a  
-a.insert(1, 'b') ... přidá na 2. pozici prvek „b“  
-a.pop(2) ... odebere 2. prvek v poli a vrátí jej jako výstup. Pokud není argument, vrátí poslední  
-a.remove(1) ... odebere ze seznamu první výskyt 1  
-a.reverse() ... přehodí pořadí prvků pole  
-a.sort() ... setřídí pole  
+`a.extend([1,2,3,4])` ... (totéž jako a[len(a):]=[1,2,3,4]) přidá na konec pole další prvky  
+`a.index(3)` ... napíše, který index pole obsahuje číslo 3  
+`a.index('a')` ... napíše, který index pole obsahuje písmeno a  
+`a.insert(1, 'b')` ... přidá na 2. pozici prvek „b“  
+`a.pop(2)` ... odebere 2. prvek v poli a vrátí jej jako výstup. Pokud není argument, vrátí poslední  
+`a.remove(1)` ... odebere ze seznamu první výskyt 1  
+`a.reverse()` ... přehodí pořadí prvků pole  
+`a.sort()` ... setřídí pole  
 
 #### Slovník (asociativní pole, hash)
 
-HASH={} ... definice prázdného slovníku  
-CLOVEK={'jmeno': 'Tomas','vek': 30} ... definice slovníku  
-print CLOVEK['jmeno'] ... výpis prvku ze slovníku  
-CLOVEK['pohlavi']="muz" ... nový prvek  
-keys() ... vrátí všechny klíče slovníku  
-has_key(x) ... vrátí pravdu/nepravdu, pokud je x klíčem slovníku  
+`HASH={}` ... definice prázdného slovníku  
+`CLOVEK={'jmeno': 'Tomas','vek': 30}` ... definice slovníku  
+`print CLOVEK['jmeno']` ... výpis prvku ze slovníku  
+`CLOVEK['pohlavi']="muz"` ... nový prvek  
+`keys()` ... vrátí všechny klíče slovníku  
+`has_key(x)` ... vrátí pravdu/nepravdu, pokud je x klíčem slovníku  
 
 #### Číslo
 
-CISLO = 7 / 2 ... celočíselné dělení  
-CISLE = 7 % 2 ... modulo po celočíselném dělení  
-CISLO= 3.13**2 ... 3.13 na druhou  
-a += 1 ... stejně jako a = a + 1  
-a < b <= 3 ... řetězení podmínek  
-int(3.14) ... převede text (číslo) na celočíselnou hodnotu  
+`CISLO = 7 / 2` ... celočíselné dělení  
+`CISLE = 7 % 2` ... modulo po celočíselném dělení  
+`CISLO= 3.13**2` ... 3.13 na druhou  
+`a += 1` ... stejně jako a = a + 1  
+`a < b <= 3` ... řetězení podmínek  
+`int(3.14)` ... převede text (číslo) na celočíselnou hodnotu  
 
-float(2) ... převede číslo na reálné číslo  
-hes(100) ... převede číslo do šestnáctkové soustavy  
-abs(-5) ... absolutní hodnota  
-sqrt(4) ... odmocnina  
-pow(2,3) ... (power) třetí mocnina čísla 2  
-max(1,2,3,4,5) ... maximum  
-min(1,2,3,4,5) ... minimum  
-round(3.1444,2) ... zaokrouhlení na dvě desetinná místa  
+`float(2)` ... převede číslo na reálné číslo  
+`hex(100)` ... převede číslo do šestnáctkové soustavy  
+`abs(-5)` ... absolutní hodnota  
+`sqrt(4)` ... odmocnina  
+`pow(2,3)` ... (power) třetí mocnina čísla 2  
+`max(1,2,3,4,5)` ... maximum  
+`min(1,2,3,4,5)` ... minimum  
+`round(3.1444,2)` ... zaokrouhlení na dvě desetinná místa  
 
 #### Logické proměnné
 
-not ( 1 == 1 ) ... negace => false  
-1 == 1 ... rovnost = True  
-1 > 2 ... větší než = False  
-2 < 1 ... menší než  
-1 != 1 ... nerovno  
-2 >= 1 ... větší nebo rovno  
+`not ( 1 == 1 )` ... negace => false  
+`1 == 1` ... rovnost = True  
+`1 > 2` ... větší než = False  
+`2 < 1` ... menší než  
+`1 != 1` ... nerovno  
+`2 >= 1` ... větší nebo rovno  
 
-2 <= 1 ... menší nebo rovno  
-1 == 2 or 1 < 2 ... nebo  
-1 == 2 and 1 < 2 ... a  
-bool(1) ... převede na True  
+`2 <= 1` ... menší nebo rovno  
+`1 == 2 or 1 < 2` ... nebo  
+`1 == 2 and 1 < 2` ... a  
+`bool(1)` ... převede na True  
 
 ### Podmínky, cykly a funkce try
 
-pass ... prázdné tělo pro if/while/for, např. pro testovací účely  
+`pass` ... prázdné tělo pro if/while/for, např. pro testovací účely  
 
-break ... skočí na konec smyčky (např. while či for)  
-continue ... skočí na začátek smyčky  
+`break` ... skočí na konec smyčky (např. while či for)  
+`continue` ... skočí na začátek smyčky  
 
 Podmíněné provedení příkazu:  
 Jednoduchá prázdná podmínka – splněná vždy, nic se neprovede:
@@ -253,13 +253,12 @@ Cyklus for přiřadí postupně do proměnné i jednotlivé prvky pole:
 For i in pole:
     příkazy
 ```
-
-for i in range(5) ... provede kroky pro 0, 1, 2, 3, 4  
+`for i in range(5)` ... provede kroky pro 0, 1, 2, 3, 4  
 
 Cyklus for-else přiřadí postupně do proměnné i jednotlivé prvky pole a provede s nimi příkazy1, poté příkazy2:
 
 ```python
-For i in pole:
+for i in pole:
     příkazy1
 else:
     příkazy2
@@ -276,13 +275,13 @@ finally:
     příkazy3
 ```
 
-except ValueError: ... když nastane chyba hodnoty  
+`except ValueError:` ... když nastane chyba hodnoty  
 
-except NameError: ... když nastane chyba názvu proměnné  
-except ZeroDivisoinError: ... když dojde k dělení nulou  
-except (ValueError, IOError): ... když nastane chyba hodnoty nebo vstupu  
-except (TypeError, RuntimeError): ... když je chybný typ proměnné nebo chyba za běhu  
-raise NameError, "Informace k výjimce" ... vyvolání výjimky daného typu  
+`except NameError:` ... když nastane chyba názvu proměnné  
+`except ZeroDivisionError:` ... když dojde k dělení nulou  
+`except (ValueError, IOError):` ... když nastane chyba hodnoty nebo vstupu  
+`except (TypeError, RuntimeError):` ... když je chybný typ proměnné nebo chyba za běhu  
+`raise NameError, "Informace k výjimce"` ... vyvolání výjimky daného typu  
 
 Vlastní výjimky:
 
@@ -343,24 +342,24 @@ except MyError, e:
 `import [os](http://docs.python.org/library/os.html)` ... knihovna umožňující využívat možnosti OS (proměnné prostředí atd.)  
 `import [command](http://docs.python.org/library/commands.html)` ... knihovna pro práci s příkazovou řádkou  
 `import [math](http://docs.python.org/library/math.html)` ... importování mátematických funkcí a konstant  
-`import adresar.knihovna` ... importuje knihovna.py z podadresáře z cesty. Adresář musí obsahovat soubor **init**.py – i prázdný  
+`import adresar.knihovna` ... importuje knihovna.py z podadresáře z cesty. Adresář musí obsahovat soubor `__init__.py` – i prázdný  
 
-from adresar.soubor1 import * .... naimportuje ze souboru soubor1.py všechny funkce; nemusí se pak spouštět adresar.soubor1.funkce, ale jen funkce  
-from adresar import soubor ... funkce se spouští soubor.funkce()  
-os.path.isfile("aaa.py") ... vrátí true/false, pokud je aaa.py soubor  
-os.environ.get("PATH") ... načte systémovou proměnnou PATH  
-import [sys](http://docs.python.org/library/sys.html) ... knihovna umožňující přístup k některým proměnným interpretu Python  
-sys.getdefaultencoding() ... získá výchozí kódování znaků  
-import java.lang.System as system ... importuje funkce z knihovny java.lang.System a bude se na ně odkazovat jako na system (např. system.getProperty())  
+`from adresar.soubor1 import *` ... naimportuje ze souboru soubor1.py všechny funkce; nemusí se pak spouštět adresar.soubor1.funkce, ale jen funkce  
+`from adresar import soubor` ... funkce se spouští soubor.funkce()  
+`os.path.isfile("aaa.py")` ... vrátí true/false, pokud je aaa.py soubor  
+`os.environ.get("PATH")` ... načte systémovou proměnnou PATH  
+`import sys` ... knihovna umožňující přístup k některým proměnným interpretu Python ([dokumentace](http://docs.python.org/library/sys.html))  
+`sys.getdefaultencoding()` ... získá výchozí kódování znaků  
+`import java.lang.System as system` ... importuje funkce z knihovny java.lang.System a bude se na ně odkazovat jako na system (např. system.getProperty())  
 
 import java.util as util  
 import java.io as javaio  
-dir(string) ... seznam funkcí v knihovně string  
-type(string.count) ... napíše typ prvku (funkce) count z knihovny string  
-print string.find.**doc** ... napíše popis funkce find z knihovny string  
-print string.find.**name** ... vrátí jméno funkce  
-return ... okamžitě ukončí funkci  
-return 0 ... ukončí funkci a vrátí 0  
+`dir(string)` ... seznam funkcí v knihovně string  
+`type(string.count)` ... napíše typ prvku (funkce) count z knihovny string  
+`print string.find.__doc__` ... napíše popis funkce find z knihovny string  
+`print string.find.__name__` ... vrátí jméno funkce  
+`return` ... okamžitě ukončí funkci  
+`return 0` ... ukončí funkci a vrátí 0  
 
 Definice funkce: následují řádky funkce začínající minimálně jednou mezerou. Příkazy funkce jsou všechny řádky se stejným odsazením (doporučují se minimálně 4 mezery), parametr2 je nepovinný:
 
@@ -370,41 +369,41 @@ def FUNKCE1 (parametr1, parametr2=0):
     příkazy
 ```
 
-def FUNKCE2 (*parametry): for a in parametru: print parametry ... definice funkce s variabilním počtem parametrů  
-def FUNKCE3 (**aspole): for  i in aspole.keys(): print i, " : ", aspole[i] ... definice funkce s asociativním polem  
-FUNKCE1(parametr1=1, parametr2=2) ... volání funkce se jmény parametrů  
-print FUNKCE1.**doc**
-FUNKCE2(1,3,5,6) ... volání funkce  
-FUNKCE3(a="pismeno A", b="pismeno B")  
-soucet = lambda a,b: a+b ... definice „krátké“ neboli lambda funkce  
+`def FUNKCE2 (*parametry): for a in parametry: print a` ... definice funkce s variabilním počtem parametrů  
+`def FUNKCE3 (**aspole): for i in aspole.keys(): print i, " : ", aspole[i]` ... definice funkce s asociativním polem  
+`FUNKCE1(parametr1=1, parametr2=2)` ... volání funkce se jmény parametrů  
+`print FUNKCE1.__doc__`
+`FUNKCE2(1,3,5,6)` ... volání funkce  
+`FUNKCE3(a="pismeno A", b="pismeno B")`  
+`soucet = lambda a,b: a+b` ... definice „krátké“ neboli lambda funkce  
 
 ### Modul [sys](http://docs.python.org/library/sys.html)
 
-AAA=sys.argv[0] ... první argument z volání programu  
-len(sys.argv) ... počet argumentů  
-sys.platform ... ukáže OS  
-sys.version ... verze OS  
-sys.path ... ukáže cesty  
+`AAA=sys.argv[0]` ... první argument z volání programu  
+`len(sys.argv)` ... počet argumentů  
+`sys.platform` ... ukáže OS  
+`sys.version` ... verze OS  
+`sys.path` ... ukáže cesty  
 
 ### Modul [os](http://docs.python.org/library/os.html)
 
-os.path.exists("/bbb/aaa") ... vrátí true, pokud soubor/adresář existuje  
-os.path.isfile('/a.txt') ... vrátí true, pokud soubor existuje  
-os.environ.get('PATH") ... vrátí obsah proměnné prostředí  
+`os.path.exists("/bbb/aaa")` ... vrátí true, pokud soubor/adresář existuje  
+`os.path.isfile('/a.txt')` ... vrátí true, pokud soubor existuje  
+`os.environ.get('PATH')` ... vrátí obsah proměnné prostředí  
 
 ### Modul java.lang.System - jython
 
-system.getProperty('line.separator') ... získá hodnotu proměnné line.separator  
+`system.getProperty('line.separator')` ... získá hodnotu proměnné line.separator  
 
 ### Modul java.io - jython
 
-propsfile = java.io.FileInputStream("./properties.conf") ... vytvoří odkaz na soubor  
+`propsfile = java.io.FileInputStream("./properties.conf")` ... vytvoří odkaz na soubor  
 
 ### Modul java.util - jython
 
-props = java.util.Properties() ... definice proměnné prop jako javovského objektu s nastavením  
-props.load(propsfile) ... načte soubor; dvojice typu A=B jsou uloženy jako objekty  
-print props.getProperty("A") ... vypíše hodnotu A  
+`props = java.util.Properties()` ... definice proměnné prop jako javovského objektu s nastavením  
+`props.load(propsfile)` ... načte soubor; dvojice typu A=B jsou uloženy jako objekty  
+`print props.getProperty("A")` ... vypíše hodnotu A  
 
 ### Modul [re](http://docs.python.org/library/re.html)
 
@@ -416,15 +415,15 @@ Práce s řetězci
 
 ### Knihovna pexpect
 
-ssh = pexpect.spawn ('ssh -i /home/a/key user@server') ... definice příkazu, odešle příkaz, čeká na odezvu  
-ssh.expect (['Password:','password:']) ... pokud odezva obsahuje password nebo Password  
-ssh.sendline ('heslo') ... odešle heslo  
-ssh sendline ('uname -n') ... odešle příkaz uname -n  
-ssh.interact ... přepne do interaktivního režimu  
+`ssh = pexpect.spawn ('ssh -i /home/a/key user@server')` ... definice příkazu, odešle příkaz, čeká na odezvu  
+`ssh.expect (['Password:','password:'])` ... pokud odezva obsahuje password nebo Password  
+`ssh.sendline ('heslo')` ... odešle heslo  
+`ssh.sendline ('uname -n')` ... odešle příkaz uname -n  
+`ssh.interact()` ... přepne do interaktivního režimu  
 
 ### Knihovna time
 
-time.sleep(60) ... počká 60 sekund  
+`time.sleep(60)` ... počká 60 sekund  
 
 ## Grafika
 
@@ -480,7 +479,7 @@ class Pes_vyje(Pes):
         return 1
 ```
 
-isinstance(fido, Pes) ... vrátí 1, pokud je fido instancí třídy Pes, a 0, když jí není  
+`isinstance(fido, Pes)` ... vrátí 1, pokud je fido instancí třídy Pes, a 0, když jí není  
 
 ### Google App Engine
 

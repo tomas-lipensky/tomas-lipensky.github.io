@@ -4,13 +4,13 @@ title: PHP
 
 ## Externí odkazy
 
-[uk3.php.ne](uk3.php.ne)  
+[uk3.php.net](http://uk3.php.net)  
 [http://www.w3schools.com/php/default.asp](http://www.w3schools.com/php/default.asp) ... PHP na w3schools  
 
 ## Proměnné
 
 `$A=1;` ... definice a přiřazení proměnné  
-`ß` ... vrátí délku znaku  
+`strlen($A)` ... vrátí délku znaku  
 
 ## Bezpečnost
 

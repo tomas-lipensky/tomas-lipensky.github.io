@@ -1,5 +1,5 @@
 ---
-title: [WebSphere Application Server](was.html) - jython
+title: "[WebSphere Application Server](was.html) - jython"
 ---
 
 ## Externí odkazy

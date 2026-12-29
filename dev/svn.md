@@ -7,94 +7,96 @@ title: Subversion
 [Subversion](http://artis.imag.fr/~Xavier.Decoret/resources/svn/index.html)  
 [Kniha Version Control with Subversion](http://svnbook.red-bean.com/)
 
-svn help ... seznam příkazů SVNka  
-svnadmin help ... seznam příkazů SVNADMINa  
+`svn help` ... seznam příkazů SVN  
+`svnadmin help` ... seznam příkazů SVNADMIN  
 
 ## Konfigurace SVN
 
-~/.subversion/config ... Globální nastavení proměnných klienta SVN  
-echo "diff-cmd = tkdiff" >> ~/.subversion/config ... nastavení grafického diff programu  
-~/.subversion/server ... Globální nastavení pro server  
+`~/.subversion/config` ... globální nastavení proměnných klienta SVN  
+`echo "diff-cmd = tkdiff" >> ~/.subversion/config` ... nastavení grafického diff programu  
+`~/.subversion/server` ... globální nastavení pro server  
 
 ## SVN server
 
 ### Spuštění a konfigurace SVN serveru
 
-svnserve ... spuštění SVN serveru, který nabízí SVN databázi na portu 3690  
-svnserve -d -r /svn ... spustí svn server jako démon, svn repozitář je /svn  
-WebDAV ... WebDAV poskytuje SVN repozitář přes http protokol.  
-davfs2, fusedav ... Umožní na Linuxu namountovat WebDAV repozitář jako FS  
-$SVN/conf/passwd ... definice uživatelů  
-$SVN/conf/svnserve.conf ... konfigurace svn serveru
+`svnserve` ... spuštění SVN serveru, který nabízí SVN databázi na portu 3690  
+`svnserve -d -r /svn` ... spustí SVN server jako démon, SVN repozitář je /svn  
+WebDAV ... WebDAV poskytuje SVN repozitář přes protokol HTTP.  
+`davfs2`, `fusedav` ... umožní na Linuxu připojit WebDAV repozitář jako souborový systém  
+`$SVN/conf/passwd` ... definice uživatelů  
+`$SVN/conf/svnserve.conf` ... konfigurace SVN serveru
 
 ### Vytvoření SVN repozitáře
 
-svnadmin create /home/user/projekt1 ... vytvoří databazi produjtu v adresari /home/user/projekt1  
-svn mkdir file:///home/user/projekt1/verze1 ... vytvoří adresar vezre1 v /home/user/projekt1  
-svn import soubor file:*/home/user/projekt1/verze1 ... naimportuje soubor do file:*/home/user/projekt1/verze1  
-svnadmin create /home/user/projekt2 ... vytvoří databazi produjtu v adresari /home/user/projekt2  
-svn import adresar file:*/home/user/projekt2/verze1 ... naimportuje adresar i s podadresarema do file:*/home/user/projekt2  
+`svnadmin create /home/user/projekt1` ... vytvoří databázi projektu v adresáři /home/user/projekt1  
+`svn mkdir file:///home/user/projekt1/verze1` ... vytvoří adresář verze1 v /home/user/projekt1  
+`svn import soubor file:///home/user/projekt1/verze1` ... naimportuje soubor do file:///home/user/projekt1/verze1  
+`svnadmin create /home/user/projekt2` ... vytvoří databázi projektu v adresáři /home/user/projekt2  
+`svn import adresar file:///home/user/projekt2/verze1` ... naimportuje adresář i s podadresáři do file:///home/user/projekt2/verze1  
 
-==konfigurace WebDAV==
+### Konfigurace WebDAV
 
 ```
 LoadModule dav_module         modules/mod_dav.so
 LoadModule dav_svn_module     modules/mod_dav_svn.so
-&lt;Location /svn&gt;
+<Location /svn>
 
 	DAV svn
 	SVNParentPath D:/svn
-&lt;/Location&gt;
+</Location>
 ```
 
-### Záloha a oprava SVN repozitare
+### Záloha a oprava SVN repozitáře
 
-svnadmin dump /svn > backup.svn.dumpfile ... zazálohování SVN repozitare do dump souboru  
-svnadmin load /svn < backup.svn.dumpfile ... obnovení zálohovaného SVN repozitáře z dump souboru  
-svnadmin recover ... opravi poskozenou Berkley DB SVN repozitare  
+`svnadmin dump /svn > backup.svn.dumpfile` ... zazálohování SVN repozitáře do dump souboru  
+`svnadmin load /svn < backup.svn.dumpfile` ... obnovení zálohovaného SVN repozitáře z dump souboru  
+`svnadmin recover` ... opraví poškozený Berkeley DB SVN repozitář  
 
 ## SVN klient
 
-### Ziskani kodu - checkout
+### Získání kódu - checkout
 
-svn co file:*/home/user/projekt2/verze1 ... (prvotni stazeni projektu) vytvoří adresar verze2 a stahne do nej vse z repozitare file:*/home/user/projekt2/verze1  
-svn checkout http:*server/user/projekt1 . ... vytvoří adresar projekt1 a stahne do nej vse z repozitare http:*server/user/projekt1 do aktuálního adresare  
-svn co svn+ssh://1.2.3.4/project/a adresar ... stahne kompletni adresar project/a z ssh lokace (svn serveru) do adresare adresar (nikoli do projekt/a)  
+`svn co file:///home/user/projekt2/verze1` ... (prvotní stažení projektu) vytvoří adresář verze1 a stáhne do něj vše z repozitáře file:///home/user/projekt2/verze1  
+`svn checkout http://server/user/projekt1 .` ... vytvoří adresář projekt1 a stáhne do něj vše z repozitáře http://server/user/projekt1 do aktuálního adresáře  
+`svn co svn+ssh://1.2.3.4/project/a adresar` ... stáhne kompletní adresář project/a z SSH lokace (SVN serveru) do adresáře adresar (nikoli do project/a)  
 
-### Listovani, informace a porovnani objeku na lokale a repozitari
+### Listování, informace a porovnání objektů na lokále a v repozitáři
 
-svn ls file:///home/user/projekt2/verze1 ... vylistuje adresar v repozitari  
-svn list --verbose file:///home/user/projekt1/verze1 ... vylistuje adresar v repozitari i s detaily  
-svn status ... porovna lokalni verze a verze v repzitari a napise jejich status  
+`svn ls file:///home/user/projekt2/verze1` ... vylistuje adresář v repozitáři  
+`svn list --verbose file:///home/user/projekt1/verze1` ... vylistuje adresář v repozitáři i s detaily  
+`svn status` ... porovná lokální verze a verze v repozitáři a napíše jejich status  
 
-svn diff ... výpise zmeny v zouborech oproti repozitari  
-svn diff soubor --diff-cmd tkdiff ... graficke prohlizeni zmen  
-svn info readme.txt ... informace o souboru readme.txt (revize atd.)  
+`svn diff` ... vypíše změny v souborech oproti repozitáři  
+`svn diff soubor --diff-cmd tkdiff` ... grafické prohlížení změn  
+`svn info readme.txt` ... informace o souboru readme.txt (revize atd.)  
 
-### Aktualizace zmen kodu a nahrani kodu do repozitare
+### Aktualizace změn kódu a nahrání kódu do repozitáře
 
-svn commit soubor -m "komentar" ... updatuje soubor na SVN serveru (ktery je nadefinovan v .svn) (vytvoří se pomoci checkout)  
-svn ci soumor -m "dalsi commit" ... updatuje soubor na SVN serveru
-svn add soubbor -m "komentar" ... prida soubor do repozitare, (ktery je nadefinovan v .svn - vytvoří se pomoci checkout), ktery tam jeste neexistuje  
-svn mv A B ... presune soubor A na B (v podstate udela cp + rm)  
-svn rename A B ... prejmenuje soubor A na B (stejne jako svn ren, svn move, svn mv)  
+`svn commit soubor -m "komentar"` ... updatuje soubor na SVN serveru (který je nadefinovaný v .svn, vytvoří se pomocí checkout)  
+`svn ci soubor -m "dalsi commit"` ... updatuje soubor na SVN serveru  
+`svn add soubor` ... přidá do repozitáře soubor, který tam ještě neexistuje (repozitář je nadefinovaný v .svn, vytvoří se pomocí checkout)  
+`svn mv A B` ... přesune soubor A na B (v podstatě udělá cp + rm)  
+`svn rename A B` ... přejmenuje soubor A na B (stejné jako svn ren, svn move, svn mv)  
 
-svn resolve ... vyresi konflikty mezi lokalni verzi a verzi v repozitari  
-svn rm soubor ... smaze soubor v repozitari i na lokale  
-svn update ... updatuje lokalni soboru v aktuálním adresari a podadresarich z SVN serveru (data pro svn server se ctou z .svn)  
-svn update -r 20 ... update lokalni verze podle repository na revizi c. 20  
+`svn resolve` ... vyřeší konflikty mezi lokální verzí a verzí v repozitáři  
+`svn rm soubor` ... smaže soubor v repozitáři i na lokále  
+`svn update` ... updatuje lokální soubory v aktuálním adresáři a podadresářích ze SVN serveru (data pro SVN server se čtou z .svn)  
+`svn update -r 20` ... update lokální verze podle repozitáře na revizi č. 20  
 
 ### Vlastnosti souboru v SVN
 
-svn propset ... nastavi vlastnosti pro jednotlive soubory (například ze se ingoruji SVNkem, ci keywords - doplnení textu misto $promenne$, napr. $id$)  
-svn propget install.txt ... ukaze vlastnosti u souboru install.txt  
-svn proplist * ... vylistuje promenne k urcitym objektum, například ke vsem souborum  
+`svn propset` ... nastaví vlastnosti pro jednotlivé soubory (například že se ignorují SVNkem, či keywords - doplnění textu místo $promenne$, např. $id$)  
+`svn propget install.txt` ... ukáže vlastnosti u souboru install.txt  
+`svn proplist *` ... vylistuje proměnné k určitým objektům, například ke všem souborům  
 
-### Vytvoření TAGu z TRUNK vetve
+### Vytvoření TAGu z TRUNK větve
 
-cd /path/to/project  
-svn mkdir tags  
-svn copy trunk/ tags/before-change  
-svn commit -m "Tagged version before switching to Qt" tags/  
+```bash
+cd /path/to/project
+svn mkdir tags
+svn copy trunk/ tags/before-change
+svn commit -m "Tagged version before switching to Qt" tags/
 cd /tmp/
-svn checkout file:///home/user/svn/project/tags/before-qt
+svn checkout file:///home/user/svn/project/tags/before-change
+```

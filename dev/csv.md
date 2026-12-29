@@ -1,6 +1,6 @@
 # CSV
 
-Comma separated values, koncovka .csv
+Comma Separated Values, koncovka .csv
 
 ```csv
 klíč1,klíč2,klíč3

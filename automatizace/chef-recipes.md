@@ -45,13 +45,13 @@ tnode=Chef::Node.load(node.name)
 
 [registry_key](https://docs.chef.io/resource_registry_key.html) ... změny windows registru
 
-```chef
+```ruby
 ohai 'reload' do
   action :reload
 end
 ```
 
-```
+```ruby
 windows_package "aaa aaa" do
   package_name "aaa aaa"
   source "url/aaa.msi"
@@ -60,14 +60,14 @@ windows_package "aaa aaa" do
 end
 ```
 
-```
+```ruby
 remote_file "#{localfilepath}" do
   source "#{url}"
   action :create_if_missing
 end
 ```
 
-```
+```ruby
 windows_batch 'unzip_tsm_images' do
   code <<-EOH
   "C:\\Program Files\\7-Zip\\7z.exe" x #{localfilepath}  -oC:\\ -r -y
@@ -76,20 +76,20 @@ windows_batch 'unzip_tsm_images' do
 end
 ```
 
-```
+```ruby
 windows_path 'C:\Perl64\bin' do
   action :add
 end
 ```
 
-```
+```ruby
 execute 'create_ico_folder' do
   command 'mkdir /tmp/ico'
   not_if { File.exists?("/tmp/ico") }
 end
 ```
 
-```
+```ruby
 bash 'set file permissions' do
   cwd '/tmp/ico/backup_deploy'
   code <<-EOF
@@ -102,7 +102,7 @@ bash 'set file permissions' do
 end
 ```
 
-```
+```ruby
 template "/busapps/rexu/100/_lgi/exploitsm/conf/#{node_name_lower}_rbckeur0" do
   source 'journal_key.erb'
   owner "root"
@@ -111,7 +111,7 @@ template "/busapps/rexu/100/_lgi/exploitsm/conf/#{node_name_lower}_rbckeur0" do
 end
 ```
 
-```
+```ruby
 powershell_script 'Run KMS Client' do
         code <<-EOH
         cscript "$env:windir\\system32\\slmgr.vbs" -skms #{node[:kms][:server_name]}:#{node[:kms][:server_port]}
@@ -120,7 +120,7 @@ powershell_script 'Run KMS Client' do
 end
 ```
 
-```
+```ruby
 file "#{arg1}" do
     user "root"
     group "root"
@@ -131,7 +131,7 @@ file "#{arg1}" do
     end
 ```
 
-```
+```ruby
 ruby_block 'display build timestamp attribute value' do
     block do
       puts "OK: build timestamp attribute is already set to : #{checkOriginalInstallationDate}, nothing to do."

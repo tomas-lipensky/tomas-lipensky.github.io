@@ -2,6 +2,8 @@
 title: github
 ---
 
+{% raw %}
+
 ## Repozitáře
 
 [.github](https://dev.to/jajera/understanding-the-github-repository-2fpj) repozitář - šablony pro celou organizaci  
@@ -15,15 +17,15 @@ title: github
 
 ### Runner
 
-VERSION=2.311.0 curl -o actions-runner.tar.gz -L "https://github.com/actions/runner/releases/download/v${VERSION}/actions-runner-linux-x64-${VERSION}.tar.gz"  
-tar xzf ./actions-runner-linux.tar.gz && rm ./actions-runner-linux.tar.gz  
-./config.sh --url https://github.com/VFCZ-Digital/cicd-automation --token XXXX --runnergroup '' --name runner-1 --unattended --labels aws --replace  
-sudo ./svc.sh install ... instalace služby  
-sudo ./svc.sh start ... spuštění služby  
+`VERSION=2.311.0 curl -o actions-runner.tar.gz -L "https://github.com/actions/runner/releases/download/v${VERSION}/actions-runner-linux-x64-${VERSION}.tar.gz"`  
+`tar xzf ./actions-runner-linux.tar.gz && rm ./actions-runner-linux.tar.gz`  
+`./config.sh --url https://github.com/VFCZ-Digital/cicd-automation --token XXXX --runnergroup '' --name runner-1 --unattended --labels aws --replace`  
+`sudo ./svc.sh install` ... instalace služby  
+`sudo ./svc.sh start` ... spuštění služby  
 
 ### Struktura
 
-definuje se v .github/workflows, napr. build_workflow.yml
+definuje se v `.github/workflows`, např. build_workflow.yml
 
 ```yaml
 name: JMENO
@@ -62,15 +64,15 @@ $![matrix](matrix.version) ... provede krok několikrát, doplní data ze sekce 
 
 #### on
 
-push.branches: -master, 'releases/**' ... nastavení push requestu v určitých GIT větvích  
-pull_request.branches: - master, develop ... pull requesty  
-workflow_dispach: ... manuální spouštění  
+`push.branches: -master, 'releases/**'` ... nastavení push requestu v určitých GIT větvích  
+`pull_request.branches: - master, develop` ... pull requesty  
+`workflow_dispach:` ... manuální spouštění  
 
 #### workflow_call
 
 [workflow_call](https://docs.github.com/en/actions/using-workflows/reusing-workflows)
 
-```
+```yaml
 inputs:
   config-path:
     required: true
@@ -94,21 +96,21 @@ concurency.cancel-in-progress: true
 
 ### job
 
-runs_on: ubuntu-latest ... na jakém agentoviúworkeru job pojede  
+`runs_on: ubuntu-latest` ... na jakém agentoviúworkeru job pojede  
 
-outputs: ... vystupy  
+`outputs:` ... výstupy  
 outputs.vystup1: $![ steps.step1.outputs]( steps.step1.outputs.proměnná )  
 
-if: github.ref_name == 'master' ... podmínka pro spuštění jobu  
+`if: github.ref_name == 'master'` ... podmínka pro spuštění jobu  
 
-stragegy: ... strategie  
+`stragegy:` ... strategie  
 strategy.matrix.target: [dev, stage, prod]  
 
 permissions:  
 permissions.contents: read  
 permissions.pull-requests: write  
 
-uses: octo-org/another-repo/.github/workflows/workflow.yml@v1 ... volání jiného workflow  
+`uses: octo-org/another-repo/.github/workflows/workflow.yml@v1` ... volání jiného workflow  
 uses.with.config-path: .github/configdata.yml  
 uses.secrets:envPAT: $![ secrets]( secrets.envPAT )  
 
@@ -119,8 +121,8 @@ steps:
 #### run
 
 spustí příkaz, nebo příkazy  
-shell: bash ... volba shellu, kde se to supustí  
-echo "## Test Summary" >> $GITHUB_STEP_SUMMARY ... výstup do Job summary  
+`shell: bash` ... volba shellu, kde se to supustí  
+`echo "## Test Summary" >> $GITHUB_STEP_SUMMARY` ... výstup do Job summary  
 echo "image_tag=$![ github]( github.run_id)" >> $GITHUB_ENV ... výstup do GitHub proměnné pro další joby, nebo stepy  
 echo $![ env]( env.image_tag ) ... pozdější použití proměnné  
 
@@ -133,7 +135,7 @@ env.GITHUB_TOKEN: $![secrets](secrets.token)
 
 uses: actions/cache@v1.2.1  
 with:  
-with.path: ~/.m2 ... ve kterém adresáři se cachuje. ~/.m2 pro maven, **/node_modules pro node  
+`with.path: ~/.m2` ... ve kterém adresáři se cachuje. ~/.m2 pro maven, **/node_modules pro node  
 with.key: $![ runner]( runner.os )-cache  
 with.restore-keys: ""  
 
@@ -162,3 +164,5 @@ with.password: $![ secrets]( secrets.DOCKER_PWD )
 with.context: .  
 with.push: true  
 with.tags: aa/bb:cc
+
+{% endraw %}

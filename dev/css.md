@@ -33,15 +33,17 @@ pre.code {font-size:8pt;padding:0.5em;border:1px dashed #000;color:Black;overflo
 
 nebo:
 
-```
+```html
 &lt;P style="font-size: 12pt; color: fuchsia"&gt;
 ```
 
 ## Příklady
 
+```html
 <pre style="font-size:8pt;padding:0.5em;border:1px dashed #000;color:Black;overflow:visible|
 font-size:8pt;padding:0.5em;border:1px dashed #000;color:Black;overflow:visible
 </code>
+```
 
 <pre styyle="font-size:120%;|
 font-size:120%;

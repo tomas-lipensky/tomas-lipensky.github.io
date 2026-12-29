@@ -14,7 +14,7 @@ title: Java
 
 ### .java
 
-javac hello.java ... zkompiluje zdrojový kód hello.java do hello.class  
+`javac hello.java` ... zkompiluje zdrojový kód hello.java do hello.class  
 
 `javadoc` ... dokumentace k Javě  
 
@@ -36,42 +36,42 @@ javac hello.java ... zkompiluje zdrojový kód hello.java do hello.class
 
 ## Proměnné
 
-char x; ... (Character) Unicode znak, 2 bajty  
-byte znak='a'; ... (Byte) bajt, -128 - 127  
-short x; ... krátké číslo, 2 bajty -32768 - 32767  
+`char x;` ... (Character) Unicode znak, 2 bajty  
+`byte znak='a';` ... (Byte) bajt, -128 - 127  
+`short x;` ... krátké číslo, 2 bajty -32768 - 32767  
 
-int x; ... integer, celé číslo, 4 bajty -2.147.483.648 - 2.147.483.647  
-long x; ... celé velké číslo, 8 bajtů, -9.223.372.036.854.775.808 &#341; 9.223.372.036.854.775.807  
-float r = 125.36f; ... reálné číslo, 4 bajty, -1.4*10^-45 - 3.4*10^38  
-double r; ... reálné dvojnásobné číslo, 8 bajtů, 4.9*10^-324 - 1.7*10^308  
-boolean b; ... 0, 1 - lež/pravda  
-x = (int)8.2 ... konverze na celé číslo  
-final float Pi=3.14; ... definice konstanty (nelze měnit)  
+`int x;` ... integer, celé číslo, 4 bajty -2.147.483.648 - 2.147.483.647  
+`long x;` ... celé velké číslo, 8 bajtů, -9.223.372.036.854.775.808 až 9.223.372.036.854.775.807  
+`float r = 125.36f;` ... reálné číslo, 4 bajty, -1.4*10^-45 - 3.4*10^38  
+`double r;` ... reálné dvojnásobné číslo, 8 bajtů, 4.9*10^-324 - 1.7*10^308  
+`boolean b;` ... 0, 1 - lež/pravda  
+`x = (int)8.2` ... konverze na celé číslo  
+`final float Pi=3.14;` ... definice konstanty (nelze měnit)  
 
-## Operatory
+## Operátory
 
-(, ) ... seskupovani (priorita 16)  
-A++ [--) ... A=A+1 (priorita 15)  
-*, /, % ... matematické operace * a /, modulo (priorita 14)  
-+, - ... matematické operace + a - (priorita 13)  
-= ... prirazeni (priorita 3)  
-A+=B, [*=, -=, /=] ... A=A+B (priorita 3)  
-A==3 [!=] ... A je (neni) rovno 3 (priorita 10)  
-A&lt;=3 (&gt;=,&lt;,&gt;) ... A je vetsi rovno (mensi rovno, vetsi, mensi) (priorita 11)  
+`(, )` ... seskupování (priorita 16)  
+`A++ (--)` ... A=A+1 (priorita 15)  
+`*, /, %` ... matematické operace * a /, modulo (priorita 14)  
+`+, -` ... matematické operace + a - (priorita 13)  
+`=` ... přiřazení (priorita 3)  
+`A+=B, [*=, -=, /=]` ... A=A+B (priorita 3)  
+`A==3 [!=]` ... A je (není) rovno 3 (priorita 10)  
+`A<=3 (>=,<,>)` ... A je větší nebo rovno (menší nebo rovno, větší, menší) (priorita 11)  
 
-!A ... Negace vyroku A, vysledek vyrok (priorita 15)  
-A&lt&lt1, &gt;&gt;, &gt;&gt;&gt; ... bitovy posun o jednu pozici do leva u promenne A, do prava se zachovanim znamenka, do prava (priorita 12)  
-A && B ... plati vyrok A a zarovan B (priorita 6)  
-A || B ... plati vyrok A a nebo B (priorita 5)  
-A & B ... bitova operace a 1100 & 1001 = 1000 (priorita 9)  
+`!A` ... negace výroku A, výsledek je výrok (priorita 15)  
+`A<<1, >>, >>>` ... bitový posun o jednu pozici doleva u proměnné A, doprava se zachováním znaménka, doprava (priorita 12)  
+`A && B` ... platí výrok A a zároveň B (priorita 6)  
+`A || B` ... platí výrok A nebo B (priorita 5)  
+`A & B` ... bitová operace AND: 1100 & 1001 = 1000 (priorita 9)  
 
-A ^ B ... bitova operace nebo 1100 & 1001 = 1101 (priorita 8)  
-A | B ... bitova operace XOR 1100 & 1001 = 0101 (priorita 7)  
+`A ^ B` ... bitová operace XOR: 1100 ^ 1001 = 0101 (priorita 8)  
+`A | B` ... bitová operace OR: 1100 | 1001 = 1101 (priorita 7)  
 
-## Podminky, cykly
+## Podmínky, cykly
 
-if (podminka) {} else {}  
-(podminka) ? příkazy_pokua_pravda : příkazy_pokud_lez;
+if (podmínka) {} else {}  
+(podmínka) ? příkazy_pokud_pravda : příkazy_pokud_lež;
 
 ```java
 switch (promenna) {
@@ -87,22 +87,22 @@ default:
 }
 ```
 
-for (pocitadlo;podminka;zmena_pocitadla) {}  
+for (počítadlo;podmínka;změna_počítadla) {}  
 
-while (podminka) {}  
-continue; ... Preskoci zbytek cyklu while, ci for a vrati se na začátek na vyhodnocovani podminky  
-break; ... Vyskoci z cyklu for nebo while  
+while (podmínka) {}  
+`continue;` ... přeskočí zbytek cyklu while či for a vrátí se na začátek k vyhodnocení podmínky  
+`break;` ... vyskočí z cyklu for nebo while  
 
-## Tridy, objekty, funkce
+## Třídy, objekty, funkce
 
-Definice tridy: cat trida.java
+Definice třídy: cat trida.java
 
 ```java
 public class trida {
 int a; }
 ```
 
-Deklarace objektu tridy pokus: cat pokus.java
+Deklarace objektu třídy pokus: cat pokus.java
 
 ```java
 public class pokus {
@@ -114,7 +114,7 @@ public class pokus {
 }
 ```
 
-Tridy mohou obsahovat i funkce, ktere umi pracovat s promennymy v objektu danne tridy:
+Třídy mohou obsahovat i funkce, které umějí pracovat s proměnnými v objektu dané třídy:
 
 ```java
 public class trida {
@@ -128,7 +128,7 @@ public class trida {
 }
 ```
 
-Deklarace objektu tridy pokus: cat pokus.java
+Deklarace objektu třídy pokus: cat pokus.java
 
 ```java
 public class pokus {
@@ -142,19 +142,19 @@ public class pokus {
 
 ## Funkce
 
-Integer.toString(12) ... prevede celociselnou hodnotu na string  
+`Integer.toString(12)` ... převede celočíselnou hodnotu na string  
 
-Math.Random() ... Vygeneruje pseudonahodne cislo  
+`Math.Random()` ... vygeneruje pseudonáhodné číslo  
 (int)[^1]
 
-[^1]: Math.random()*6+1 ... prevede realne nahodne cislo na celociselne  
+[^1]: `Math.random()*6+1` ... převede reálné náhodné číslo na celočíselné  
 
 ## Příklady
 
 ## Hello.java
 
 ```java
-class hello (
+class hello {
   public static void main (String[] args){
     System.out.println("Hello World");
   }
@@ -177,7 +177,7 @@ public class apHello extends java.applet.Applet {
 ```html
 &lt;BODY&gt;
 &lt;APPLET code="appletHello.class" width="100" height="30" align="left"&gt;
-aplet appletHello.class není podporovan prohlizecem
+aplet appletHello.class není podporován prohlížečem
 &lt;/APPLET&gt;
 &lt;/BODY&gt;
 &lt;/HTML&gt;

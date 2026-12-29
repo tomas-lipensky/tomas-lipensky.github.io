@@ -4,69 +4,69 @@ title: Perl - Regularní výrazy
 
 ## Akce s regulárními znaky
 
-$RETEZEC =~ s/TEXT1/TEXT2/; ... zamění první výskyt TEXT1 na řádku textem TEXT2  
-$RETEZEC =~ s/TEXT1/TEXT2/g; ... zamění každý výskyt TEXT1 na řádku textem TEXT2  
-$RETEZEC =~ s/TEXT1/TEXT2/gi; ... zamění každý výskyt text1 (nerozlišuje velká/malá písmena) na řádku textem TEXT2  
-if( m/TEXT/ ) ... Vyhledávání pomocí regulárních znaků  
+`$RETEZEC =~ s/TEXT1/TEXT2/;` ... zamění první výskyt TEXT1 na řádku textem TEXT2  
+`$RETEZEC =~ s/TEXT1/TEXT2/g;` ... zamění každý výskyt TEXT1 na řádku textem TEXT2  
+`$RETEZEC =~ s/TEXT1/TEXT2/gi;` ... zamění každý výskyt text1 (nerozlišuje velká/malá písmena) na řádku textem TEXT2  
+`if( m/TEXT/ )` ... Vyhledávání pomocí regulárních znaků  
 
 ## Metaznaky
 
-| ... zacatek retezce  
-$ ... konec retezce  
-. ... any character except newline  
-a* ... vyskyt znaku a 0 krat nebo vicekrat  
-+ ... vyskyt znaku a 1 krat nebo vicekrat  
-? ... match 0 or 1 times; or: shortest match  
-a? ... zero or one as (i.e., optional a)  
-repetition? ... same as repetition but the shortest match is taken  
-| ... alternativa  
-( ) ... grouping; storing  
-[ ] ... mnozina znaku  
-[abc] 	libovalny ze znaku: abc  
-[0-9] 	Libovlany ze znaky 0 az 9 podle asci tabulky  
-[\-]	znak pomlcka  
-[\n]	znak novy radek  
-[^abc] 	cokoliv, krome znaku abc  
-a{3} ... znak a 3x po sobe  
-a{2,} ... znak a alespon 2x po sobe  
-a{2,3} ... znak a 2x az 3x  
-\ ... quote or special  
+`^` ... začátek řetězce  
+`$` ... konec řetězce  
+`.` ... libovolný znak kromě nového řádku  
+`a*` ... výskyt znaku a 0krát nebo vícekrát  
+`+` ... výskyt znaku a 1krát nebo vícekrát  
+`?` ... výskyt 0krát nebo 1krát; nebo: nejkratší shoda  
+`a?` ... nula nebo jedno a (tj. nepovinné a)  
+`repetition?` ... totéž co opakování, ale bere se nejkratší shoda  
+`|` ... alternativa  
+`( )` ... seskupení; uložení do paměti  
+`[ ]` ... množina znaků  
+`[abc]` ... libovolný ze znaků: abc  
+`[0-9]` ... libovolný znak od 0 do 9 podle ASCII tabulky  
+`[\-]` ... znak pomlčka  
+`[\n]` ... znak nový řádek  
+`[^abc]` ... cokoliv kromě znaků abc  
+`a{3}` ... znak a 3× po sobě  
+`a{2,}` ... znak a alespoň 2× po sobě  
+`a{2,3}` ... znak a 2× až 3×  
+`\` ... zrušení speciálního významu znaku, nebo začátek speciální sekvence  
 
-## Specialni lomitkove znaky
+## Speciální lomítkové znaky
 
-\t ... tabulator  
-\n ... novy radek  
-\r ... navrat na zacatek radku (CR)  
-\xhh ... znak pode sestnactkoveho kodu hh  
-\b ...word boundary  
-\B ... not a word boundary  
-\w ... slovni znak - ekvivalent [a-zA-Z_]  
-\W ... ne slovni znak  
-\s ... prazdny znak (mezera, tabulator, novy radek)  
-\S ... znak, jez není prazdny znak  
-\d ... ciselny znak - ekvivalent [0-9]  
-\D ... Neciselny znak  
+`\t` ... tabulátor  
+`\n` ... nový řádek  
+`\r` ... návrat na začátek řádku (CR)  
+`\xhh` ... znak podle šestnáctkového kódu hh  
+`\b` ... hranice slova  
+`\B` ... není hranice slova  
+`\w` ... slovní znak - ekvivalent `[a-zA-Z_]`  
+`\W` ... ne slovní znak  
+`\s` ... prázdný znak (mezera, tabulátor, nový řádek)  
+`\S` ... znak, jenž není prázdný znak  
+`\d` ... číselný znak - ekvivalent `[0-9]`  
+`\D` ... nečíselný znak  
 
-### Příklady regularnich znaku
+### Příklady regulárních znaků
 
-abc ... abc (that exact character sequence, but anywhere in the string)
-^abc ... abc at the beginning of the string
-abc$ ... abc at the end of the string
-a|b ... either of a and b
-^abc|abc$ ... the string abc at the beginning or at the end of the string
-ab{2,4}c ... an a followed by two, three or four bs followed by a c
-ab{2,}c ... an a followed by at least two bs followed by a c
-ab*c ... an a followed by any number (zero or more) of bs followed by a c
-ab+c ... an a followed by one or more bs followed by a c
-ab?c ... an a followed by an optional b followed by a c; that is, either abc or ac
-a.c ... an a followed by any single character (not newline) followed by a c
-a\.c ... a.c exactly
-[abc] ... any one of a, b and c
-[Aa]bc ... either of Abc and abc
-[abc]+ ... any (nonempty) string of as, bs and cs (such as a, abba, acbabcacaa)
-[^abc]+ ... any (nonempty) string which does not contain any of a, b and c (such as defg)
-\d\d ... any two decimal digits, such as 42; same as \d{2}
-\w+ ... a word: a nonempty sequence of alphanumeric characters and low lines (underscores), such as foo and 12bar8 and foo_1
-100\s*mk ...the strings 100 and mk optionally separated by any amount of white space (spaces, tabs, newlines)
-abc\b ...	abc when followed by a word boundary (e.g. in abc! but not in abcd)
-perl\B ... perl when not followed by a word boundary (e.g. in perlert but not in perl stuff)
+`abc` ... abc (přesně tato posloupnost znaků, ale kdekoliv v řetězci)  
+`^abc` ... abc na začátku řetězce  
+`abc$` ... abc na konci řetězce  
+`a|b` ... a nebo b  
+`^abc|abc$` ... řetězec abc na začátku nebo na konci řetězce  
+`ab{2,4}c` ... a následované dvěma, třemi nebo čtyřmi b a poté c  
+`ab{2,}c` ... a následované alespoň dvěma b a poté c  
+`ab*c` ... a následované libovolným počtem (nula a více) b a poté c  
+`ab+c` ... a následované jedním nebo více b a poté c  
+`ab?c` ... a následované nepovinným b a poté c; tedy abc nebo ac  
+`a.c` ... a následované jedním libovolným znakem (kromě nového řádku) a poté c  
+`a\.c` ... přesně a.c  
+`[abc]` ... jeden ze znaků a, b nebo c  
+`[Aa]bc` ... Abc nebo abc  
+`[abc]+` ... libovolný neprázdný řetězec složený ze znaků a, b a c (např. a, abba, acbabcacaa)  
+`[^abc]+` ... libovolný neprázdný řetězec, který neobsahuje žádný ze znaků a, b a c (např. defg)  
+`\d\d` ... libovolné dvě desítkové číslice, např. 42; totéž co `\d{2}`  
+`\w+` ... slovo: neprázdná posloupnost alfanumerických znaků a podtržítek, např. foo, 12bar8 a foo_1  
+`100\s*mk` ... řetězce 100 a mk oddělené libovolným počtem bílých znaků (mezery, tabulátory, nové řádky)  
+`abc\b` ... abc, za kterým následuje hranice slova (např. v abc!, ale ne v abcd)  
+`perl\B` ... perl, za kterým nenásleduje hranice slova (např. v perlert, ale ne v perl stuff)  

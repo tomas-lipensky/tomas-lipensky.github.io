@@ -58,7 +58,7 @@ barvy: |-
 
 ## Operátory
 
-`velikost: ![ required "Je potřeba zadat velikost" .Values]( required "Je potřeba zadat velikost" .Values.velikost )` ... validace, zda je proměnná definovaná
+`velikost: {{ required "Je potřeba zadat velikost" .Values.velikost }}` ... validace, zda je proměnná definovaná
 
 ```yaml
 {{- if not (has .Values.lidi "Tom") }}
@@ -94,7 +94,7 @@ barvy: |-
 
 `cat "ahoj" "muj" "kamaráde"` ... spojí texty do jednoho řetězce, tedy „ahoj můj kamaráde“  
 `indent 2` ... udělá odsazení textu dvěma mezerami  
-nindent 4 ... udělá nový řádek a odsazení 4 mezery  
+`nindent 4` ... udělá nový řádek a odsazení 4 mezery  
 `randAlphaNum` používá znaky 0-9, a-z a A-Z  
 `randAlpha` používá znaky a-z a A-Z  
 `randNumeric` používá znaky 0-9  

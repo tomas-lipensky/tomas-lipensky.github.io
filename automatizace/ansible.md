@@ -2,6 +2,8 @@
 title: ansible
 ---
 
+{% raw %}
+
 ## Odkazy
 
 [galaxy.ansible.com](https://galaxy.ansible.com/) ... veřejná knihovna rolí  
@@ -87,3 +89,5 @@ in LIST ... (boolean) – je prvek obsažen v seznamu?
 ## Filtry Jinja2
 
 `{{ secrets | to_nice_yaml( width=150, explicit_start=True, explicit_end=True) }}` ... naformátuje datový objekt do YAML
+
+{% endraw %}

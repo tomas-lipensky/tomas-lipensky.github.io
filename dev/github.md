@@ -28,10 +28,10 @@ title: github
 
 ### Adresářová struktura
 
-.github/agents/*.agent.md  
-.github/instructions/*.instructions.md  
-.github/prompts/*.prompt.md ... předdefinované prompty  
-.github/copilot-instructions.md ... instrukce, které si Copilot přečte při jakémkoli promptu v repozitáři  
+`.github/agents/*.agent.md`  
+`.github/instructions/*.instructions.md`  
+`.github/prompts/*.prompt.md` ... předdefinované prompty  
+`.github/copilot-instructions.md` ... instrukce, které si Copilot přečte při jakémkoli promptu v repozitáři  
 
 ### Prompty
 
@@ -60,24 +60,24 @@ Convert the current file from json to yaml format
 
 ### Zkratky VS Code Copilotu
 
-ctrl-enter ... otevře okno pro doplňování kódu  
+`ctrl-enter` ... otevře okno pro doplňování kódu  
 
 ## Repozitáře
 
-.github ... speciální repozitář, který slouží jako vzor pro nové repozitáře  
+`.github` ... speciální repozitář, který slouží jako vzor pro nové repozitáře  
 
 ### Konfigurační soubory v repozitáři
 
-.github/ISSUE_TEMPLATE/ ... vzory pro Issues  
-.github/workflows/ ... Definice GitHub akcí  
-.github/dependabot.yml ... konfigurace pro Dependabot  
-.github/CODEOWNERS ... určuje skupiny, které budou automaticky přidávány jako vlastníci kódu  
-.github/PULL_REQUEST_TEMPLATE.md ... vzor pro pull request  
-.github/CONTRIBUTING.md ... pravidla pro přispěvatele do repozitáře  
-.github/SECURITY.md ... popis bezpečnostních pravidel  
-.github/SUPPORT.md ... popis kanálů, jak žádat o podporu  
-.github/FUNDING.md ... vytvoří "Sponzor" tlačítko viditelné nahoře, seznam odkazů na sponzorské platformy  
-.github/linters/
+`.github/ISSUE_TEMPLATE/` ... vzory pro Issues  
+`.github/workflows/` ... definice GitHub akcí  
+`.github/dependabot.yml` ... konfigurace pro Dependabot  
+`.github/CODEOWNERS` ... určuje skupiny, které budou automaticky přidávány jako vlastníci kódu  
+`.github/PULL_REQUEST_TEMPLATE.md` ... vzor pro pull request  
+`.github/CONTRIBUTING.md` ... pravidla pro přispěvatele do repozitáře  
+`.github/SECURITY.md` ... popis bezpečnostních pravidel  
+`.github/SUPPORT.md` ... popis kanálů, jak žádat o podporu  
+`.github/FUNDING.md` ... vytvoří "Sponzor" tlačítko viditelné nahoře, seznam odkazů na sponzorské platformy  
+`.github/linters/`
 
 ## GH - GitHub CLI
 
@@ -90,19 +90,20 @@ ctrl-enter ... otevře okno pro doplňování kódu
 `gh org list` ... seznam organizací  
 `gh pr list` ... seznam pull requestů  
 `gh pr view 462` ... zobrazí PR 462  
-`gr pr review 8 -a -R https://github.com/organizace/repozitar` ... schválí pull request v daném repu  
+`gh pr review 8 -a -R https://github.com/organizace/repozitar` ... schválí pull request v daném repu  
 `gh pr merge 462` ... sloučí PR 462  
 `gh run list` ... seznam běhů akcí  
 `gh workflow list` ... seznam akcí - workflow  
 
 ### GH API
 
-gh api -X GET 'orgs/MYORG/teams/TEAM/members' -F per_page=100 --paginate --ca --jq '[.[].login] | map("involves:\(.)") | join(" ")' ... volání API; token neřeším stejně jako v cURLu, ke zpracování použiji nativní jq  
-gh api "orgs/MYORG/teams?per_page=150" ... seznam týmů  
-gh api teams/17505467 ... informace o týmu s ID týmu xxx  
+`gh api -X GET 'orgs/MYORG/teams/TEAM/members' -F per_page=100 --paginate --ca --jq '[.[].login] | map("involves:\(.)") | join(" ")'` ... volání API; token neřeším stejně jako v cURLu, ke zpracování použiji nativní jq  
+`gh api "orgs/MYORG/teams?per_page=150"` ... seznam týmů  
+`gh api teams/17505467` ... informace o týmu s ID 17505467  
 
 ### GH CLI v GH Akcích
 
+{% raw %}
 ```yaml
 steps:
   - name: Auto-merge nových PR
@@ -120,3 +121,4 @@ steps:
   env:
     GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
 ```
+{% endraw %}
