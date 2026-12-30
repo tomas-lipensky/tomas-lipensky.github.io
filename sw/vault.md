@@ -4,14 +4,14 @@ title: HashiCorp Vault
 
 ## API
 
-https://SERVER.cz:8200/ui/vault/storage/raft ... ukáže seznam nodů a který je aktivní  
-/v1/sys/health ... stav o zdraví služby  
+`https://SERVER.cz:8200/ui/vault/storage/raft` ... ukáže seznam nodů a který je aktivní  
+`/v1/sys/health` ... stav o zdraví služby  
 
 ### Autentifikace
 
-curl --request POST --data '{"role_id":"aaa","secret_id":"bbb"}' http://127.0.0.1:8200/v1/auth/approle/login ... pomocí App Role získá token  
-curl --header "X-Vault-Token: AAA"  http://127.0.0.1:8200/v1/auth/approle/role/my-role/role-id ... vypíše role_id pro my_role  
-curl --insecure -H "X-Vault-Request: true" -H "X-Vault-Token: AAA" "https://127.0.0.1:8200/v1/KVv2/data/cesta/cesta" ... čtení secretů z Vaultu typu Secrets v2, z cesty cesta/cesta  
+`curl --request POST --data '{"role_id":"aaa","secret_id":"bbb"}' http://127.0.0.1:8200/v1/auth/approle/login` ... pomocí App Role získá token  
+`curl --header "X-Vault-Token: AAA" http://127.0.0.1:8200/v1/auth/approle/role/my-role/role-id` ... vypíše role_id pro my-role  
+`curl --insecure -H "X-Vault-Request: true" -H "X-Vault-Token: AAA" "https://127.0.0.1:8200/v1/KVv2/data/cesta/cesta"` ... čtení secretů z Vaultu typu Secrets v2, z cesty cesta/cesta  
 
 ## CLI
 
@@ -30,8 +30,8 @@ curl --insecure -H "X-Vault-Request: true" -H "X-Vault-Token: AAA" "https://127.
 `vault secret list` ... seznam všech secret engineů  
 `vault list auth/token/accessors` ... seznam všech tokenů  
 `vault list identity/entity/id` ... seznam entit  
-`vault list identity/entity-alias/id` ... seznam entit  
-`vault auth list` ... seznam autentifikačních mechanizmů  
+`vault list identity/entity-alias/id` ... seznam aliasů entit  
+`vault auth list` ... seznam autentifikačních mechanismů  
 `vault auth enable -path="userpass-test" userpass` ... povolí autentifikaci userpass  
 `vault login -method=userpass user=tomas` ... přihlášení pomocí userpass  
 `vault policy list` ... seznam policy  
@@ -40,9 +40,9 @@ curl --insecure -H "X-Vault-Request: true" -H "X-Vault-Token: AAA" "https://127.
 `vault write -format=json identity/entity name="bob-smith" policies="base" metadata=organization="ACME Inc."  metadata=team="QA"` ... vytvoří entitu  
 `vault write identity/entity-alias name="bob" canonical_id=$(cat entity_id.txt)  mount_accessor=$(cat accessor_test.txt)  custom_metadata=account="Tester Account"` ... vytvoří entity alias  
 `vault audit enable file file_path=/var/log/vault.txt` ... zapne auditing  
-vault event subscribe kv-v2/data-write  
-wss://VAULT:8200/v1/sys/events/subscribe/kv-v2/data-write  
-wscat -H "X-Vault-Token: $(vault print token)" --connect 'ws://127.0.0.1:8200/v1/sys/events/subscribe/kv-v2/data-write?json=true'  
+`vault event subscribe kv-v2/data-write`  
+`wss://VAULT:8200/v1/sys/events/subscribe/kv-v2/data-write`  
+`wscat -H "X-Vault-Token: $(vault print token)" --connect 'ws://127.0.0.1:8200/v1/sys/events/subscribe/kv-v2/data-write?json=true'`  
 
 ### Práce se secrety a hodnotami
 

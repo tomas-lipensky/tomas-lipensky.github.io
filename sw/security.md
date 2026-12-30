@@ -4,7 +4,7 @@ title: Security
 
 ## Externí odkazy
 
-[Lets encrypt](https://letsencrypt.org) – autorita vydávající SSL/TLS certifikáty zdarma  
+[Let's Encrypt](https://letsencrypt.org) – autorita vydávající SSL/TLS certifikáty zdarma  
 [MD5 online decryptor](http://www.hashkiller.co.uk/md5-decrypter.aspx) na jednoduchá hesla  
 [SHA-1 online decryptor](http://www.hashkiller.co.uk/sha1-decrypter.aspx) na jednoduchá hesla  
 [Mozilla wiki – security part](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS)  
@@ -25,53 +25,53 @@ důvěryhodná, nebo intermediate – zřetězená – CA ověřená kořenovou 
 
 ## Klíčenky:
 
-KEY.sth ... Stash soubor – soubor, kde je zakódováno heslo k privátním klíčům v kdb  
-KEY.kdb ... Key DataBase – databáze SSL klíčů – public i private klíče  
-keystore.jks ... Java Keystore
-keystore.p12 ... Klíčenka ve formátu PKCS12  
+`KEY.sth` ... Stash soubor – soubor, kde je zakódováno heslo k privátním klíčům v kdb  
+`KEY.kdb` ... Key DataBase – databáze SSL klíčů – public i private klíče  
+`keystore.jks` ... Java Keystore  
+`keystore.p12` ... Klíčenka ve formátu PKCS12  
 
 ## Typy kódování
 
 DER ... Distinguished Encoding Rules ... binární forma  
 PEM ... Privacy Enhanced Mail = certifikát v base64 podobě a uzavřený -----BEGIN xxx----- a -----END xxx-----  
-PKCS12 neboli PFX ... binární formát pro ukládání více klíčů, či certifikátů chránněné heslem  
+PKCS12 neboli PFX ... binární formát pro ukládání více klíčů, či certifikátů chráněné heslem  
 
 ## Typy souborů
 
-key.csr ... Certificate Signing Request – žádost o certifikaci certifikátu  
-key.key ... Private key  
-key.crt ... certifikát v textové podobě PEM nebo v binární podobě DER  
-key.cer ... certifikát textové podobě, PEM nebo v binární podobě DER  
-key.pem ... certifikát v PEM kódování (X.509) v base64/ASCII podobě  
-key.der ... certifikát v binární podobě zakódovaný pomocí DER  
-keystore.p12 ... klíčenka s certifikáty a klíči v PKCS#12  
-keystore.pfx ... klíčenka s certifikáty a klíči v PKCS#12  
-.p7b, .p7c ... PKCS#7 – zakódováno v base64/ASCII podobě  
+`key.csr` ... Certificate Signing Request – žádost o certifikaci certifikátu  
+`key.key` ... Private key  
+`key.crt` ... certifikát v textové podobě PEM nebo v binární podobě DER  
+`key.cer` ... certifikát v textové podobě, PEM nebo v binární podobě DER  
+`key.pem` ... certifikát v PEM kódování (X.509) v base64/ASCII podobě  
+`key.der` ... certifikát v binární podobě zakódovaný pomocí DER  
+`keystore.p12` ... klíčenka s certifikáty a klíči v PKCS#12  
+`keystore.pfx` ... klíčenka s certifikáty a klíči v PKCS#12  
+`.p7b`, `.p7c` ... PKCS#7 – zakódováno v base64/ASCII podobě  
 
 ## Práce s SSL klíči – GS Kit
 
-[gsk7cmd](http://publib.boulder.ibm.com/infocenter/wmqv6/v6r0/index.jsp?topic=/com.ibm.mq.amqzag.doc/fa16160_.htm) -cert -import -db /tmp/key1.kdb -target /tmp/key2.kdb -pw HESLO1 -target_pw HESLO2 -label JMENO_V_KDB1 -new_label JMENO_V_KDB2 ... import certifikátu JMENO_V_KDB1 z KDB1 do KDB2  
-gsk7cmd -cert -extract -db /tmp/key.kdb -pw HESLO -label POPIS -target /tmp/key.cer ... export certifikátu z KDB  
-gsk7cmd -cert -list -db /tmp/key.kdb -pw HESLO ... seznam certifikátů v KDB  
-gsk7cmd -cert -details -db /tmp/key.kdb -pw HESLO -label JMENO_CERTIFIKATU ... info o certifikátu JMENO_CERTIFIKATU v KDB
+[`gsk7cmd`](http://publib.boulder.ibm.com/infocenter/wmqv6/v6r0/index.jsp?topic=/com.ibm.mq.amqzag.doc/fa16160_.htm) `-cert -import -db /tmp/key1.kdb -target /tmp/key2.kdb -pw HESLO1 -target_pw HESLO2 -label JMENO_V_KDB1 -new_label JMENO_V_KDB2` ... import certifikátu JMENO_V_KDB1 z KDB1 do KDB2  
+`gsk7cmd -cert -extract -db /tmp/key.kdb -pw HESLO -label POPIS -target /tmp/key.cer` ... export certifikátu z KDB  
+`gsk7cmd -cert -list -db /tmp/key.kdb -pw HESLO` ... seznam certifikátů v KDB  
+`gsk7cmd -cert -details -db /tmp/key.kdb -pw HESLO -label JMENO_CERTIFIKATU` ... info o certifikátu JMENO_CERTIFIKATU v KDB
 
 ## Práce s SSL klíči – ikeyman
 
 ## Práce s klíči pomocí keytool
 
-keytool -genkey -alias mydomain -keyalg RSA -keystore keystore.jks -keysize 2048 ... vygeneruje dvojici klíčů v klíčence – RSA o velikosti 2048  
-keytool -certreq -alias mydomain -keystore keystore.jks -file mydomain.csr ... Vytvoří z klíče žádost o ověření CA  
-keytool -import -trustcacerts -alias root -file Thawte.crt -keystore keystore.jks ... naimportuje zřetězený, kořenový, nebo ověřený certifikát  
-keytool -printcert -v -file mydomain.crt ... ověří certifikát  
-keytool -list -v -keystore keystore.jks ... vypíše seznam certifikátů v klíčence  
+`keytool -genkey -alias mydomain -keyalg RSA -keystore keystore.jks -keysize 2048` ... vygeneruje dvojici klíčů v klíčence – RSA o velikosti 2048  
+`keytool -certreq -alias mydomain -keystore keystore.jks -file mydomain.csr` ... vytvoří z klíče žádost o ověření CA  
+`keytool -import -trustcacerts -alias root -file Thawte.crt -keystore keystore.jks` ... naimportuje zřetězený, kořenový, nebo ověřený certifikát  
+`keytool -printcert -v -file mydomain.crt` ... ověří certifikát  
+`keytool -list -v -keystore keystore.jks` ... vypíše seznam certifikátů v klíčence  
 
 ## Práce s openssl
 
 [Užitečné příklady openssl příkazů](https://www.sslshopper.com/article-most-common-openssl-commands.html)  
 
-`openssl s_client -showcerts -connect www.domain.com:443 -servername domena.com` ... stáhne a ukáže SSL/TLS certifikát z HTTPS serveru a navázaž SSL komunikaci, pomocí SNI požádá o certifikát k domena.com  
+`openssl s_client -showcerts -connect www.domain.com:443 -servername domena.com` ... stáhne a ukáže SSL/TLS certifikát z HTTPS serveru a naváže SSL komunikaci, pomocí SNI požádá o certifikát k domena.com  
 `openssl s_client -showcerts -cert cert.cer -key cert.key -connect www.domain.com:443` ... jako předtím, ale používá zadaný klientský klíč  
-`echo n | openssl s_client -showcerts -connect www.domain.com:443 | openssl x509 -text` ... ukáže všechny záznamy o certifikátu, včetně expirece  
+`echo n | openssl s_client -showcerts -connect www.domain.com:443 | openssl x509 -text` ... ukáže všechny záznamy o certifikátu, včetně expirace  
 
 `openssl genrsa -out server.key 2048` ... vytvoření privátního klíče  
 `openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -sha256 -days 365 -nodes` ... interaktivní generování self-signed veřejného klíče pro HTTPS komunikaci, nodes – nekóduje privátní klíč  
@@ -95,7 +95,7 @@ keytool -list -v -keystore keystore.jks ... vypíše seznam certifikátů v klí
 
 ### RSA
 
-`openssl genrsa -des3 -out server.key 1024` ... generování privátního RSA klíče, délka 1024 bytů, kódování DES  
+`openssl genrsa -des3 -out server.key 1024` ... generování privátního RSA klíče, délka 1024 bitů, kódování DES  
 `openssl req -new -key server.key -out server.csr` ... generování CSR (žádosti o ověření) z privátního klíče  
 `openssl rsa -in privateKey.key -check` ... kontrola RSA klíče, jestli je validní  
 `cp server.key server.key.org; openssl rsa -in server.key.org -out server.key` ... odstranění passphrase z klíče  
@@ -112,8 +112,8 @@ Aby bylo možné komunikaci rozšifrovat, je nutné vědět privátní klíč. T
 #### Firefox
 
 Z Firefoxu lze privátní klíč získat následující [procedurou](https://jimshaver.net/2015/02/11/decrypting-tls-browser-traffic-with-wireshark-the-easy-way/):  
-Linux, MaxOS: export SSLKEYLOGFILE=~/path/to/sslkeylog.log  
-Windows: Computer properties > System Properties > Advance system settings > Environment Variables > add new value "SSLKEYLOGFILE" with the path.  
+Linux, macOS: `export SSLKEYLOGFILE=~/path/to/sslkeylog.log`  
+Windows: Computer properties > System Properties > Advanced system settings > Environment Variables > add new value "SSLKEYLOGFILE" with the path.  
 restartujte Firefox s touto proměnnou.
 
 #### JVM

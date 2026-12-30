@@ -8,17 +8,17 @@ Apache ANT - program, který je alternativou pro make pro javovské aplikace. M�
 
 ## Minimální definice
 
-&lt;?xml version="1.0" encoding="iso-8859-2" standalone="yes"&gt; ... definice xml dokumentu  
-&lt;project name="minimální projekt" basedir="." default="pozdrav"&gt; ... celý dokument musí být uzavřen ve značkách projekt  
-&lt;target name="pozdrav"&gt; ... definice cíle. Musí existovat alespoň 1 cíl - výchozí, který je u parametru default ve značce project  
-&lt;!-- Vypíše pozdrav --&gt; ... komentář  
-&lt;echo message="Ahoj"\&gt; ... Výpis na obrazovku  
-&lt;/target&gt; ... ukončení cíle  
-&lt;/project&gt; ... ukončení projektu  
+`<?xml version="1.0" encoding="iso-8859-2" standalone="yes"?>` ... definice XML dokumentu  
+`<project name="minimální projekt" basedir="." default="pozdrav">` ... celý dokument musí být uzavřen ve značkách `project`  
+`<target name="pozdrav">` ... definice cíle. Musí existovat alespoň 1 cíl – výchozí, který je u parametru `default` ve značce `project`  
+`<!-- Vypíše pozdrav -->` ... komentář  
+`<echo message="Ahoj"/>` ... výpis na obrazovku  
+`</target>` ... ukončení cíle  
+`</project>` ... ukončení projektu  
 
 ## Základní příkazy ANTu
 
-&lt;project name="a" depends="b,c"&gt; ... definice cíle, název je povinný, závislosti jsou nepovinné. Závislosti provedou akce b a c před akcí a  
+`<project name="a" depends="b,c">` ... definice cíle, název je povinný, závislosti jsou nepovinné. Závislosti provedou akce b a c před akcí a  
 
 ### Příklad projektu na WebSphere
 
@@ -42,4 +42,4 @@ Apache ANT - program, který je alternativou pro make pro javovské aplikace. M�
 </project>
 ```
 
-&lt;property name="applicationName" value="APP1"&gt;
+`<property name="applicationName" value="APP1"/>`

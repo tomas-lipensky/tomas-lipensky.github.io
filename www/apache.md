@@ -4,8 +4,8 @@ title: Apache http server / IHS
 
 ## Moduly
 
-mod_jk, mod_proxy ... propojení http serveru s aplikačním serverem (Tomcat atd.)  
-mod_cluster ... load balancer pro spojení http serveru a aplikačního serveru, např. JBoss  
+`mod_jk`, `mod_proxy` ... propojení http serveru s aplikačním serverem (Tomcat atd.)  
+`mod_cluster` ... load balancer pro spojení http serveru a aplikačního serveru, např. JBoss  
 
 ## Odkazy
 

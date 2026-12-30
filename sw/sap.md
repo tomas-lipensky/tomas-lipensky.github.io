@@ -2,39 +2,39 @@
 title: SAP
 ---
 
-SAP je zkratka pro "Systems, Applications and Products". Firmy SAP AG nabizi produkty pro informacni systemy pro stredni a velke firmy (ERP - planovani podnikovych zdroju), CRM (sprava vztahu se zakazniky).
+SAP je zkratka pro "Systems, Applications and Products". Firma SAP AG nabízí produkty pro informační systémy pro střední a velké firmy (ERP – plánování podnikových zdrojů), CRM (správa vztahů se zákazníky).
 
 ## SAP produkty
 
-[SAP BO BI](../data/sapbi.md) (SAP BusinessObjects Business Intelligence platform) ... Business Inteligence produkt  
-[SAP Business Objects](../data/sapbi.md) - produktova rada prevzata z prebrane firmy Business Objects orientovana na BI  
-[SAP BW](../data/sapbi.md) (puvodne BIW - Business Information Warehouse), pozdeji zkraceno SAP BW, pozdeji znamo jako "SAP BI" - soucast Netweaveru  
+[SAP BO BI](../data/sapbi.md) (SAP BusinessObjects Business Intelligence platform) ... Business Intelligence produkt  
+[SAP Business Objects](../data/sapbi.md) - produktová řada převzatá z převzaté firmy Business Objects orientovaná na BI  
+[SAP BW](../data/sapbi.md) (původně BIW - Business Information Warehouse), později zkráceno SAP BW, později známo jako "SAP BI" - součást NetWeaveru  
 SAP ECC (Enterprise Central Component) -   
-SAP ERP (Enterprise Resources Planning), drive SAP R/3, nyni modul v ECC ... reseni pro firmy zahrnujici moduly jako: Material Management, Platy a distribuci, Finance, Personaln (HR) atd. Vyvijeno v ABAPu  
-SAP ERP HCM (Human Capital Management) - nastroj pro HR (personalni)  
-SAP EP (SAP NetWeaver Enterprise Portal) ... portal na prezentaci dat a funkci k modulum, zpristupneni dat na intranetu, vyvoj v Jave  
-SAP HANA - databaze "in memory" - vetsina dat je v pameti a tim nabizi vetsi vykon. SAP reseni na Warehouse a BI reseni, OLAP atd.  
+SAP ERP (Enterprise Resources Planning), dříve SAP R/3, nyní modul v ECC ... řešení pro firmy zahrnující moduly jako: Material Management, Platy a distribuci, Finance, Personalistika (HR) atd. Vyvíjeno v ABAPu  
+SAP ERP HCM (Human Capital Management) - nástroj pro HR (personalistiku)  
+SAP EP (SAP NetWeaver Enterprise Portal) ... portál na prezentaci dat a funkcí k modulům, zpřístupnění dat na intranetu, vývoj v Javě  
+SAP HANA - databáze "in memory" - většina dat je v paměti a tím nabízí větší výkon. SAP řešení na Warehouse a BI řešení, OLAP atd.  
 SAP NetWeaver MDM (Master Data Management)  
-[SAP PI](http://scn.sap.com/docs/DOC-41766) (Netwarer Process Integration) ... EAP (Enterprise Application Integration) nastron na vymenu dat mezi internimi a externimi aplikacemi SAP reseni, vyvoj v jave  
-[SAP PO](http://scn.sap.com/docs/DOC-27464) (Process Orchestration) - produkt zahrnujici SAP Business Process Management, SAP Process Integration and SAP Business Rules Management nabizejici komponenty k optimalizaci business procesu.  
-SAP PPM (Product & Portfolio Management - nastroj na denni vedeni projektu, spoluprace atd.  
-SAP PS (Project System) - nastroj na prehled projekti, jejich rentability, nakladu atd  
+[SAP PI](http://scn.sap.com/docs/DOC-41766) (NetWeaver Process Integration) ... EAI (Enterprise Application Integration) nástroj na výměnu dat mezi interními a externími aplikacemi SAP řešení, vývoj v javě  
+[SAP PO](http://scn.sap.com/docs/DOC-27464) (Process Orchestration) - produkt zahrnující SAP Business Process Management, SAP Process Integration and SAP Business Rules Management nabízející komponenty k optimalizaci business procesů.  
+SAP PPM (Product & Portfolio Management) - nástroj na denní vedení projektů, spolupráce atd.  
+SAP PS (Project System) - nástroj na přehled projektů, jejich rentability, nákladů atd.  
 SAP SLM (Supplier Lifecycle Management)  
-SAP SRM (SAP Supplier Relationship Management) - reseni na rizeni procesu s klicivymi obchodnimi partnery  
-SAP SCP (Supply Chain Management) ... reseni na vedeni dodavatelskych retezcu (planovani, koordinaci, vykonavani)  
-SAP SLT (SAP Landscape Transformation Replication Server) - sluzba v Netweaver platforme na realtime/non-realtime transformaci dat z SAP ERP do SAP HANA  
-SAP [TREXX](http://www.sdn.sap.com/irj/scn/go/portal/prtroot/docs/library/uuid/00de20e1-6160-2b10-b6ab-dedb9d10b8e8?QuickLink=index&overridelayout=true&32461362823501) - hledaci a klasifikacni engine v NetWeaver edici (wiz [wikipedie](https://en.wikipedia.org/wiki/TREX_search_engine))  
-SAP XI (Exchange infrastructure) - EAI (enterprise application integration) sluzba na vymenu dat mezi firemnimi informacnimy  systemy a externimi IS  
+SAP SRM (SAP Supplier Relationship Management) - řešení na řízení procesů s klíčovými obchodními partnery  
+SAP SCM (Supply Chain Management) ... řešení na vedení dodavatelských řetězců (plánování, koordinace, vykonávání)  
+SAP SLT (SAP Landscape Transformation Replication Server) - služba v NetWeaver platformě na realtime/non-realtime transformaci dat z SAP ERP do SAP HANA  
+SAP [TREX](http://www.sdn.sap.com/irj/scn/go/portal/prtroot/docs/library/uuid/00de20e1-6160-2b10-b6ab-dedb9d10b8e8?QuickLink=index&overridelayout=true&32461362823501) - hledací a klasifikační engine v NetWeaver edici (viz [Wikipedie](https://en.wikipedia.org/wiki/TREX_search_engine))  
+SAP XI (Exchange Infrastructure) - EAI (Enterprise Application Integration) služba na výměnu dat mezi firemními informačními systémy a externími IS  
 
-## Aplikacni servery
+## Aplikační servery
 
-ABAP Web Application Server for ABAP modules ... aplikacni server pro ABAP moduly  
-Java Web Application Servers for Java modules ... aplikacni server pro java moduly  
+ABAP Web Application Server for ABAP modules ... aplikační server pro ABAP moduly  
+Java Web Application Servers for Java modules ... aplikační server pro Java moduly  
 
 ## Pojmy
 
-Legacy system ... puvodni informacni system, ktery musi jet s novym informacnim resenim  
+Legacy system ... původní informační systém, který musí jít s novým informačním řešením  
 
-## Nastroje
+## Nástroje
 
-Alloy (IBM produkt na pristup do SAP aplikace z Lotus Notes)
+Alloy (IBM produkt na přístup do SAP aplikace z Lotus Notes)

@@ -13,7 +13,7 @@ title: FAS - Fredhopper Access Server
 
 ## Fredhopper
 
-Produkt Fredhopper - FAS je program, který umí naseptávat při psaní textu do vyhledávacího políčka, umí zobrazovat relevantní produkty atd., umí strukturovat URL tak,
+Produkt Fredhopper - FAS je program, který umí našeptávat při psaní textu do vyhledávacího políčka, umí zobrazovat relevantní produkty atd., umí strukturovat URL tak,
 aby vyhledávače uměly prohlédnout web (SEO) a umí reportovat data z Fredhopperu. Součástí Fredhopperu jsou:
 
 - Program samotný - který obsahuje aplikační server - jboss (ale umí jet i pod jinými) a aplikaci samotnou
@@ -23,11 +23,11 @@ aby vyhledávače uměly prohlédnout web (SEO) a umí reportovat data z Fredhop
 - Data Manager - Nástroj na ETL - import dat do FAS
 - Business Manager - Web nástroj na business konfiguraci (business.xml, i18n - lokalizace, enrich.py, atd.)
 - kitchen ... customizovatelný nástroj na import dat z DB do XML a poté do Derby DB
-- qserver - spouštěný $FAS/j2ee/jboss/bin/run.sh -c fas - engine který provádí vyhledávání položek z DB a indexu na základě webových požadavků (obecně z aplikace - WCS, WAS atd)
-- treebuilder - spouštěný $FAS//bin/treebuilder -u catalog01 -U 0 -I 1 ... Vytváří seznamy kategorií a přiřazuje k nim položky
-- searchindexer - spouštěný $FAS/bin/searchindexer -I 1 ... Vytváří indexy z klíčových slov používaných v qserveru na vyhledávání v datech z DB
-- xmlloader - spouštěný $FAS/bin/xmlloader -I 1... Nástroj na transformaci dat z XML z kitchen a import do treebuilderu, searchindexeru
-- syncclient - spouštěný $FAS/bin/syncclient -I 1 -s SYNCSERVERNAME -P PORT ... nástroj na příjímání dat do LIVE qserveru obecně po indexaci
+- qserver – spouštěný `$FAS/j2ee/jboss/bin/run.sh -c fas` – engine, který provádí vyhledávání položek z DB a indexu na základě webových požadavků (obecně z aplikace – WCS, WAS atd.)
+- treebuilder – spouštěný `$FAS/bin/treebuilder -u catalog01 -U 0 -I 1` ... vytváří seznamy kategorií a přiřazuje k nim položky
+- searchindexer – spouštěný `$FAS/bin/searchindexer -I 1` ... vytváří indexy z klíčových slov používaných v qserveru na vyhledávání v datech z DB
+- xmlloader – spouštěný `$FAS/bin/xmlloader -I 1` ... nástroj na transformaci dat z XML z kitchen a import do treebuilderu, searchindexeru
+- syncclient – spouštěný `$FAS/bin/syncclient -I 1 -s SYNCSERVERNAME -P PORT` ... nástroj na přijímání dat do LIVE qserveru obecně po indexaci
 - reporting ... (reporting.pentaho.com) nástroj na reportování a statistiky vyhledávání
 
 Každá instance obsahuje vlastní procesy. Tyto procesy jsou: searchindexer, xmlloader, treebuilder, syncclient, syncserver, reporting, qserver.

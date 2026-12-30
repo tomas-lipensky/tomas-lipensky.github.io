@@ -4,16 +4,16 @@ title: Tivoli Licence Manager
 
 ## Start
 
-startsrc -s tlmagent
+`startsrc -s tlmagent`
 
 ## Stop
 
-stopsrc -s tlmagent
+`stopsrc -s tlmagent`
 
 ## Status
 
-lssrc -a | grep tlmagent
+`lssrc -a | grep tlmagent`
 
 ## Nastavení a umístění
 
-tlmagent -[v|s|h|p]
+`tlmagent -[v|s|h|p]`

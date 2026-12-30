@@ -79,7 +79,7 @@ Autentifikace: [autentifikace](sw/autentifikace)
 
 ## Programování
 
-Jazyky: [C](dev/c), [Java](dev/java), J2EE, [Perl](dev/perl), [Python/Jython](dev/python), [TCL/JACL](dev/tcl), Unixové skripty, [Ruby](sw/ruby), [Visual Basic](dev/vbs), [nodejs](dev/nodejs), [node-red](dev/node-red), [javascript](dev/javascript), [jsp](dev/jsp), [graphql](dev/graphql)  
+Jazyky: [C](dev/c), [Java](dev/java), J2EE, [Perl](dev/perl), [Python/Jython](dev/python), [TCL/JACL](dev/tcl), Unixové skripty, [Ruby](dev/ruby), [Visual Basic](dev/vbs), [nodejs](dev/nodejs), [node-red](dev/node-red), [javascript](dev/javascript), [jsp](dev/jsp), [graphql](dev/graphql)  
 Verzování: [svn](dev/svn), [git](dev/git), [tfs](dev/tfs)  
 Vývojové platformy: [GitHub](dev/github), GitLab, Bitbucket, [Azure DevOps/vsts](dev/ado)  
 Web: [html](dev/html), [css](dev/css), [xml](dev/xml), [php](dev/php)  

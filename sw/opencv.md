@@ -1,8 +1,8 @@
 ---
 title: OpenCV
 ---
-## Priklady uziti
+## Příklady užití
 
-[rozpoznani obliceje](https://realpython.com/face-recognition-with-python/)  
-[rizeni dopravniho toku](https://medium.com/machine-learning-world/tutorial-making-road-traffic-counting-app-based-on-computer-vision-and-opencv-166937911660)  
-[automaticke vylepseni obrazku](https://github.com/ad8454/OpenCV-UseCases)
+[rozpoznání obličeje](https://realpython.com/face-recognition-with-python/)  
+[řízení dopravního toku](https://medium.com/machine-learning-world/tutorial-making-road-traffic-counting-app-based-on-computer-vision-and-opencv-166937911660)  
+[automatické vylepšení obrázku](https://github.com/ad8454/OpenCV-UseCases)
