@@ -8,5 +8,5 @@ title: SQLite
 
 ## Použití
 
-sqlite3 sm.sqlite ... otevře databázi sm.sqlite (.quit pro opuštění interaktivního modu)  
-sqlite3 sm.sqlite "select * from workitems where workitem LIKE 'CH50125053'" ... vylistování tabulky
+`sqlite3 sm.sqlite` ... otevře databázi sm.sqlite (`.quit` pro opuštění interaktivního módu)  
+`sqlite3 sm.sqlite "select * from workitems where workitem LIKE 'CH50125053'"` ... vylistování tabulky

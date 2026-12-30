@@ -8,7 +8,7 @@ title: copilot
 
 ## CLI
 
-[copilot](https://github.com/features/copilot/cli) --allow-all-paths --allow-all-tools --enable-all-github-mcp-tools --model "gpt-5-mini" ... spustí copilot CLI  
+[`copilot`](https://github.com/features/copilot/cli) `--allow-all-paths --allow-all-tools --enable-all-github-mcp-tools --model "gpt-5-mini"` ... spustí Copilot CLI  
 
 ## Obecně
 
@@ -16,11 +16,11 @@ Copilot repo init
 
 ## Soubory
 
-.github/copilot-instructions.md ... instrukce, co se přidají k jakémukoli promptu  
-.github/instructions/*.instructions.md ... použijí se, když prompt obsahuje nějakou informaci, co vypadá, že souvisí s instrukcí  
-.github/skills/<skill-name>/SKILL.md ... popis dovednosti - perfektně popsané, co umí, co dělat, například "release preparation". Umí spouštět is skripty  
-.github/agents/<agent_name>.md, nebo .github/agents/<agent_name>.agent.md ... agent, nebo subagent  
-.github/prompts/<název>.prompt.md  
+`.github/copilot-instructions.md` ... instrukce, co se přidají k jakémukoli promptu  
+`.github/instructions/*.instructions.md` ... použijí se, když prompt obsahuje nějakou informaci, co vypadá, že souvisí s instrukcí  
+`.github/skills/<skill-name>/SKILL.md` ... popis dovednosti – perfektně popsané, co umí, co dělat, například "release preparation". Umí spouštět i skripty  
+`.github/agents/<agent_name>.md`, nebo `.github/agents/<agent_name>.agent.md` ... agent, nebo subagent  
+`.github/prompts/<název>.prompt.md`  
 
 ## Tipy
 
@@ -45,8 +45,8 @@ Používat implementační plány v lepším modelu, implementace v levnějším
 ## Nástroje
 
 <https://github.com/obra/superpowers> ... sada skillů  
-<https://github.com/github/spec-kit> ... sada skillů jak superpowers  
-<https://github.com/JuliusBrussee/caveman> ... skily, aby mluvil velmi narovinu a jednoduše  
+<https://github.com/github/spec-kit> ... sada skillů, jako superpowers  
+<https://github.com/JuliusBrussee/caveman> ... skilly, aby mluvil velmi narovinu a jednoduše  
 <https://github.com/github/awesome-copilot> ... Předpřipravené skilly pro konkrétní jazyky a tasky  
 
 ## Agenti a subagenti
@@ -54,7 +54,7 @@ Používat implementační plány v lepším modelu, implementace v levnějším
 Omezení kontextu, ať se šetří  
 Pro konkrétní úkoly pouštět subagenty, s omezeným kontextem a akcí, vrací výstupy agentovi  
 
-např. Agent - orchestrátor, subagent - zjistit počasí pro danou oblase, další subagent načte akce a udělá přehled, další subagent - zmixuje počasí a akce a udělá doporučení.
+např. Agent - orchestrátor, subagent - zjistit počasí pro danou oblast, další subagent načte akce a udělá přehled, další subagent - zmixuje počasí a akce a udělá doporučení.
 
 ```yaml
 ---
@@ -63,5 +63,5 @@ tools: [read, write, search, execute]
 model: "GPT-5 mini (copilot)"
 user-invocable: false
 ---
-# Constrains
+# Constraints
 ```

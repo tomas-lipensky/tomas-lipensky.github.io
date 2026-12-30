@@ -1,17 +1,17 @@
-## Nastroje
+## Nástroje
 
-[Truffle framework](https://truffleframework.com/) vyvojove a testovaci prostredi pro Etherneum smart kontrakty. Programovaci jazyk Solidity  
-[Ganache](https://truffleframework.com/ganache) osobni blockchain k testovani smart kontraktu  
-[Metamask](https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) rozsireni pro Chrome pro komunikaci s Ethernium, pouzeva web3 protokol  
-Sublime IDE ma plugin pro zvyraznovani syntaxe Solidity  
+[Truffle framework](https://truffleframework.com/) vývojové a testovací prostředí pro Ethereum smart kontrakty. Programovací jazyk Solidity  
+[Ganache](https://truffleframework.com/ganache) osobní blockchain k testování smart kontraktů  
+[Metamask](https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) rozšíření pro Chrome pro komunikaci s Ethereum, používá web3 protokol  
+Sublime IDE má plugin pro zvýrazňování syntaxe Solidity  
 
 ### Truffle
 
-npm install -g fruffle #... Instalace Truffle  
-truffle migrate --reset ... Nasadi znova smart kontrakty  
-truffle console ...spusti Truffle konzoli
+`npm install -g truffle` ... instalace Truffle  
+`truffle migrate --reset` ... nasadí znovu smart kontrakty  
+`truffle console` ... spustí Truffle konzoli
 
 #### Konzole
 
-web3.eth.accounts ... Seznam Eth uctu  
-web3.eth.accounts[2] ... Konkretni ucet
+`web3.eth.accounts` ... seznam Eth účtů  
+`web3.eth.accounts[2]` ... konkrétní účet

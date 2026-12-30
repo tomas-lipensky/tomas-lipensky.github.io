@@ -6,5 +6,4 @@ title: Azure DB
 
 ### Uživatelé
 
-CREATE USER uživatel FOR LOGIN uživatel WITH DEFAULT SCHEMA [schema]  
-GO
+`CREATE USER uživatel FOR LOGIN uživatel WITH DEFAULT SCHEMA [schema]`  

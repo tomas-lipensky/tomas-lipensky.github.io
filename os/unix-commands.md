@@ -429,9 +429,9 @@ nc 192.168.0.1 3333 | pv -b > mybackup.tar.gz
 
 #### Bezpečnost
 
-cat backup.iso | nc -l 3333  
-ssh -f -L 23333:127.0.0.1:3333 me@192.168.0.1 sleep 10;  
-nc 127.0.0.1 23333 | pv -b > backup.iso  
+`cat backup.iso | nc -l 3333`  
+`ssh -f -L 23333:127.0.0.1:3333 me@192.168.0.1 sleep 10;`  
+`nc 127.0.0.1 23333 | pv -b > backup.iso`  
 
 `nc abc.cz 22 ` ... jako telnet  
 `nc -z 192.168.0.1 80-90` #... Port scanner  

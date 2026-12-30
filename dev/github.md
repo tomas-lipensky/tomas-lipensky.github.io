@@ -104,6 +104,7 @@ Convert the current file from json to yaml format
 ### GH CLI v GH Akcích
 
 {% raw %}
+
 ```yaml
 steps:
   - name: Auto-merge nových PR
@@ -121,4 +122,5 @@ steps:
   env:
     GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
 ```
+
 {% endraw %}

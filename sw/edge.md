@@ -1,8 +1,8 @@
 # IBM Edge components - load balancer
 
-dscontrol ... ovladaci centrum
+`dscontrol` ... ovládací centrum
 
-### nejaka procedura:
+## Nějaká procedura:
 
 ```text
 Note: modifier le Backup avant le Primaire.

@@ -33,15 +33,13 @@ Administrace Oracle se nachází na stránkách [Oracle](oracle.html).
 
 ### Datové typy pro tabulky
 
-<dl>
-	CHAR(20) ... pole pro řetězec dlouhý 20 znaků
-	VARCHAR(20) ... pole pro řetězec dlouhý až 20 znaků
-	DATE ... datum a čas
-	INTEGER ... celé číslo
-	NUMBER ... Reálné číslo, až 38 znaků dlouhé. NUMBER(6,2) je omezení čísla na max délku xxxx.xx
-	BINARY_FLOAT ... (Oracle >= 10) binární reprezentace reálného čísla - 32-bitu - úspornější a rychlejší než NUMBER. Hodnoty např. 96.56f, BINARY_FLOAT_NAN, BINARY_FLOAT_INFINITY
-	BINARY_DOUBLE ... (Oracle >= 10) binární reprezentace reálného čísla - 64-bitu - úspornější a rychlejší než NUMBER. Hodnoty např. 96.56D, BINARY_DOUBLE_NAN, BINARY_DOUBLE_INFINITY
-</dl>
+CHAR(20) ... pole pro řetězec dlouhý 20 znaků  
+VARCHAR(20) ... pole pro řetězec dlouhý až 20 znaků  
+DATE ... datum a čas  
+INTEGER ... celé číslo
+NUMBER ... Reálné číslo, až 38 znaků dlouhé. NUMBER(6,2) je omezení čísla na max délku xxxx.xx  
+BINARY_FLOAT ... (Oracle >= 10) binární reprezentace reálného čísla - 32-bitu - úspornější a rychlejší než NUMBER. Hodnoty např. 96.56f, BINARY_FLOAT_NAN, BINARY_FLOAT_INFINITY  
+BINARY_DOUBLE ... (Oracle >= 10) binární reprezentace reálného čísla - 64-bitu - úspornější a rychlejší než NUMBER. Hodnoty např. 96.56D,BINARY_DOUBLE_NAN, BINARY_DOUBLE_INFINITY  
 
 ### Vytváření tabulek
 
@@ -87,7 +85,7 @@ SELECT * FROM zákazníci;
 
 PL/SQL (Procedural Language) rozšiřuje možnosti SQL o bloky, deklarace proměnných, podmínky, smyčky, kurzory a definice procedur a funkcí
 
-```
+```sql
 CREATE OR REPLACE PROCEDURE update_zákazníka (
  p_id_zákazníka IN zákazníci.id_zákazníka%TYPE
  p_faktor IN NUMBER

@@ -7,12 +7,12 @@ title: macos
 ### Finder
 
 `defaults write com.apple.finder _FXShowPosixPathInTitle -bool YES` ... nastaví, že Finder ukazuje plnou cestu pro aktuální zobrazení  
-Shift-Command-G ... dialog na zadání cesty, kam se přemístit  
+`Shift-Command-G` ... dialog na zadání cesty, kam se přemístit  
 
 ## Služby
 
 `launchctl list` ... seznam služeb  
-`launchctl unload  /System/Library/LaunchDaemons/ssh.plist` ... zastavení/stop služby  
+`launchctl unload /System/Library/LaunchDaemons/ssh.plist` ... zastavení/stop služby  
 
 ## Uživatelé
 
@@ -22,7 +22,7 @@ Shift-Command-G ... dialog na zadání cesty, kam se přemístit
 `sudo dscl . -passwd /Users/uzivatel heslo` ... nastavení hesla  
 `dscl . -delete /Users/uzivatel` ... smaže uživatele  
 
-## Balickovací systém
+## Balíčkovací systém
 
 `sudo installer -verbose -pkg aaa.pkg` ... nainstaluje balíček  
 `pkgutil --pkgs` ... seznam nainstalovaných balíčků  
@@ -38,7 +38,7 @@ Shift-Command-G ... dialog na zadání cesty, kam se přemístit
 `brew install vim`             # ==> <https://www.vim.org>  
 `brew install -vd Azure/kubelogin/kubelogin`   # nainstaluje kubelogin, -v verbose, -d debug  
 `brew install --cask balíček` ... některé balíčky jsou typu cask - instalace balíčku  
-`brew uninstall cask balíček` ... odinstalace cask balíčku  
+`brew uninstall --cask balíček` ... odinstalace cask balíčku  
 `brew upgrade --cask --greedy --all` ... upgrade a přeinstalování všech cask balíčků  
 `brew --repository` ... ukáže adresář Brew  
 `brew doctor` ... hledá problémy v Brew  
@@ -61,16 +61,16 @@ Shift-Command-G ... dialog na zadání cesty, kam se přemístit
 `scutil --proxy` ... ukáže nastavení proxy  
 
 **Routing**  
-`netstat -rn` # ... zobrazí routovací tabulku  
+`netstat -rn` ... zobrazí routovací tabulku  
 `route delete default`  
 `route add default 192.168.0.1`  
 `route change default -interface $INTF`  
 `route change 192.168.0.0/16 -interface $INTF`  
 `route -n add -net 192.168.2.0/24 192.168.1.1`  
-`networksetup -listallnetworkservices` # ... nastavení sítě, které přetrvá restart  
-`networksetup -listnetworkserviceorder` # ... jiné vylistování  
-`networksetup -setadditionalroutes networkservice [dest1 mask1 gate1] [dest2 mask2 gate2]` ... [destN maskN gateN]
-`networksetup -setdnsservers Wi-Fi empty` # ... vyčistí nastavení pro jmenný překlad pro Wi-Fi  
+`networksetup -listallnetworkservices` ... nastavení sítě, které přetrvá restart  
+`networksetup -listnetworkserviceorder` ... jiné vylistování  
+`networksetup -setadditionalroutes networkservice [dest1 mask1 gate1] [dest2 mask2 gate2]` ... další trasy ve tvaru [destN maskN gateN]  
+`networksetup -setdnsservers Wi-Fi empty` ... vyčistí nastavení pro jmenný překlad pro Wi-Fi  
 
 **firewall - pf packet filtering**  
 `pfctl -d` ... zakáže packet filtering (firewall)  
@@ -80,16 +80,16 @@ Shift-Command-G ... dialog na zadání cesty, kam se přemístit
 `pfctl -s all` ... ukáže všechna pravidla  
 `pfctl -v -s rules` ... ukáže pravidla RULES i se statistikami  
 `pfctl -vvsTables` ... seznam tabulek  
-echo "rdr pass on lo0 inet proto tcp from any to 10.0.0.1 port 80 -> 127.0.0.1 port 3000" | sudo pfctl -ef -  
+`echo "rdr pass on lo0 inet proto tcp from any to 10.0.0.1 port 80 -> 127.0.0.1 port 3000" | sudo pfctl -ef -` ... přesměrování portu 80 na 127.0.0.1:3000  
 `pfctl -v -n -f /etc/pf.conf` ... otestování síťových pravidel  
 `pfctl -v /etc/pf.conf` ... načtení síťových pravidel  
-`pfctl -q` # ... tichý mód  
+`pfctl -q` ... tichý mód  
 
 **name resolution**  
-`discoveryutil udnsflushcaches`  
-`dscacheutil -flushcache`  
+`discoveryutil udnsflushcaches` ... vyprázdní cache DNS (starší macOS)  
+`dscacheutil -flushcache` ... vyprázdní cache DNS  
 
-**Síťové profily**
+**Síťové profily**  
 `networksetup -listlocations` ... seznam profilů, tzv. lokací  
 `networksetup -getcurrentlocation` ... ukáže aktuální profil  
 `networksetup -switchtolocation aaa` ... přepne na profil aaa  
@@ -109,7 +109,7 @@ echo "rdr pass on lo0 inet proto tcp from any to 10.0.0.1 port 80 -> 127.0.0.1 p
 
 `for i in ${(f)services}; do echo a:$i; done` ... rozloží mnohařádkový text na pole jednořádkových a projede smyčkou for  
 
-`csrutil status` ... system integrity protection status  
+`csrutil status` ... stav System Integrity Protection  
 
 `xattr -dr com.apple.quarantine /usr/local/bin/saml2aws` ... povolí spouštění binárky  
 

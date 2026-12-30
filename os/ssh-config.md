@@ -2,7 +2,7 @@
 title: ssh-config
 ---
 
-```
+```conf
 # HTTP-proxy for all servers
 Host *
   ProxyCommand corkscrew http-proxy.example.com 8080 %h %p ~/.ssh/proxyauth

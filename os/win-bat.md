@@ -2,43 +2,43 @@
 title: Scripting - batch files
 ---
 
-## Externi odkazy
+## Externí odkazy
 
-[Seznam NT preikazu](http://ss64.com/nt/)  
+[Seznam NT příkazů](http://ss64.com/nt/)  
 
-## Prikazy
+## Příkazy
 
-#### Promenne, cykly, podminky, vystupy
+#### Proměnné, cykly, podmínky, výstupy
 
 SET AAA=HELO  
 ECHO %AAA%
-@echo %time% ... vypise aktualni cas  
-ECHO %OS% ... bypise verzi operacniho systemu  
-%USERNAME% ... aktualni uzivatel  
-%PATH% ... cesta ke spustitelnym souborum  
-%CD% ... Current directory - aktualni adresar  
+`@echo %time%` ... vypíše aktuální čas  
+`ECHO %OS%` ... vypíše verzi operačního systému  
+`%USERNAME%` ... aktuální uživatel  
+`%PATH%` ... cesta ke spustitelným souborům  
+`%CD%` ... Current directory – aktuální adresář  
 
 [IF](http://ss64.com/nt/if.html)  
-PRIKAZ1 && PRIKAZ2 ... jestli prikaz1 je v poradku, proved prikaz 2  
-[FOR](http://www.robvanderwoude.com/for.php) %A IN (1 2) DO ECHO %A ... pouziti FOR v prikazove radce  
-[FOR](http://www.robvanderwoude.com/for.php) A IN (1 2) DO ECHO A ... pouziti FOR v BAT souboru  
+`PRIKAZ1 && PRIKAZ2` ... jestli je příkaz 1 v pořádku, proveď příkaz 2  
+[FOR](http://www.robvanderwoude.com/for.php) `%A IN (1 2) DO ECHO %A` ... použití FOR v příkazové řádce  
+[FOR](http://www.robvanderwoude.com/for.php) `%%A IN (1 2) DO ECHO %%A` ... použití FOR v BAT souboru  
 
-#### Ostatni prikazy
+#### Ostatní příkazy
 
-ATTRIB ... meni prava na pristupy k souborum  
-ATTRIB +R +A +S -H D:\adresar\soubor ... zapne atribut na cteni, archiv a systemovy soubor, vypne skryty soubor  
-ATTRIB -R D:\ /S /D ... zapne atribut na cteni v aktualnim adresari a jeho souborech (/S) i jeho podadresarich (/D)  
-CACLS ... meni pristupy ACL k souborum a slozkam  
-CACLS D: /T /G uzivatel:F ... na Disku D: a ve vsech podadresarich da uzivateli plny pristup (G-Grant, F-Full access)  
-CACLS D:\adresar /E /R uzivatel ... Nanahradi prava, ale edituje je (/E). Odebere uzivatele z ACL  
-CACLS D:\soubor /E /P uzivatel1:N uzivatel2:RWC /D uzivatel3 ... Nahradi ALC pro uzivatele1 na None, uzivatele2 Read Write Change a zakaze uzivatele 3 (Deny)  
-CALL D:\BATCH\SendSuccessMail.vbs ... spusti VBS  
-cscript ... jednotny prikaz na spousteni skriptu a kodu (perl, python, vbs), sluzby se musi registrovat  
-@echo OFF ... vypne vypisovani prikazu na obrazovku  
-md c:\users\<username> ... zalozi adrasar  
+`ATTRIB` ... mění atributy souborů  
+`ATTRIB +R +A +S -H D:\adresar\soubor` ... zapne atribut pro čtení, archiv a systémový soubor, vypne skrytý soubor  
+`ATTRIB -R D:\ /S /D` ... vypne atribut jen pro čtení v aktuálním adresáři a jeho souborech (/S) i jeho podadresářích (/D)  
+`CACLS` ... mění přístupová práva ACL k souborům a složkám  
+`CACLS D: /T /G uzivatel:F` ... na disku D: a ve všech podadresářích dá uživateli plný přístup (G – Grant, F – Full access)  
+`CACLS D:\adresar /E /R uzivatel` ... nenahradí práva, ale edituje je (/E). Odebere uživatele z ACL  
+`CACLS D:\soubor /E /P uzivatel1:N uzivatel2:RWC /D uzivatel3` ... nahradí ACL pro uživatele 1 na None, uživatele 2 Read Write Change a zakáže uživatele 3 (Deny)  
+`CALL D:\BATCH\SendSuccessMail.vbs` ... spustí VBS  
+`cscript` ... jednotný příkaz na spouštění skriptů a kódu (perl, python, vbs), služby se musí registrovat  
+`@echo OFF` ... vypne vypisování příkazů na obrazovku  
+`md c:\users\<username>` ... založí adresář  
 [net user](http://support.microsoft.com/kb/251394) klint >nul 2>&1 && echo User Exists || echo User doesn't exist  
-rmtshare \\SERVER\UZIVATEL$=c:\users\uzivatel /grant uzivatel:f /grant administrator:f /remove everyone ... nasdileni adresare v siti. Pristup maji jen uzivatele uzivatel a administroator (f-full,r-read,w-write,c-change), nikdo jiny  
-time /t ... ukaze aktualni cas  
-type soubor.txt ... vypise obsah souboru  
-where ... ukaze cestu ke spustitelnemu programu, ktery je v aktualnim adresari, nebo v PATH  
-whoami ... vypise aktualniho uzivatele vcetne domeny
+`rmtshare \\SERVER\UZIVATEL$=c:\users\uzivatel /grant uzivatel:f /grant administrator:f /remove everyone` ... nasdílení adresáře v síti. Přístup mají jen uživatelé uzivatel a administrator (f – full, r – read, w – write, c – change), nikdo jiný  
+`time /t` ... ukáže aktuální čas  
+`type soubor.txt` ... vypíše obsah souboru  
+`where` ... ukáže cestu ke spustitelnému programu, který je v aktuálním adresáři nebo v PATH  
+`whoami` ... vypíše aktuálního uživatele včetně domény

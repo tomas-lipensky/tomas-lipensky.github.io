@@ -2,6 +2,7 @@
 title: init.ora
 ---
 
+```conf
 control_files = (/lcg03/control.001.dbf, /lcg03/control.002.dbf, /lcg03/control.003.dbf)  
 db_name = lcg03
 
@@ -33,3 +34,4 @@ nls_territory = AMERICA
 db_recovery_file_dest =  
 /log/lcg03/arch  
 db_recovery_file_dest_size = 100G
+```

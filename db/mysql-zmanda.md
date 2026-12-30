@@ -32,13 +32,13 @@ chmod -v 700 /root/.gnupg
 
 ## Start/stop/status
 
-mysql-zrm-scheduler --backup-set backupsetname --backup-level 0 --interval daily --start-time 01:00 ... denní spuštění  
-mysql-zrm-scheduler --query ... ukáže naplánování záloh
+`mysql-zrm-scheduler --backup-set backupsetname --backup-level 0 --interval daily --start-time 01:00` ... denní spuštění  
+`mysql-zrm-scheduler --query` ... ukáže naplánování záloh
 
 ## Zálaha, zobrazení záloh a obnova
 
-mysql-zrm-scheduler --backup-set backupsetname --backup-level 0 --now ... okamžité spuštění backupu  
-mysql-zrm verify-backup --backup-set backupsetname ... zkontroluje zálohu  
-mysql-zrm-reporter --show backup-performance-info ... ukáže poslední zálohu  
-mysql-zrm-reporter --show restore-info --where backup-set=backupsetname ... ukáže info potřebné pro obnovu  
-mysql-zrm-restore --backup-set backupsetname --source-directory /var/log/mysql-zrm/20120303121212 ... provede obnovení dat ze zálohy
+`mysql-zrm-scheduler --backup-set backupsetname --backup-level 0 --now` ... okamžité spuštění backupu  
+`mysql-zrm verify-backup --backup-set backupsetname` ... zkontroluje zálohu  
+`mysql-zrm-reporter --show backup-performance-info` ... ukáže poslední zálohu  
+`mysql-zrm-reporter --show restore-info --where backup-set=backupsetname` ... ukáže info potřebné pro obnovu  
+`mysql-zrm-restore --backup-set backupsetname --source-directory /var/log/mysql-zrm/20120303121212` ... provede obnovení dat ze zálohy

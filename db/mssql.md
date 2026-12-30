@@ -23,20 +23,20 @@ Invoke-Sqlcmd @Params
 
 ## Příkazy - database master
 
-select name,log_reuse_wait_desc from sys.databases ... seznam databází a počet ???  
-alter login glob with password='HESLO123'; ... nastavení hesla pro login na SQL server  
-alter DATABASE [původní.název.databáze] modify name=[nový.název.databáze]; ... přejmenování databáze  
-DENY CONNECT TO account_name; ... zakáže připojení danému uživateli  
-alter login USER disable; ... zakáže login daného uživatele
+`select name,log_reuse_wait_desc from sys.databases` ... seznam databází a počet ???  
+`alter login glob with password='HESLO123';` ... nastavení hesla pro login na SQL server  
+`alter DATABASE [původní.název.databáze] modify name=[nový.název.databáze];` ... přejmenování databáze  
+`DENY CONNECT TO account_name;` ... zakáže připojení danému uživateli  
+`alter login USER disable;` ... zakáže login daného uživatele
 
 ## Příkazy - hostované databáze
 
-select name from sys.database_principals; ... seznam uživatelů v databázi  
-alter user glob with login=glob;  ... propojení uživatele glob v databázi s loginem na SQL server - úprava SIDu
+`select name from sys.database_principals;` ... seznam uživatelů v databázi  
+`alter user glob with login=glob;` ... propojení uživatele glob v databázi s loginem na SQL server - úprava SIDu
 
 ## Scénáře
 
-== Obsah aktuálního transakčního logu: ==
+### Obsah aktuálního transakčního logu
 
 ```sql
     SELECT RTRIM(name) AS [Segment Name], groupid AS [Group Id], filename AS [File Name],
@@ -49,7 +49,7 @@ alter user glob with login=glob;  ... propojení uživatele glob v databázi s l
     where name='log'
 ```
 
-## Seznam session a jejich stav
+### Seznam session a jejich stav
 
 ```sql
     SELECT

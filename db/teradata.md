@@ -12,23 +12,23 @@ title: Teradata
 
 ## PDE
 
-PDE - Parallel Database Extension - aplikační vrstva na OS (Suse linux) která provozuje databázi  
-AMP - Access Module Procesor - Proces, který spolu s dalšími AMPy provádí SQL dotazy, nebo jejich části. Několik (i tisíc) AMPů zpracovává paralelně 1 SQL dotaz  
+PDE - Parallel Database Extension - aplikační vrstva na OS (SUSE Linux), která provozuje databázi  
+AMP - Access Module Processor - proces, který spolu s dalšími AMPy provádí SQL dotazy, nebo jejich části. Několik (i tisíc) AMPů zpracovává paralelně 1 SQL dotaz  
 PE - Parsing Engine - přijímá a optimalizuje SQL dotazy, potom dispatchuje výsledek AMPům  
 BYNET - BanYan NETwork - síťová vrstva (která působí i jako aplikační na spojování AMP výsledků) na propojení PE s AMP
 
 ## SQL
 
-SELECT USER, DATABASE, CURRENT_TIME, CURRENT_DATE, SESSION, PROFILE, ROLE; ... ukáže info o aktuálním uživateli a session  
-HELP 'sql'; ... reference příkazů  
-HELP 'sql grant'; ... info k příkazu sql grant  
-HELP DATABASE student102; ... ukáže databázi student102  
-HELP TABLE student102.employee; ... ukáže tabulku student102.employee  
-SHOW TABLE student102.employee; ... ukáže definici tabulky student102.employee  
-CREATE USER student102_a AS PERM 2e6 PASSWORD=heslo102;  
-CREATE DATABASE student102_a1 FROM student102_a AS PERM 1e6;  
-GIVE student102_a1 TO student102_b;  
-DROP DATABASE student102_a1;  
+`SELECT USER, DATABASE, CURRENT_TIME, CURRENT_DATE, SESSION, PROFILE, ROLE;` ... ukáže info o aktuálním uživateli a session  
+`HELP 'sql';` ... reference příkazů  
+`HELP 'sql grant';` ... info k příkazu sql grant  
+`HELP DATABASE student102;` ... ukáže databázi student102  
+`HELP TABLE student102.employee;` ... ukáže tabulku student102.employee  
+`SHOW TABLE student102.employee;` ... ukáže definici tabulky student102.employee  
+`CREATE USER student102_a AS PERM 2e6 PASSWORD=heslo102;`  
+`CREATE DATABASE student102_a1 FROM student102_a AS PERM 1e6;`  
+`GIVE student102_a1 TO student102_b;`  
+`DROP DATABASE student102_a1;`  
 
 ## Utility
 
@@ -36,16 +36,16 @@ DROP DATABASE student102_a1;
 
 Podporuje TQL (Teradata Query Language). Používá nativní Teradata driver, na rozdíl od TD studia apod. (odbc, jdbc)
 
-.connect 1.2.3.4  
-retrieve employee.*  
-explain select * from employee  
+`.connect 1.2.3.4`  
+`retrieve employee.*`  
+`explain select * from employee`  
 
-pdestate  
-/etc/init.d/tpa restart .. Trusted Parallel application - PDE  
-xdbw - supervisor window -> help -> get config -> restart tpa ... nebo pomocí viewpoint  
-tail -f25   /var/log/messages - když TPA nenastartuje
+`pdestate`  
+`/etc/init.d/tpa restart` ... restart Trusted Parallel Application - PDE  
+`xdbw` - supervisor window -> help -> get config -> restart tpa ... nebo pomocí Viewpoint  
+`tail -f25 /var/log/messages` ... když TPA nenastartuje
 
-```
+```sql
 HELP 'HELP';
 
 CREATE DATABASE student102_a1 FROM student102_a AS PERM=1e6;
@@ -135,8 +135,8 @@ SELECT COUNT(DISTINCT(TABLENAME || '.' || DatabaseName)) FROM DBC.ColumnsV WHERE
 
 SELECT * FROM DBC.IndexConstraintsV;
 
-TCP/1025 ... DB port
-xdbw ... na serveru spusti prehled treminalu - 6. terminal je superuser, 5. je system out
+TCP/1025 ... port DB
+xdbw ... na serveru spustí přehled terminálů - 6. terminál je superuser, 5. je system out
 cnsterm 1 << fere
 
 SELECT * FROM DBC.SysSecDefaults; ... výchozí bezpečnostní politika

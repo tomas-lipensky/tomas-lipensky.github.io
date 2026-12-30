@@ -10,7 +10,7 @@ Stop:
 `/usr/lib/lp/lpshut`
 `admintool` ... nastavení tiskových služeb
 `lpadmin` ... přidá, odebere, změní, ukáže tiskárnu, tiskovou frontu
-`enable`, `disable` ... Zakáže řazení do fronty
+`enable`, `disable` ... povolí/zakáže řazení do fronty
 `lpstat` ... status tiskové fronty
 `cancel`, `lprm` ... zruší tiskovou úlohu
 `lp`, `lpr` ... tisk
@@ -21,5 +21,5 @@ Stop:
 `ps -ef | grep auditd`
 **Ostatní**
 `audit` ... zapne/vypne auditing, restartuje démona, zapíše audit log soubor do jiného souboru
-`auditreduce` ... Spojí audit log soubory
+`auditreduce` ... spojí audit log soubory
 `praudit` ... převede binární kód log souborů do čitelného kódu

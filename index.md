@@ -64,7 +64,7 @@ Veritas Cluster
 [Bezpečnost](sw/security)  
 [blockchain](sw/blockchain): [Ethereum](sw/etherneum)  
 Instant Messaging: [teams](sw/teams)  
-Kancelář: Office 365, LibreOffice, [MS Outlook](sw/outlook/MS Outlook)  
+Kancelář: Office 365, LibreOffice, [MS Outlook](sw/outlook)  
 Alertovací konzole: Alerta  
 Analýza obrazu: [OpenCV](sw/opencv)  
 Process management, logic management: [bpm](automatizace/bpm)  
@@ -79,7 +79,7 @@ Autentifikace: [autentifikace](sw/autentifikace)
 
 ## Programování
 
-Jazyky: [C](dev/C), [csharp](dev/csharp), [Java](dev/Java), J2EE, [Perl](dev/Perl), [Python/Jython](dev/python), [TCL/JACL](dew/tcl), Unixové skripty, [Ruby](sw/Ruby), [Visual Basic](dev/vbs), [nodejs](dev/nodejs), [node-red](dev/node-red), [javascript](dev/javascript), [jsp](dev/jsp), [graphql](dev/graphql)  
+Jazyky: [C](dev/c), [Java](dev/java), J2EE, [Perl](dev/perl), [Python/Jython](dev/python), [TCL/JACL](dev/tcl), Unixové skripty, [Ruby](sw/ruby), [Visual Basic](dev/vbs), [nodejs](dev/nodejs), [node-red](dev/node-red), [javascript](dev/javascript), [jsp](dev/jsp), [graphql](dev/graphql)  
 Verzování: [svn](dev/svn), [git](dev/git), [tfs](dev/tfs)  
 Vývojové platformy: [GitHub](dev/github), GitLab, Bitbucket, [Azure DevOps/vsts](dev/ado)  
 Web: [html](dev/html), [css](dev/css), [xml](dev/xml), [php](dev/php)  
@@ -94,8 +94,8 @@ IDE: [visualstudio](dev/visualstudio), [VSCode](dev/code), Geany, Eclipse
 ## Matematika
 
 Odkazy na české a anglické matematické zdroje  
-[mb003](matematika/mb003.md) - Poznámky k lineární algebře  
-[Maple](matematika/maple.md) - několik základních příkazů v Maple  
+[mb003](matematika/mb003) - Poznámky k lineární algebře  
+[Maple](matematika/maple) - několik základních příkazů v Maple  
 
 ## Ostatní
 
@@ -104,7 +104,7 @@ Odkazy na české a anglické matematické zdroje
 [IT architektura](ostatni/itarch)  
 [scrum](ostatni/scrum)  
 [různé internetové odkazy](ostatni/internet)  
-[Ostatní: média](ostatní/media) – knihy, audia, videa  
+[Ostatní: média](ostatni/media) – knihy, audia, videa  
 [elektronika](ostatni/elektronika)  
 [dům/stavby](ostatni/dum)  
 [ukulele](ostatni/ukulele)  

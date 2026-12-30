@@ -1,8 +1,8 @@
 ---
 title: OpenAPI
 ---
-[OpenAPI](https://www.openapis.org) - take znamy jako Swagger - strojove citelna specifikace API  
-TM forum API - TM (TeleMarketing) forum - sdruceni telco firem, ktere tvori standardy, v ruznych oblastech, treba v API  
+[OpenAPI](https://www.openapis.org) - také známé jako Swagger - strojově čitelná specifikace API  
+TM forum API - TM (TeleMarketing) forum - sdružení telco firem, které tvoří standardy v různých oblastech, třeba v API  
 
 ## Příklady
 

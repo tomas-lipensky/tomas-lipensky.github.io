@@ -6,11 +6,11 @@ title: Solaris – Síť, nastavení sítě
 
 /etc/hostname*
 /etc/nodename
-/etc/inet/hosts ... (IP name [loghost]) Pokud je poznámka loghost, syslogd posílá události na tento server
+`/etc/inet/hosts` ... (`IP name [loghost]`) Pokud je poznámka loghost, syslogd posílá události na tento server
 /etc/inet/*
 /etc/defaultrouter
 /etc/defaultdomain
-/etc/nsswitch.conf k... nastavení name service
+`/etc/nsswitch.conf` ... nastavení name service
 `ifconfig` ... ukáže, změní nastavení síťové karty
 `ndd` ... parametry jádra
 `if_mpadm` ... práce s multipath

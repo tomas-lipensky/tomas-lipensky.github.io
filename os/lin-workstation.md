@@ -94,7 +94,7 @@ cd teams-for-linux
 dist/linux-unpacked/teams-for-linux
 ```
 
-```
+```bash
 wget https://statics.teams.microsoft.com/hashedassets/favicon/prod/favicon-9f45b466.ico -o /opt/teams-for-linux/teams.ico
 echo "[Desktop Entry]
 Version=1.0

@@ -2,32 +2,32 @@
 title: AI - Artificial Intelligence - umělá inteligence
 ---
 
-## = Nástroje
+## Nástroje
 
-[https://chatgpt.com/](https://chatgpt.com/) - prompt pro povídání sí s umělou inteligencí  
-[https://gemini.google.com/app](https://gemini.google.com/app) - Google Gemini - Jak ChatGPT  
+[https://chatgpt.com/](https://chatgpt.com/) - prompt pro povídání si s umělou inteligencí  
+[https://gemini.google.com/app](https://gemini.google.com/app) - Google Gemini - Jako ChatGPT  
 [https://claude.ai/](https://claude.ai/) ... lepší na programování  
 [Copilot](sw/copilot)  
-[https://www.perplexity.ai](https://www.perplexity.ai) - jako ChatGPT, dodá internetové odkazy, odkud čepral pro odpověď  
+[https://www.perplexity.ai](https://www.perplexity.ai) - jako ChatGPT, dodá internetové odkazy, odkud čerpal pro odpověď  
 
 ### texty
 
 [https://quillbot.com/](https://quillbot.com/) ... přeformulování textu  
-[https://www.chatpdf.com/](https://www.chatpdf.com/) ... diskuze o loženém pdf  
+[https://www.chatpdf.com/](https://www.chatpdf.com/) ... diskuze o vloženém pdf  
 [https://www.humata.ai/](https://www.humata.ai/) ... podobné  
-[https://www.copy.ai/](https://www.copy.ai/) ... generování textu pro marketing, nebo odpovědi emailu ve steném duchu  
+[https://www.copy.ai/](https://www.copy.ai/) ... generování textu pro marketing, nebo odpovědi emailu ve stejném duchu  
 [https://www.jasper.ai/](https://www.jasper.ai/) ... podobné  
 [https://www.notion.com/product/ai](https://www.notion.com/product/ai) ... podobné  
 [https://rytr.me/](https://rytr.me/) ... podobné  
 
 ### překlady
 
-[https://www.deepl.com/en/translator](https://www.deepl.com/en/translator) ...překladač využívající umělou inteligenci  
+[https://www.deepl.com/en/translator](https://www.deepl.com/en/translator) ... překladač využívající umělou inteligenci  
 
 ### Grafika
 
 [https://www.canva.com/ai-image-generator/](https://www.canva.com/ai-image-generator/) ... Generování obrázků  
-[https://ideogram.ai/](https://ideogram.ai/) .. podobné  
+[https://ideogram.ai/](https://ideogram.ai/) ... podobné  
 [https://www.bluewillow.ai/](https://www.bluewillow.ai/) ... podobné  
 [https://www.freepik.com/](https://www.freepik.com/) ... generování obrázků a videí  
 [https://openai.com/index/dall-e-2/](https://openai.com/index/dall-e-2/) ... podobné  
@@ -39,10 +39,10 @@ title: AI - Artificial Intelligence - umělá inteligence
 
 [https://cleanvoice.ai/](https://cleanvoice.ai/) ... Vyčištění zvuku  
 [https://podcast.adobe.com/en/enhance](https://podcast.adobe.com/en/enhance) ... zlepšení zvukové nahrávky  
-Auphonic ... podobné
+Auphonic ... podobné  
 Fireflies ... přepis zvuků do textu  
 Cesky.ai ... podobné  
-Evenlabs ... převodo mluvení na text a opačně  
+ElevenLabs ... převod mluvení na text a opačně  
 Play.ht ... umí vytvářet hlasové nahrávky z textu  
 [https://speechify.com/](https://speechify.com/) ... převod textu do hlasu  
 
@@ -69,7 +69,7 @@ Captions.ai ... přidá titulky k videu
 ### Ostatní
 
 [https://www.notion.com/product](https://www.notion.com/product) ... vedení projektu pomocí AI asistenta  
-[https://www.bardeen.ai/](https://www.bardeen.ai/) .. automatizace pro prohlížeč  
+[https://www.bardeen.ai/](https://www.bardeen.ai/) ... automatizace pro prohlížeč  
 [pimeyes](https://pimeyes.com/en) ... vyhledávání na internetu podle fotky obličeje  
 
 ## Programování
@@ -87,7 +87,7 @@ Matplotlib
 
 LLM a generativní AI:  
 Transformers (Hugging Face)  
-LongChain  
+LangChain  
 LlamaIndex  
 
 Machine Learning:  
@@ -110,6 +110,6 @@ Lehká AI pro automatizaci:
 spaCy  
 NLTK  
 
-from strands import [Agent](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/agents/prompts/) ... Metoda Agenta  
-from strands.models import [BedrockModel](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/amazon-bedrock/) ... Metoda na konfiguraci AI modelu  
-import [strands-tools](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/tools/tools_overview/) ... nástroje pro agenta - kalkukačka, práce se soubory...
+`from strands import` [`Agent`](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/agents/prompts/) ... metoda agenta  
+`from strands.models import` [`BedrockModel`](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/amazon-bedrock/) ... metoda na konfiguraci AI modelu  
+`import` [`strands-tools`](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/tools/tools_overview/) ... nástroje pro agenta – kalkulačka, práce se soubory...

@@ -2,4 +2,4 @@
 title: mitmproxy
 ---
 
-mitmproxy --mode socks5 --ssl-insecure
+`mitmproxy --mode socks5 --ssl-insecure`
