@@ -2,4 +2,4 @@
 title: nginx
 ---
 
-nginx -s reload ... znovunačtení konfigurace na běžícím Nginx
+`nginx -s reload` ... znovunačtení konfigurace na běžícím Nginxu

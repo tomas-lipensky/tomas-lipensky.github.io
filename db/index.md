@@ -15,10 +15,10 @@ Basically Available, Soft-state, Eventual consistency)
 [MariaDB/MySQL](mysql.html)
 [PostgreSQL](postgresql.html)
 [IBM DB2](db2.html)
-[Oracle](oracle.html), [Oracle SQL](oraclesql.html)
+[Oracle](oracledb.html), [Oracle SQL](oraclesql.html)
 [MSSQL](mssql.html)
 [SQLite](sqlite.html)
-[Teradata](td.html)
+[Teradata](terradata.html)
 [Derby](derby.html)
 Informix
 Sybase IQ

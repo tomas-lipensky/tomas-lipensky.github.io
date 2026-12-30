@@ -16,9 +16,9 @@ Oracle Coherence – in-memory grid řešení
 
 ## Instalace
 
-cd /opt/oracle/jdk/bin/java  
-java -jar wlsl036_generic.jar  
+`cd /opt/oracle/jdk/bin/java`  
+`java -jar wlsl036_generic.jar`  
 
 config:  
-$WLC/user_projects/domains/base_domain/config/xonfig.xml  
-$WLC/common/bin ... binárky na spravování instancí
+`$WLC/user_projects/domains/base_domain/config/config.xml`  
+`$WLC/common/bin` ... binárky na spravování instancí

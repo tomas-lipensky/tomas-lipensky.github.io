@@ -6,10 +6,10 @@ title: Jekyll
 
 ## _config.yml
 
-theme: minima ... Zobrazovací téma (šablona), v tomto případě minima  
-title: nadpis ... aktivní nadpis vedoucí do hlavní stránky  
-description: moje stránky ... volitelný text ve formě HTML, který šablona ukazuje
-[default](https://jekyllrb.com/docs/configuration/front-matter-defaults/) ... výchozí hodnoty pro stránky  
+`theme: minima` ... zobrazovací téma (šablona), v tomto případě minima  
+`title: nadpis` ... aktivní nadpis vedoucí do hlavní stránky  
+`description: moje stránky` ... volitelný text ve formě HTML, který šablona ukazuje  
+[`default`](https://jekyllrb.com/docs/configuration/front-matter-defaults/) ... výchozí hodnoty pro stránky  
 
 ## Témata
 
@@ -31,7 +31,7 @@ description: moje stránky ... volitelný text ve formě HTML, který šablona u
 
 ## Front Matter v md dokumentech
 
-Je na začátku ohraničen řádky "---", "---". Nepovinné
+Je na začátku ohraničen řádky `---`, `---`. Nepovinné
 
-title: název stránky ... nahrazuje # nadpis první kategorie
-layout: default ... výchozí vzhled stránky, bývá v tématu v adresáři _layouts
+`title: název stránky` ... nahrazuje `# nadpis` první kategorie  
+`layout: default` ... výchozí vzhled stránky, bývá v tématu v adresáři `_layouts`

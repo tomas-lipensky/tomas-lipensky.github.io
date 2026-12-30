@@ -25,7 +25,7 @@ public class Hello extends HttpServlet {
 }
 ```
   
-javac -classpath /usr/share/tomcat6/lib/tomcat6-servlet-2.5-api-6.0.26.jar -d /usr/share/tomcat6/webapps/WEB-INF/classes/ Hello.java
+`javac -classpath /usr/share/tomcat6/lib/tomcat6-servlet-2.5-api-6.0.26.jar -d /usr/share/tomcat6/webapps/WEB-INF/classes/ Hello.java`  
 
 ### Servlet HelloHtml
 
@@ -41,12 +41,12 @@ public class HelloHtml extends HttpServlet {
   throws ServletException, IOException {
     response.setContentType("text/html");
     PrintWriter out = response.getWriter();
-    String docType = "&lt;!DOCTYPE HTML PUBLIC \"=//W3C/DTD HTML 4.0" +
-      "Transitional//EN\"&gt;\n";
-    out.println(docType + "&lt;HTML&gt;\n" +
-      "&lt;HEAD&gt;&lt;TITLE&gt;Hello HTML&lt;/TITLE&gt;&lt;/HEAD&gt;" +
-      "&lt;BODY&gt;\n&lt;H1&gt;Hello&lt;/H1&gt;\n" +
-      "&lt;/BODY&gt;&lt;/HTML&gt;");
+    String docType = "<!DOCTYPE HTML PUBLIC \"=//W3C/DTD HTML 4.0" +
+      "Transitional//EN\">\n";
+    out.println(docType + "<HTML>\n" +
+      "<HEAD><TITLE>Hello HTML</TITLE></HEAD>" +
+      "<BODY>\n<H1>Hello</H1>\n" +
+      "</BODY></HTML>");
   }
 }
 ```

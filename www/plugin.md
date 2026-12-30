@@ -8,9 +8,9 @@ title: IBM WebSphere plugin
 
 ## Cesty
 
-PLUGIN=/opt/IBM/HTTPServer/Plugin
+`PLUGIN=/opt/IBM/HTTPServer/Plugin`
 
 ## Generování pluginu
 
-$PROFIL/bin/GenPluginCfg.sh ... generování XML konfiguračního souboru pro plugin pro všechny webservery v profilu
-$WAS/bin/GenPluginCfg.sh -propagate yes -node.name NODE -server.name AS -webserver.name W1 ... generování a propagace XML konfiguračního souboru pro plugin pro zadaný server
+`$PROFIL/bin/GenPluginCfg.sh` ... generování XML konfiguračního souboru pro plugin pro všechny webservery v profilu  
+`$WAS/bin/GenPluginCfg.sh -propagate yes -node.name NODE -server.name AS -webserver.name W1` ... generování a propagace XML konfiguračního souboru pro plugin pro zadaný server

@@ -15,9 +15,9 @@ konkurence - [Informatica MDM](http://www.informatica.com/us/products/master-dat
 
 ### Interní odkazy
 
-[WAS](was.html)  
+[WAS](../www/was)  
 [Python](../dev/python.html)  
-[JACL](jacl.html)  
+[JACL](../www/jacl)  
 
 ## MDM portfolio
 

@@ -2,9 +2,9 @@
 title: WebSphere Portal
 ---
 
-## Externí Odkazy
+## Externí odkazy
 
-[IBM Support Assistant Lite](https://www-304.ibm.com/support/docview.wss?rs=688&uid=swg24008662) w WebSphere Portal  
+[IBM Support Assistant Lite](https://www-304.ibm.com/support/docview.wss?rs=688&uid=swg24008662) pro WebSphere Portal  
 
 ## wpscript
 
@@ -17,63 +17,78 @@ title: WebSphere Portal
 
 Interaktivní mód:  
 
-wp_root/bin/wpscript.sh -port 8882  
-wsadmin&gt; $Portal login wpsadmin pwsadmin  
-wsadmin&gt; $Content find page uniquename "wps.My Portal.Welcome" select  
-wsadmin&gt; $Content create page "My New Page" html
+`wp_root/bin/wpscript.sh -port 8882`  
+`wsadmin> $Portal login wpsadmin pwsadmin`  
+`wsadmin> $Content find page uniquename "wps.My Portal.Welcome" select`  
+`wsadmin> $Content create page "My New Page" html`
 
 Příkazy:
 
-$Portal help  
-$Portal login USER PASSWD  
-$Portal logout  
-$Content help  
-$Content select the root ... ukáže ID root dokumentu  
-$Content select [$Content create label AAA] ... ukáže ID vytvořeného labelu AAA  
-$Content create page BBB ... Vytvoří stránku BBB  
-$Layout help  
-$Layout help select  
-$Portlet – MBeam Portlet  
-$Look – MBeam Look  
-$Access  
-$Paclist  
+`$Portal help`  
+`$Portal login USER PASSWD`  
+`$Portal logout`  
+`$Content help`  
+`$Content select the root` ... ukáže ID root dokumentu  
+`$Content select [$Content create label AAA]` ... ukáže ID vytvořeného labelu AAA  
+`$Content create page BBB` ... vytvoří stránku BBB  
+`$Layout help`  
+`$Layout help select`  
+`$Portlet` – MBean Portlet  
+`$Look` – MBean Look  
+`$Access`  
+`$Paclist`  
 
 ## xmlaccess
 
-Export celého portálu:  
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;  
-&lt;request type="update" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" **type="export"** export-users="false"&gt;  
-&lt;portal action="export"/&gt;  
-&lt;/request&gt;
+Export celého portálu:
 
-Získání seznamu všech zdrojů stejného typu:  
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;  
-&lt;request type="update" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" **type="export"** create-oids="false"&gt;  
-&lt;portal action="locate"&gt;  
-&lt;content-node action="export" objectid="*"/&gt;  
-&lt;/portal&gt;  
-&lt;/request&gt;
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" type="export" export-users="false">
+<portal action="export"/>
+</request>
+```
 
-Získání konkrétní stránky z portálu pomocí unikátního jména:  
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;  
-&lt;request type="update" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" **type="export"**&gt;  
-&lt;portal action="locate"&gt;  
-&lt;content-node action="export" uniquename="wps.MyPortal.Welcome.My Page"/&gt;  
-&lt;/portal&gt;  
-&lt;/request&gt;
+Získání seznamu všech zdrojů stejného typu:
 
-Získání stránky se všemi potomkovými objekty:  
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;  
-&lt;request type="update" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" **type="export"** create-oids="true"&gt;  
-&lt;portal action="locate"&gt;  
-&lt;content-node action="export" objectid="wps.My Portal" export-descendents="true"/&gt;  
-&lt;/portal&gt;  
-&lt;/request&gt;
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" type="export" create-oids="false">
+<portal action="locate">
+<content-node action="export" objectid="*"/>
+</portal>
+</request>
+```
 
-Modifikace Unikátního jména:  
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;  
-&lt;request type="update" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" **type="update"** create-oids="false"&gt;  
-&lt;portal action="locate"&gt;  
-&lt;content-node action="update" objectid="_6_003II98OB041FAI_255" uniquename="my.portal.news"/&gt;  
-&lt;/portal&gt;  
-&lt;/request&gt;
+Získání konkrétní stránky z portálu pomocí unikátního jména:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" type="export">
+<portal action="locate">
+<content-node action="export" uniquename="wps.MyPortal.Welcome.My Page"/>
+</portal>
+</request>
+```
+
+Získání stránky se všemi potomkovými objekty:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" type="export" create-oids="true">
+<portal action="locate">
+<content-node action="export" objectid="wps.My Portal" export-descendents="true"/>
+</portal>
+</request>
+```
+
+Modifikace unikátního jména:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<request xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="PortalConfig_1.3.xsd" type="update" create-oids="false">
+<portal action="locate">
+<content-node action="update" objectid="_6_003II98OB041FAI_255" uniquename="my.portal.news"/>
+</portal>
+</request>
+```

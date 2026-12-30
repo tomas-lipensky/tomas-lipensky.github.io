@@ -6,7 +6,7 @@ title: Webové technologie
 
 (Load Balancer + Proxy cache) --- (HTTP server) --- (Plugin) --- (aplikační server) --- (aplikace na AS, například WP, WSS, ...)
 
-Aplikace zpravidla běží buď ve webovém kontejneru (programové prostředí umožňující aplikaci vystupovat na internetu), nebo v EJB kontejneru (programové prostředí umožňující aplikacím komunikovat s firemním softwarem, jako je DB nebo ERP, odděleně od webu a obecných aplikací, tedy aplikací zahrnujících různé programovací kódy, například C/C++; WAS Network Deployment). Jednotlivé aplikace mezi sebou nejčastěji komunikují pomocí zpráv JMS. K tomu slouží infrastruktura JMS zajišťovaná například pomocí WAS SIB, MQ nebo WESB. Pro komunikaci mezi jednotlivými programy lze použít šifrování SSL pomocí [klíčů SSL](ssl.html).
+Aplikace zpravidla běží buď ve webovém kontejneru (programové prostředí umožňující aplikaci vystupovat na internetu), nebo v EJB kontejneru (programové prostředí umožňující aplikacím komunikovat s firemním softwarem, jako je DB nebo ERP, odděleně od webu a obecných aplikací, tedy aplikací zahrnujících různé programovací kódy, například C/C++; WAS Network Deployment). Jednotlivé aplikace mezi sebou nejčastěji komunikují pomocí zpráv JMS. K tomu slouží infrastruktura JMS zajišťovaná například pomocí WAS SIB, MQ nebo WESB. Pro komunikaci mezi jednotlivými programy lze použít šifrování SSL pomocí [klíčů SSL](../sw/security.html).
 
 ## Load balancery, proxy cache a další
 
@@ -115,7 +115,7 @@ JRebel ... plugin do IDE pro online implementaci javovských tříd do JVM pomoc
 ## Inspekce a kontrola síťového toku
 
 [Síťový tok](network_flow.html)  
-telnet a specificky protokol viz [dev/http](../dev/http.html), SMTP, ...  
+telnet a specifický protokol viz [dev/http](../dev/http.html), SMTP, ...  
 
 ## Vývoj
 
@@ -137,5 +137,5 @@ Firefox
 [Mozilla wiki](https://developer.mozilla.org/en-US/docs/Mozilla/)  
 [Vivaldi](https://vivaldi.com)  
 Chrome  
-curl ... webový klient CLI  
-wget ... webový klient CLI
+`curl` ... webový klient CLI  
+`wget` ... webový klient CLI

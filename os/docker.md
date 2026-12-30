@@ -2,7 +2,7 @@
 title: Docker
 ---
 
-## Externi odkazy
+## Externí odkazy
 
 [Docker - FAQ](http://prakhar.me/docker-curriculum/)  
 
@@ -10,11 +10,53 @@ title: Docker
 
 `export DOCKER_HOST=ssh://user@server` ... docker příkaz se bude vykonavat vzdáleně na zadaném serveru  
 .docker/config.json ... konfigurace docker clienta  
-docker info ... ukáže informace o Dockeru: verze, ipadresy, certifikáty atd  
-docker system info ... to samé jako docker info  
-docker system df ... informace o místu na disku, co docker zabírá  
-docker system events ... sledování událostí v reálném čase  
+`export DOCKER_HOST=ssh://user@server` ... docker příkaz se bude vykonávat vzdáleně na zadaném serveru  
+`.docker/config.json` ... konfigurace docker clienta  
+`docker info` ... ukáže informace o Dockeru: verze, IP adresy, certifikáty atd.  
+`docker system info` ... to samé jako `docker info`  
+`docker system df` ... informace o místu na disku, co docker zabírá  
+`docker system events` ... sledování událostí v reálném čase  
+
 ## Nástroje
+
+[portainer](http://portainer.io) ... grafická administrace Dockeru, Swarmu, Kubernetes, Nomad  
+`buildah` ... nástroj na buildování a odesílání Docker obrazů  
+`kaniko` ... jako buildah – nástroj na buildování a odesílání Docker obrazů  
+
+## Služba docker
+
+`systemctl start docker.io`  
+`rm -rf /var/lib/docker/aufs` ... v případě problému se startem je toto oprava  
+
+## Obrazy
+
+`docker search centos` ... hledá CentOS obrazy na [hub.docker.com/_/centos/](https://hub.docker.com/_/centos/)  
+`docker pull centos:7` ... stáhne CentOS obraz z [hub.docker.com/_/centos/](https://hub.docker.com/_/centos/)  
+`docker pull` [`jdeathe/centos-ssh`](https://hub.docker.com/r/jdeathe/centos-ssh/) ... CentOS 7 + ssh  
+`docker images` ... seznam obrazů  
+`docker image rm b46fb5eafd46` ... smaže obraz b46fb5eafd46  
+`docker history centos:7` ... historie obrazu (kdy se dělaly jaké úpravy)  
+`docker inspect centos:7` ... podrobné informace o obrazu, jako třeba obsah Docker souboru  
+`docker tag b46fb5eafd46 server:port/image:3.3.0` ... přidá tag, repozitář server:port/image, verze 3.3.0  
+
+## Kontejnery
+
+`docker` [`run`](https://docs.docker.com/engine/reference/run/) `-i -t -p 80:80 d4350798c2ee /bin/bash` ... spustí kontejner s příkazem bash  
+`docker run --mount type=bind,source=/mnt/docker1,target=/data,readonly --name "kontejner_s_diskem" kontejner1` ... vytvoří nový kontejner z obrazu kontejner1, pojmenuje ho a namountuje disk  
+`docker run --mount source=myvol2,target=/app kontejner` ... vytvoří kontejner s namountovaným volume  
+`docker run -v myvol:/app kontejner` ... to samé  
+`docker run --rm -it --cap-add=SYS_ADMIN debian:jessie` ... spustí docker se SYS_ADMIN právy (možnost mountovat file systémy a jiné)  
+`docker run --user root --name mujkontejner -p 8000:8000 nginx` ... spustí kontejner pod rootem, nastaví jméno kontejneru a publikaci portů  
+[`docker ps -a`](https://docs.docker.com/engine/reference/commandline/ps/) ... vylistuje kontejnery  
+`docker ps -a -q -f ancestor=image1` ... vylistuje jen kontejnery vzniklé z obrazu image1, zobrazí jen ID (lze kombinovat s `docker rm` atd.)  
+`docker start 3a09b2588478` ... spustí kontejner  
+`docker stop 3a09b2588478` ... ukončí kontejner  
+`docker rm -f 3a09b2588478` ... smaže kontejner, i pokud jede  
+`docker attach 3a09b2588478` ... připojí se ke kontejneru  
+`docker exec -i 3a09b2588478 /bin/bash` ... spustí interaktivně na kontejneru bash  
+`docker commit 3a09b2588478 ubuntu:14.04` ... uloží kontejner jako nový image  
+`docker container ls -a` ... seznam všech kontejnerů, včetně zastavených  
+`docker logs --since=-2h 3a09b2588478` ... výpis konzole kontejneru za poslední 2 hodiny  
 
 [portainer](http://portainer.io) ... grafická administrace Dockeru, Swarmu, Kubernetes, Nomad  
 buildah ... nastroj na buildování a odesílání Docker obrazů  
@@ -35,6 +77,7 @@ docker image rm b46fb5eafd46 ... smaže obraz b46fb5eafd46
 docker history centos:7 ... historie obrazu (kdy se dely jake upravy)  
 docker inspect centos:7 ... podrobne informace o obrazu, jako treba obsah Docker souboru  
 docker tag b46fb5eafd46 server:port/image:3.3.0 ... přidá tag, repozitář server:port/image, verze 3.3.0  
+
 ## Kontejnery
 
 docker [run](https://docs.docker.com/engine/reference/run/) -i -t -p 80:80 d4350798c2ee /bin/bash ... spusti kontejner s prikazem bash  
@@ -61,6 +104,7 @@ docker volume inspect my-vol ... ukaze informace o volume
 docker volume ls ... vylistuje jednotky  
 docker volume rm my-vol ... smaze volume  
 docker volume  inspect my-vol ... informace o jednotce  
+
 ## config - konfigurační soubory pro kontejnery
 
 docker config ls ... seznam uložených konfigurací  
@@ -70,6 +114,7 @@ docker config inspect aaa ... ukáže konkrétní konfiguraci
 
 docker network ls ... seznam síťových služeb  
 docker network inspect ingress ... konfigurace síťové služby  
+
 ## Export/import
 
 docker import /tmp/konterner.tgz ... naimportuje kontejner ze souboru  

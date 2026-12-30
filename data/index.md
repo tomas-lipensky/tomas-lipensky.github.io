@@ -80,7 +80,7 @@ IBM InfoSphere Optim Grow ... Aplikace na správu politiky růstu dat - přesouv
 ## Big Data
 
 Netezza
-[Teradata Warehouse](../db/td) - datovy sklad pro strukturovana data v zadu peta bajtu
+[Teradata Warehouse](../db/teradata) - datovy sklad pro strukturovana data v zadu peta bajtu
 Hadoop ... clusterovy filesystem - spojovani datovych ulozist na tisicovkach nodu - datove uloziste na nestrukturovana data
 [FPA](http://dmg.org/pfa/docs/motivation/) ... Portable Format for Analytics ... metoda k vyuziti hadoop a jinych nastroju na analyzu dat
 Aster DB - discovery platvorm - reseni na polostrukturovana data - ukladani, transformace nestrukturovanycn na polostrukturovana

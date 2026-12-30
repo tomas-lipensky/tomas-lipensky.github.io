@@ -16,7 +16,7 @@ Starý nazev pro PowerCenter byl Power Mart. Proto zkratky pm.
 
 ## Interní odkazy
 
-[WAS](was.html)  
+[WAS](../www/was)  
 
 ## Architektura
 

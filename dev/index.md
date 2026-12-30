@@ -50,7 +50,7 @@ JUnit ... Testovací framework napsaný v Javě - sada nástrojů na testování
  [perl](perl.html)
  [Python/Jython](python.html)
  [TCL/JACL](tcl.html)
- [BAT soubory](../os/bat.html)
+ [BAT soubory](../os/win-bat.html)
  [VBScript](vbs.html)
  [GUI Designer: Koda](http://www.autoitscript.com/forum/topic/32299-gui-designer-koda-1730/) - [Autoit](http://www.autoitscript.com/site/) - Skriptovací nástroj na Windows
 

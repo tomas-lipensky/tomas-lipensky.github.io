@@ -18,71 +18,71 @@ title: WebSphere MQ
 
 ## Soubory, adresáře, konfigurace
 
-/opt/mqm ... adresář s MQ  
-/var/mqm/qmgrs ... Fronty MQ Manageru  
-/var/mqm/mqs.ini ... konfigurace MQ  
-/var/mqm/mqclient.ini  
-/var/mqm/qmgrs/QM_ELIX_PRD1/qm.ini  
+`/opt/mqm` ... adresář s MQ  
+`/var/mqm/qmgrs` ... fronty MQ Manageru  
+`/var/mqm/mqs.ini` ... konfigurace MQ  
+`/var/mqm/mqclient.ini`  
+`/var/mqm/qmgrs/QM_ELIX_PRD1/qm.ini`  
 
 ## Stop/Start
 
-endmqlsr ... stop MQ listeneru  
-endmqm QM_DEV ... zastaví MQ managera  
+`endmqlsr` ... stop MQ listeneru  
+`endmqm QM_DEV` ... zastaví MQ managera  
 
 ## Informace
 
-dspmqver ... napíše verzi MQ  
-mqrc 2009 ... informace o Reason Codu RC 2009  
+`dspmqver` ... napíše verzi MQ  
+`mqrc 2009` ... informace o Reason Codu RC 2009  
 
 ## [Procesy](https://www.ibm.com/developerworks/community/blogs/messaging/entry/an_introduction_to_websphere_mq_queue_manager_processes30?lang=en)
 
-amqzxma0 ... Execution controler - rodičovský proces queue manageru  
-amqzlaa0 ... Agent - přijímá dotazy od aplikací, odpovídá na ně, součást queue manageru  
-amqzmur0 ... restartable (mur0) - logovací proces transačních informací do log souboru  
-amqzmuc0 ... critical (muc0) - logovací proces transačních informací do log souboru  
-amqzfuma ... Object Authority Manager - autorizuje připojující aplikační procesy  
-amqrmppa ... Channel pooler - přebírá dotazy od listeneru a předává je agentovi  
-amqrrmfa ... repository process - proces starající se v clusteru o služby v rámci repository queue  
-runmqlsr ... listener - naslouchá na TCP příchozí spojení do Queue managera  
+`amqzxma0` ... Execution controller – rodičovský proces queue manageru  
+`amqzlaa0` ... Agent – přijímá dotazy od aplikací, odpovídá na ně, součást queue manageru  
+`amqzmur0` ... restartable (mur0) – logovací proces transačních informací do log souboru  
+`amqzmuc0` ... critical (muc0) – logovací proces transačních informací do log souboru  
+`amqzfuma` ... Object Authority Manager – autorizuje připojující aplikační procesy  
+`amqrmppa` ... Channel pooler – přebírá dotazy od listeneru a předává je agentovi  
+`amqrrmfa` ... repository process – proces starající se v clusteru o služby v rámci repository queue  
+`runmqlsr` ... listener – naslouchá na TCP příchozí spojení do queue managera  
 
 ## Logy
 
 Zapnutí rozšířeného logování: [http://www-01.ibm.com/support/docview.wss?uid=swg21660642](http://www-01.ibm.com/support/docview.wss?uid=swg21660642)  
-/var/mqm/qmgrs/*/errors/*.LOG  
-/var/mqm/errors/*.LOG  
+`/var/mqm/qmgrs/*/errors/*.LOG`  
+`/var/mqm/errors/*.LOG`  
 
 ## Práce se MQ Managerem
 
-crtmqm test ... (Create MQ Manager) Vytvoří lokální MQ manager "test" a nadefinuje příslušné objekty  
-crtmqm -sa -u DEVQMGR.DLQ DEVQMGR ... vytvoří frontu DEVQMGR a Deadletter frontu DEVQMGR.DLQ  
-strmqm test ... (Start MQ Manager) Spustí MQ Manager  
-dspmq ... ukáže běžící MQ managerů  
-endmqm test ... (End MQ Manager) Ukončí běžícího MQ Managera  
-dltmqm test ... (Delete MQ Manager) Smaže MQ managera
+`crtmqm test` ... (Create MQ Manager) vytvoří lokální MQ manager "test" a nadefinuje příslušné objekty  
+`crtmqm -sa -u DEVQMGR.DLQ DEVQMGR` ... vytvoří frontu DEVQMGR a Deadletter frontu DEVQMGR.DLQ  
+`strmqm test` ... (Start MQ Manager) spustí MQ Manager  
+`dspmq` ... ukáže běžící MQ managery  
+`endmqm test` ... (End MQ Manager) ukončí běžícího MQ Managera  
+`dltmqm test` ... (Delete MQ Manager) smaže MQ managera  
 
-dspmqcsv test ... ukáže stav Command Serveru i MQM test  
-endmqcsv test ... zastaví Command Server i MQM test  
-strmqcsv test ... spustí Command Server i MQM test
+`dspmqcsv test` ... ukáže stav Command Serveru i MQM test  
+`endmqcsv test` ... zastaví Command Server i MQM test  
+`strmqcsv test` ... spustí Command Server i MQM test  
 
-setmqaut -m QM1 -n QM1.QUEUE -t queue -g users +put ... nastav MTA autoritu pro query manager QM1, frontu QM1.QUEUE typu "queue" pro grupu users tak, že přidá právo na "put"  
-setmqaut -m QM1 -n QM1.QUEUE -t queue -g users -all +put ... nastav MTA autoritu pro query manager QM1, frontu QM1.QUEUE typu "queue" pro grupu users tak, že přidá právo na "put" a vypne ostatní
+`setmqaut -m QM1 -n QM1.QUEUE -t queue -g users +put` ... nastaví MQ autoritu pro queue manager QM1, frontu QM1.QUEUE typu "queue" pro skupinu users tak, že přidá právo na "put"  
+`setmqaut -m QM1 -n QM1.QUEUE -t queue -g users -all +put` ... nastaví MQ autoritu pro queue manager QM1, frontu QM1.QUEUE typu "queue" pro skupinu users tak, že přidá právo na "put" a vypne ostatní  
 
-jmsadmin ... ovládání JMS  
+`jmsadmin` ... ovládání JMS  
 
 ### run MQ Script Commands - [runmqsc](mqsc.html)
 
-[runmqsc](mqsc.html) test ... (Run MQ's commands) administrační konzola pro MQM test, něco jako wsadmin  
-echo "dis qmgr" | [runmqsc](mqsc.html) ... zadání příkazu pro runmqsc  
-echo "dis q(*)" | [runmqsc](mqsc.html) ... seznam front v MQM  
-[runmqsc](mqsc.html) QM1 &lt; commands.mqrc ... spuštění příkazu ze souboru  
+[`runmqsc`](mqsc.html) `test` ... (Run MQ's commands) administrační konzola pro MQM test, něco jako wsadmin  
+`echo "dis qmgr" |` [`runmqsc`](mqsc.html) ... zadání příkazu pro runmqsc  
+`echo "dis q(*)" |` [`runmqsc`](mqsc.html) ... seznam front v MQM  
+[`runmqsc`](mqsc.html) `QM1 < commands.mqrc` ... spuštění příkazu ze souboru  
 
-## MQSeriesSamples - utility pro MQ v rámci balíčku samples
+## MQSeriesSamples – utility pro MQ v rámci balíčku samples
 
-/opt/mqm/samp/bin/amqsput test QM1 &lt; messages.txt ... Vloží zprávu do fronty test v query manageru QM1  
-/opt/mqm/samp/bin/amqsget test QM1 ... Vezme zprávu z fronty test v query manageru QM1  
-amqsspx -m QM2 -w unlimited -t /global/recipes ... Zapne odběr (subscribe) diskuze (topic) /global/recipes v QM2  
-amqsmon -m QM2 -t statistics &gt; stat.txt ... zapíše nasbírané statistiky do souboru  
-amqsmon -m QM2 -t accounting &gt; acc.txt ... zapíše nasbíraný accounting (operace) do souboru  
+`/opt/mqm/samp/bin/amqsput test QM1 < messages.txt` ... vloží zprávu do fronty test v queue manageru QM1  
+`/opt/mqm/samp/bin/amqsget test QM1` ... vezme zprávu z fronty test v queue manageru QM1  
+`amqsspx -m QM2 -w unlimited -t /global/recipes` ... zapne odběr (subscribe) diskuze (topic) /global/recipes v QM2  
+`amqsmon -m QM2 -t statistics > stat.txt` ... zapíše nasbírané statistiky do souboru  
+`amqsmon -m QM2 -t accounting > acc.txt` ... zapíše nasbíraný accounting (operace) do souboru
 
 ## pojmy
 
@@ -94,13 +94,13 @@ CCSID ... Coded Character Set ID - informace o kódování, spolu s "Encoding" a
 
 ## MQ klient
 
-SET MQSERVER=CHANNEL1/TCM/localhost(9002)
-SET MQCHLLIB=C:\m1m ... nastavení proměnné MQCHLLIB pro MQ klienta  
-SET MQSSLKEYR=C:\KEYS\key ... nastavení lokace KDB klíčenky (C:\KEYS\key.kdb)  
-amqsgbrc QUEUE ... otestuje klienta - vylistuje obsah fronty QUEUE  
+`SET MQSERVER=CHANNEL1/TCM/localhost(9002)`  
+`SET MQCHLLIB=C:\m1m` ... nastavení proměnné MQCHLLIB pro MQ klienta  
+`SET MQSSLKEYR=C:\KEYS\key` ... nastavení lokace KDB klíčenky (`C:\KEYS\key.kdb`)  
+`amqsgbrc QUEUE` ... otestuje klienta – vylistuje obsah fronty QUEUE  
 
 ## Ostatní
 
-amqiclen ... clear mqm owned IPC resource  
-ipcrm ... clear any resources not cleared  by amqiclen  
-crtmqcvx ... provádí konverze na převod kódování, formátu atd
+`amqiclen` ... clear mqm owned IPC resource  
+`ipcrm` ... clear any resources not cleared by amqiclen  
+`crtmqcvx` ... provádí konverze na převod kódování, formátu atd.

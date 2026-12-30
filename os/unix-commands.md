@@ -317,7 +317,7 @@ echo [${num:5:7}](http://www.softpanorama.org/Scripting/Shellorama/Reference/str
 `read x` ... načte z klávesnice řádek a přiřadí jej proměnné x  
 `for x in y do z done` ... proměnné x přiřad postupně prvky z y a vždy proveď z  
 `while x; do y done` ... dokud je pravda x pak dělej y  
-until [ podminka ]( podminka ); do příkaz; done ... dělej, dokud nenastane podmínka  
+`until [ podminka ]( podminka ); do příkaz; done` ... dělej, dokud nenastane podmínka  
 `exit n` ... ukončí dávku a vrátí výstupní kód n  
 `shift` ... posune argumenty doleva  
 `prikaz1 && prikaz2` ... pokud se provede prikaz1, pak vykonej prikaz2 a vrat nula, pokud vystup obou je 0  

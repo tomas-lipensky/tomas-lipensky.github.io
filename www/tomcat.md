@@ -11,17 +11,16 @@ title: Tomcat
 
 ## Tomcat Manager
 
-http://{host}:{port}/manager/{command}?{parameters}
-http://localhost:8080/manager/html ... připojení do managera
-http://localhost:8080/manager/status ... status paměti a prostředí
-http://localhost:8080/manager/list ... seznam a status aplikací
-http://localhost:8080/manager/sessions?path=/aaa ... status sessions pro aplikaci aaa
-http://localhost:8080/manager/sessions?path=/aaa ... status sessions pro aplikaci aaa
+`http://{host}:{port}/manager/{command}?{parameters}`  
+`http://localhost:8080/manager/html` ... připojení do managera  
+`http://localhost:8080/manager/status` ... status paměti a prostředí  
+`http://localhost:8080/manager/list` ... seznam a status aplikací  
+`http://localhost:8080/manager/sessions?path=/aaa` ... status sessions pro aplikaci aaa  
 
 ### Tomcat konfigurace
 
-$tomcat/conf/server.xml ... porty, context root atd
-  &lt;host&gt;&lt;Context path="/aaa" docBase="aaa-1.0-SNAPSHOT"/&gt;&lt;/host&gt; ... jiný kontext root pro aplikace aaa-1.0-SNAPSHOT
-$tomcat/conf/ENGINE/HOST/APLIKACE.xml (např. $tomcat/conf/Catalina/localhost/example.xml)
-$tomcat/conf/
-$tomcat/conf/tomcat-users.xml ... uživatelé, hesla a role
+`$tomcat/conf/server.xml` ... porty, context root atd.  
+`<Host><Context path="/aaa" docBase="aaa-1.0-SNAPSHOT"/></Host>` ... jiný context root pro aplikaci aaa-1.0-SNAPSHOT  
+`$tomcat/conf/ENGINE/HOST/APLIKACE.xml` (např. `$tomcat/conf/Catalina/localhost/example.xml`)  
+`$tomcat/conf/`  
+`$tomcat/conf/tomcat-users.xml` ... uživatelé, hesla a role
