@@ -33,9 +33,9 @@ title: Azure
 
 ## Interní odkazy
 
-[AZCLI](AZCLI)  
+[AZCLI](azcli)  
 [PowerShellAzure](PowerShellAzure)  
-[AzureRestApi](AzureRestApi)  
+[AzureRestApi](azurerestapi)  
 [Azure dotazy na logy a diagnostiku](azure-dotazy) ... Kusto Query Language  
 [azure-runbook](azure-runbook)  
 [azure-arm](azure-arm)  

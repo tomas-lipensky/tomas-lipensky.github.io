@@ -93,4 +93,4 @@ return m sg
 [Authenticating Node-RED using JSONWebToken - Part 2](https://www.compose.com/articles/authenticating-node-red-using-jsonwebtoken-part-2/) - popis i animované obrázky  
 [5-minute Signup Forms with Node-RED and Compose](https://www.compose.com/articles/5-minute-signup-with-node-red-and-compose/) - popis i animované obrázky  
 [Power Prototyping with MongoDB and Node-RED](https://www.compose.com/articles/power-prototyping-with-mongodb-and-node-red-2/) - popis i animované obrázky  
-[Quick Connections for MongoDB with Node-RED](www.compose.com/articles/quick-connections-for-mongodb-with-node-red/) - popis i animované obrázky  
+[Quick Connections for MongoDB with Node-RED](https://www.compose.com/articles/quick-connections-for-mongodb-with-node-red/) - popis i animované obrázky  

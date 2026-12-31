@@ -67,4 +67,4 @@ IEEE 1471-2000 standard
 
 ## IT řešení
 
-[sw:service_mesh](sw/service_mesh)
+[sw:service_mesh](../sw/service_mesh)

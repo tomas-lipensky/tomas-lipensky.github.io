@@ -6,7 +6,7 @@ title: Cognos BIRT
 
 ## Externí odkazy
 
-[Cognos BI training](www.ibm.com/cognos/training)  
+[Cognos BI training](https://www.ibm.com/cognos/training)  
 [IBM Support page](https://www-947.ibm.com/support/entry/myportal/support)  
 [Fixlist for Cognos BI 10.2](http://www-01.ibm.com/support/docview.wss?uid=swg27027081)
 [DW - IBM Cognos Proven Practices: Securing the IBM Cognos 10 BI Environment](http://www.ibm.com/developerworks/data/library/cognos/security/cognos_bi_platform/page602.html)  

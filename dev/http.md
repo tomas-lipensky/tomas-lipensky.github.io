@@ -64,4 +64,4 @@ CONNECT 1.2.3.5:80 GET /
 
 ## Další příkazy pro http komunikaci
 
-`wget`, `curl`, GET ... viz [Unix - příkazy](/unix/commands.html)
+`wget`, `curl`, GET ... viz [Unix - příkazy](../os/unix-commands.html)

@@ -7,7 +7,7 @@ title: AI - Artificial Intelligence - umělá inteligence
 [https://chatgpt.com/](https://chatgpt.com/) - prompt pro povídání si s umělou inteligencí  
 [https://gemini.google.com/app](https://gemini.google.com/app) - Google Gemini - Jako ChatGPT  
 [https://claude.ai/](https://claude.ai/) ... lepší na programování  
-[Copilot](sw/copilot)  
+[Copilot](../sw/copilot)  
 [https://www.perplexity.ai](https://www.perplexity.ai) - jako ChatGPT, dodá internetové odkazy, odkud čerpal pro odpověď  
 
 ### texty

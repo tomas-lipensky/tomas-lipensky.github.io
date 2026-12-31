@@ -12,4 +12,4 @@ Kooperativa a Axa nabízí k cestovnímu pojištění i asistencní službu za p
 ## Chorvatsko
 
 [novalja](https://www.novalja.cz/chorvatsko/vyhledane-apartmany/?date_start=15.+08.+2017&date_days=6-8+noc%C3%AD&person_count=5+osob) - ubytování Chorvatsko  
-[booking.com](booking.com)
+[booking.com](https://booking.com)

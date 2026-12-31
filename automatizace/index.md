@@ -51,7 +51,7 @@ cobbler ... řešení automatickou instalací linuxu
 ### Orchestrace provisioningu VM a kontejneru
 
 [Vagrant](vagrant.html)  
-[Kubernetes](Kubernetes)  
+[Kubernetes](kubernetes)  
 Boxgrinder  
 Docker  
 Hashicorp  

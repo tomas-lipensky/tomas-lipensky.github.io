@@ -5,7 +5,7 @@ title: vsts
 ## Azure DevOps (VSTS, VSO), TFS
 
 Azure DevOps, dříve Visual Studio Team Services, nebo Visual Studio Online je online platforma pro CI a CD
-TFS (Team Foundation Server) je verzovací systém jako [GIT](dev/git) a [SVN](dev/svn)
+TFS (Team Foundation Server) je verzovací systém jako [GIT](../dev/git) a [SVN](../dev/svn)
 
 ### Odkazy
 

@@ -6,7 +6,7 @@ title: IBM Infosphere - Datastage
 
 [IIS - dokumentace](http://www-01.ibm.com/support/docview.wss?uid=swg27041358#qs)  
 [IIS system requirements](http://www-01.ibm.com/support/docview.wss?uid=swg27036191)  
-[Datastage training](www.ibm.com/datastage/training)  
+[Datastage training](https://www.ibm.com/datastage/training)  
 [IBM Education manager - Monitoring memory consumption of datastage process](http://publib.boulder.ibm.com/infocenter/ieduasst/imv1r0/index.jsp?topic=/com.ibm.iea.infosphere_is/infosphere_is/8.5/ProbDeter/MemoryUsage/player.html)  
 [IBM Education manager - Datastage](http://publib.boulder.ibm.com/infocenter/ieduasst/imv1r0/index.jsp?topic=/com.ibm.iea.datastage/plugin_coverpage.html)  
 [InfoSphere DataStage](https://www-947.ibm.com/support/entry/myportal/product/information_management/infosphere_datastage?productContext=-2069227258) – stránka podpory  

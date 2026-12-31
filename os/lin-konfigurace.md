@@ -4,7 +4,7 @@ title: lin-konfigurace
 
 ## Ubuntu
 
-[Ubuntu](Ubuntu) - apt remove example-content #… odebere zbytečný balíček - písničku a video
+[Ubuntu](ubuntu) - apt remove example-content #… odebere zbytečný balíček - písničku a video
 
 LVM šifrované na úrovni PV nebo [LV](https://petrnosek.cz/lvm-a-sifrovani-dat-na-hdd-pomoci-dm-crypt-luks/)? LV, protože si můžeme vybrat, jaké LV nešifrovat a které šifrovat. Lépe se přenášejí mezi PV, bezpečnější, chráněné proti přenosu na nechráněné PV  
 

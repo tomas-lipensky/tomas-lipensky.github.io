@@ -133,7 +133,7 @@ rsn_pairwise=CCMP
 
 ## Modem a GPRS/EDGE/4G připojení
 
-`pppd call XXX` ... iniciuje spojení s GPRS operátorem nastaveným v [/etc/ppp/peers/xxx](etc-ppp-peers-XXX)  
+`pppd call XXX` ... iniciuje spojení s GPRS operátorem nastaveným v [/etc/ppp/peers/xxx](etc-ppp-peers-xxx)  
 [`/etc/chatscripts/xxx`](etc-chatscripts-xxx) ... [AT příkazy](at.html) pro komunikaci s modemem, na který se odkazuje /etc/ppp/peers/xxx  
 [`/etc/ppp/chap-secrets`](etc-ppp-chap-secrets) ... autentifikační údaje pro pppd  
 `killall -HUP pppd` ... ukončí spojení s operátorem a ukončí pppd  
