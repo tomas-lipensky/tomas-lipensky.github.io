@@ -30,7 +30,7 @@ Jython je implementace Pythonu, celá napsaná v Javě.
 [Kniha Ponořme se do Pythonu 3](http://www.root.cz/knihy/ponorme-se-do-pythonu-3/)  
 [Prima seriál o Pythonu na sallyx.org](http://www.sallyx.org/sally/python/)  
 
-[WebSphere Application Server](../was/was.html) Jython příkazy  
+[WebSphere Application Server](../www/was.html) Jython příkazy  
 [Quickly](http://wiki.ubuntu.com/quickly) - vývojový nástroj na jednoduchou a rychlou tvorbu grafického prostředí GTK pro Python  
 
 ### Příkazy

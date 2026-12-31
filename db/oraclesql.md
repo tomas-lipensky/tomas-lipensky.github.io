@@ -2,7 +2,7 @@
 title: Oracle SQL
 ---
 
-Administrace Oracle se nachází na stránkách [Oracle](oracle.html).
+Administrace Oracle se nachází na stránkách [Oracle](oracledb.html).
 
 ## Externí odkazy
 

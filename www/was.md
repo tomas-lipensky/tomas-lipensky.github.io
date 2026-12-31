@@ -139,8 +139,8 @@ Spustit **IBM Update Installer** – průvodce instalací update-u pro WAS, IHS,
 `$WAS/bin/wasprofile.sh -getPath -profileName PROFILE` ... cesta profilu podle jména  
 `$WAS/bin/wasprofile.sh -validateRegistry` ... otestování integrity registru profilu  
 `$WAS/bin/wasprofile.sh -validateAndUpdateRegistry` ... otestování integrity registru profilu, smaže profily, které nelze najít  
-`wsadmin -c "$AdminApp install /home/myDir/myApps/App1.ear {-appname appl1}"` ... pomocí [JACL](../jacl/) příkazu nainstaluje balíček s aplikací  
-`wsadmin -lang jython -c "AdminApp.install('/home/myDir/myApps/App1.ear', '[-appname appl1]')"` ... pomocí [jythonu](../jython/) nainstaluje balíček s aplikací  
+`wsadmin -c "$AdminApp install /home/myDir/myApps/App1.ear {-appname appl1}"` ... pomocí [JACL](jacl) příkazu nainstaluje balíček s aplikací  
+`wsadmin -lang jython -c "AdminApp.install('/home/myDir/myApps/App1.ear', '[-appname appl1]')"` ... pomocí [jythonu](jython) nainstaluje balíček s aplikací  
 `wsadmin -f skript.jacl` ... spustí JACL skript  
 `wsadmin -lang jython -f skript.py` ... spustí Jython skript  
 `wsadmin -f test1.jacl -profile setup.jacl -conntype SOAP -port mymachinesoapportnumber -host mymachine` ... SOAP spojení na server mymachine a spustí JACL skript pod profilem nadefinovaným v setup.jacl  

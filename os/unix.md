@@ -16,7 +16,7 @@ title: unix
 
 ## Externí odkazy
 
-[expect](http://oreilly.com/catalog/expect/chapter/ch03.html) – programování v [TCL](/tcl/), umí poslouchat a posílat odpovědi (možno použít pro telnet atd)  
+[expect](http://oreilly.com/catalog/expect/chapter/ch03.html) – programování v [TCL](../dev/tcl), umí poslouchat a posílat odpovědi (možno použít pro telnet atd)  
 [bash](http://www.gnu.org/s/bash/manual/bash.html)  
 [http://kutngedg.homelinux.org/blog/](http://kutngedg.homelinux.org/blog/) ... blogy o AIX, LINUX, HP-UX, Solarix, SQL, Disk Arrays, ...  
 [http://www.g-loaded.eu/2005/11/10/](http://www.g-loaded.eu/2005/11/10/) ... blogy o Linux problémech a jejich řešení  

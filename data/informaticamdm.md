@@ -12,7 +12,7 @@ ORS - metadata pro Informatica MDM
 
 ## Interní odkazy
 
-[WAS](was.html)  
+[WAS](../www/was.html)  
 
 ## URL aplikace
 

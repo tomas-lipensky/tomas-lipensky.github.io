@@ -14,7 +14,7 @@ title: aix
 [PRINT](aix-print) - Tisk  
 [SERVICES](aix-services) - Služby  
 [WPAR](aix-wpar)  
-[aix-parts](aix-parts)  
+[aix-parts](aix-parts.cre)  
 [aix-profiles](aix-profiles)  
 
 ## Externi odkazy

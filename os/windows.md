@@ -8,11 +8,10 @@ title: Windows
 
 ## Interní odkazy
 
-[CMD a .bat soubory](bat)  
-[Powershell](powershell)  
+[CMD a .bat soubory](win-bat)  
+[Powershell](win-ps1)  
 [registry](win-registry), WER dumpy, ..  
 [Defender](win-defender), inTune, ..  
-[Powershell](ps)  
 [Debugging](win-debug) aneb hledání chyb  
 
 ## Verze

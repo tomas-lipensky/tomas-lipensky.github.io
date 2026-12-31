@@ -117,7 +117,7 @@ title: HP-UX - Správa systému
 `savecrash` ... uloží crash dump obraz  
 `crashutil` ... kopírování crash dump a práce s crashdumpem  
 
-### Speciální zařízení - [DSF](dsf.html)
+### Speciální zařízení - [DSF](hp-dsf.html)
 
 `insf` ... (install special files) vytvoří `/dev/xxx` soubory pro všechna nová zařízení (která byla vložena od posledního rebootu)  
 `insf -v -e -H 64000/0xfa00/0x0` ... znovu vytvoří (`-e`) DSF pro disk v parametru `-H` a ukáže výsledek (`-v`)  
@@ -202,8 +202,8 @@ Služby:
 `/etc/rc.log` ... log soubor spouštění/zastavování služeb  
 `ctrl+\` ... přerušení skriptu startování/stopování služeb  
 
-[Boot PA-RISC System](parisc.html#boot)  
-[Boot Integrity System](integrity.html#boot)  
+[Boot PA-RISC System](hp-parisc.html)  
+[Boot Integrity System](hp-integrity.html)  
 
 - jádro
 - init

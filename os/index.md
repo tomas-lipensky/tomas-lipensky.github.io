@@ -55,7 +55,7 @@ title: Operační systémy
 * [Cluster](hp-cluster.html)
 * Zavaděcí proces: [Integrity](hp-integrity.html) a [PA-RISC](http://tomas.lipensky.cz/os/hp-parisc.html)
 
-**[Solaris/SunOS](solaris.html)**  
+**[Solaris/SunOS](sunos)**  
 
 * [Správa systému](sol-manage.html)
 * [Souborové systémy a data](sol-fs.html)

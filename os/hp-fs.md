@@ -107,7 +107,7 @@ title: HP-UX - File Systémy, LVM, zálohování, Storage
 `pvdisplay -v /dev/dsk/c1t1d1` ... ukáže podrobné informace o PV `c1t1d1` včetně jednotlivých extentů z LV  
 `pvmove /dev/disk/disk3 /dev/disk/disk2` ... přesune všechny fyzické extenty z `disk3` na `disk2`  
 
-## [Veritas LVM](/veritas/fs.html)
+## [Veritas LVM](../sw/fs.html)
 
 `vxinstall` ... nastartuje Veritas VxVM moduly – startuje se poprvé, když se instaluje VxVM  
 `/opt/VRTSob/bin/vea` ... grafické nastavování VxVM  
@@ -123,7 +123,7 @@ title: HP-UX - File Systémy, LVM, zálohování, Storage
 
 ## boot disk
 
-[boot proces](manage.html#boot), [MP - Management processor](mp)  
+[boot proces](hp-manage.html), [MP - Management processor](hp-mp)  
 `lvlnboot -v` ... ukáže boot definice spouštěcího disku  
 `lifls /dev/rdisk/diska` ... u PA-RISC ukáže obsah bootovací oblasti  
 `lifcp /dev/rdisk/diska:AUTO -` ... ukáže obsah souboru AUTO ve startovací LIF oblasti disku  
