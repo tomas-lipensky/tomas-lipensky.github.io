@@ -1,19 +1,19 @@
 ---
-title: citrix
+title: Citrix
 ---
 
 ## Citrix client
 
-### prikazy
+### Příkazy
 
-/opt/Citrix/ICAClient/wfica -desc "GEMB Remote desktop II" ... pripoji se k serveru definovanem timto popisem v appsrv.ini  
-/opt/Citrix/ICAClient/wfica a.ica ... pripoji se k serveru definovanem v tomto souboru  
-/opt/Citrix/ICAClient/wfmgr ... manazer ulozenych spojeni  
+`/opt/Citrix/ICAClient/wfica -desc "GEMB Remote desktop II"` ... připojí se k serveru definovanému tímto popisem v `appsrv.ini`  
+`/opt/Citrix/ICAClient/wfica a.ica` ... připojí se k serveru definovanému v tomto souboru  
+`/opt/Citrix/ICAClient/wfmgr` ... manažer uložených spojení  
 
-### Konfiguracni soubory
+### Konfigurační soubory
 
-~/.ICAClient/wfclient.ini ... obecne chovani Citrix klienta  
-~/.ICAClient/appsrv.ini ... nastaveni zalozek na vzdalene Citrix servery  
-*.ica ... soubory obsahujici wfclient a appsrv cast pro 1 konkretni pripojeni - vetsinou se obdrzi z webu  
+`~/.ICAClient/wfclient.ini` ... obecné chování Citrix klienta  
+`~/.ICAClient/appsrv.ini` ... nastavení záložek na vzdálené Citrix servery  
+`*.ica` ... soubory obsahující `wfclient` a `appsrv` část pro 1 konkrétní připojení – většinou se obdrží z webu  
 
-[Parametr v ICA souborech na nemazani souboru po spusteni](http://kb.mit.edu/confluence/display/istcontrib/How+to+make+a+Citrix+ICA+file+permanent)
+[Parametr v ICA souborech na nemazání souboru po spuštění](http://kb.mit.edu/confluence/display/istcontrib/How+to+make+a+Citrix+ICA+file+permanent)

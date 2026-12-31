@@ -21,7 +21,7 @@ Výchozí port pro Mongo DB je 27017.
 `nslookup -type=txt dxl-cz-pre.hr9bm.mongodb.net`  
 `nslookup -type=srv _mongodb._tcp.dxl-cz-pre.hr9bm.mongodb.net`
 
-## JSON, ovládání atd.
+## JSON, ovládání atd
 
 `mongo --quiet dhsreport --eval "db.getCollectionNames().join('\n')"` ... spustí mongo příkaz z příkazové řádky  
 `mongo "mongodb+srv://SERVER" --username USER -p HESLO` ... připojení do interaktivního módu
@@ -40,11 +40,11 @@ Výchozí port pro Mongo DB je 27017.
 `db.COLLECTION.insert({"name":"tutorials point"})` ... vloží záznam do collection COLLECTION  
 `db.COLLECTION.explain("executionStats").find(  { $and: [ { "userRole":"owner", "userId":"10022"} ] } )` ... ukáže, jak se zpracoval dotaz, kolik času zabral atd.  
 `db.COLLECTION.find().pretty()` ... vylistuje všechny dokumenty (záznamy) v kolekci COLLECTION v pěkném JSON zápisu  
-`db.COLLECTION.find({"item.updated_iso": "2018-03-13T15:54:44+0100"}, {href: 1, "item.updated_iso": 1})` ... filtr: jen záznamy, kde je item.updated_iso rovno danému řetězci, ukazuje jen "href" záznam a _id  
+`db.COLLECTION.find({"item.updated_iso": "2018-03-13T15:54:44+0100"}, {href: 1, "item.updated_iso": 1})` ... filtr: jen záznamy, kde je item.updated_iso rovno danému řetězci, ukazuje jen "href" záznam a `_id`  
 `db.COLLECTION.find({"item.created": { $gt: 1512054095781 }}).hint( "INDEX1" )` ... filtr za použití "větší než", vynucuje hledání pomocí indexu INDEX1  
 `db.COLLECTION.updateMany({}, {$set: {pozdrav: "Ahoj"}})` ... nastaví na všech záznamech vlastnost pozdrav na Ahoj  
 `db.COLLECTION.update({}, {$set: {pozdrav: "Ahoj"}})` ... nastaví na prvním záznamu vlastnost pozdrav na Ahoj  
-`db.COLLECTION.update({_id: "127893142751892"},{$set: {pozdrav: "Ahoj"}})` ... úprava záznamu s _id=127893142751892  
+`db.COLLECTION.update({_id: "127893142751892"},{$set: {pozdrav: "Ahoj"}})` ... úprava záznamu s `_id=127893142751892`  
 `db.COLLECTION.drop()` ... smaže collection  
 `db.COLLECTION.createIndex({ "userId": 1 }, { unique: true, name: "mujIndex"})` ... vytvoří index setříděný podle userId, unikátní záznamy, index se bude jmenovat mujIndex  
 `db.COLLECTION.getIndexes()` ... seznam indexů pro tabulku COLLECTION  
@@ -70,7 +70,7 @@ db.post.insert([
       url: 'http://www.tutorialspoint.com',
       tags: ['mongodb', 'database', 'NoSQL'],
       likes: 20,
-      comments: [	
+      comments: [
          {
             user:'user1',
             message: 'My first comment',

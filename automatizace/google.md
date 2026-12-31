@@ -10,6 +10,6 @@ Google Cloud CLI
 
 ### Kubernetes
 
-gcloud container clusters create linuxfoundation  ... vytvoření Kubernetes clusteru  
-gcloud container clusters list ... seznam clusterů  
-gcloud container clusters delete linuxfoundation ... smazání clusteru
+`gcloud container clusters create linuxfoundation` ... vytvoření Kubernetes clusteru  
+`gcloud container clusters list` ... seznam clusterů  
+`gcloud container clusters delete linuxfoundation` ... smazání clusteru

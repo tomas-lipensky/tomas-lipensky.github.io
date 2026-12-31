@@ -9,7 +9,7 @@ SAP je zkratka pro "Systems, Applications and Products". Firma SAP AG nabízí p
 [SAP BO BI](../data/sapbi.md) (SAP BusinessObjects Business Intelligence platform) ... Business Intelligence produkt  
 [SAP Business Objects](../data/sapbi.md) - produktová řada převzatá z převzaté firmy Business Objects orientovaná na BI  
 [SAP BW](../data/sapbi.md) (původně BIW - Business Information Warehouse), později zkráceno SAP BW, později známo jako "SAP BI" - součást NetWeaveru  
-SAP ECC (Enterprise Central Component) -   
+SAP ECC (Enterprise Central Component) -  
 SAP ERP (Enterprise Resources Planning), dříve SAP R/3, nyní modul v ECC ... řešení pro firmy zahrnující moduly jako: Material Management, Platy a distribuci, Finance, Personalistika (HR) atd. Vyvíjeno v ABAPu  
 SAP ERP HCM (Human Capital Management) - nástroj pro HR (personalistiku)  
 SAP EP (SAP NetWeaver Enterprise Portal) ... portál na prezentaci dat a funkcí k modulům, zpřístupnění dat na intranetu, vývoj v Javě  

@@ -2,10 +2,10 @@
 title: hp-partitions
 ---
 
-oarstatus ... informace o prostredcich ostatnich nParu  
-hpvmstatus ... informace o prostredcich ostatnich VM  
+`parstatus` ... informace o prostředcích ostatních nParů  
+`hpvmstatus` ... informace o prostředcích ostatních VM  
 
 ## VPAR
 
-vparstatus ... informace o prostredcich ostatnich vParu  
-vparstatus -A ... status VPARU
+`vparstatus` ... informace o prostředcích ostatních vParů  
+`vparstatus -A` ... status vParů  

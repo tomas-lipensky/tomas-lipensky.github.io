@@ -8,7 +8,8 @@ Když úkol v časové tabulce splní aktivační kritérium, tak se spustí (ac
 ## Agent
 
 ### Status
-ctmping  
+
+`ctmping`  
 `ag_ping` ... pingne server (node) – zjistí, zda funguje spojení  
 `$CTMAGENT/scripts/ag_diag_comm` ... diagnostika agenta, ukáže část nastavení, server, atd.  
 
@@ -18,10 +19,11 @@ ctmping
 `$CTMAGENT/scripts/shut-ag -p ALL -u ctmagent`  
 
 ### Ovládání
+
 `ctmpsm -TABLE -LISTTABLE "*"` ... vypíše všechny tabulky úkolů a názvy časovače (daily name)  
 `ctmpsm -TABLE -LISTJOBS 28` ... seznam úkolů v časové tabulce č. 28 (z `ctmpsm -TABLE -LISTTABLE`)  
 `ctmpsm -LISTAJFTAB EXPORT-DAILY-APAC` ... seznam jobů konkrétní tabulky a jejich stav v časové tabulce  
-ctmpsm -LISTALL ALL   
+ctmpsm -LISTALL ALL  
 `ctmpsm -LISTALL ALL | grep 20141114` ... vypíše všechny joby na daný den  
 `ctmpsm -LISTJOB WAITTIME -SORT ORDERID` ... vypíše všechny joby ze schedule table, které čekají na správný čas  
 `ctmpsm -LISTSYSOUT 00000fa6` ... vypíše obsah sysout pro job 00000fa6  

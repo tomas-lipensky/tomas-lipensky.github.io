@@ -11,7 +11,7 @@ Původní produkt byl MQ Series Integrator
 `mqsilist MB65 -e EG3` ... info o skupině, seznam BARů atd.  
 `mqsilist DEVBROKER -d2` ... více informací o brokeru  
 `ps -ef | grep bib`  
-- bipservice 1 pro cfgmgr 1 pro brk, bipbroker, bipconfigmgr, biphttplistener, DataflowEngine – execution group  
+bipservice 1 pro cfgmgr 1 pro brk, bipbroker, bipconfigmgr, biphttplistener, DataflowEngine – execution group  
 `mqsidmgr???trace`  
 `mqsichangetrace DEVBROKER -t -e EXGRP -l debug -r` ... změní trasování u DEVBROKERa, ex. sk. EXGRP na debug a resetne trasování  
 `mqsireporttrace DEVBROKER -t -e EXGRP` ... ukáže úroveň trasování u DEVBROKERa, ex. sk. EXGRP  

@@ -1,4 +1,3 @@
-
 ---
 title: Networker
 ---
@@ -23,7 +22,7 @@ Klient je součástí AIXového balíčku `LGTOnw.clnt.rte`
 `/usr/bin/mminfo -s SERVER -N DB2:/DATABAZE/NODE0000 -q "savetime>=08/01/2014" -ot -r volume,name,savetime,ssflags,level,pool` ... jako předtím, ale zobrazí nadefinované sloupce  
 `nsrinfo -s frdosinsr1a -n db2 -X All frelixprddb1a` ... listování záloh DB2 i s časem  
   
-`/usr/bin/mmlocate -s SERVER | egrep -e "PF5257|PF5256"`		... ukáže umístění pásek  
+`/usr/bin/mmlocate -s SERVER | egrep -e "PF5257|PF5256"` ... ukáže umístění pásek  
 `PF5257  EXTANN_06/10/2014` ... in library – not available  
 `PF5256  EqPhy` ... in tape – available  
   
@@ -38,12 +37,12 @@ Klient je součástí AIXového balíčku `LGTOnw.clnt.rte`
 `/usr/bin/nsrdasv -T db2 -s SERVER -g GRUPA -LL -m KLIENT -t 1420630209 -l incr -q -W 78 -N DB2:/DATABAZE/NODE0000 DB2:/DATABAZE/NODE0000`  
 `/bin/nsrdasv -z /nsr/apps/config/nmda_db2.cfg -T db2`  
 
-#### Obnova DB2
+### Obnova DB2
 
 `db2 restore database QDB taken at TIMESTAMP load /usr/lib/libnsrdb2.so open 1 sessions options @nmda_db2.manual.cfg replace existing` ... obnova DB z Networkeru  
 `nsrdb2rlog -s frdosinsr1a -a ELIXLPDP -d /elixdb2/db/loga/ELIXLPDP/OWERFLOW` ... obnova archivovaných logů  
 
-#### Zálohování souborů:
+#### Zálohování souborů
 
 `/usr/bin/save`  
 `/usr/bin/save -q -s SERVER -l full -c KLIENT -g GRUPA -L -x /nsr/apps/tmp/db2_system_config_1420671614.txt`  

@@ -4,50 +4,50 @@ title: Integrity
 
 ## Integrity boot
 
-**Boot proces na Integrity**
+### Boot proces na Integrity
 
-- POST ... Power-On Self Test - Test ulozeny v BootROM
+- POST ... Power-On Self Test – test uložený v BootROM
 - PAL ... Processor Abstraction Layer
 - SAL ... System Abstraction Layer
-- EFI boot manager/shell ... Spoustec firmware ukozeny v BootROM, ktery nacita informace o cestach k diskum z NVRAM
-- EFI oddil ... Spoustec systemu, ulozeny v EFI systemovem oddilu - bootovaci oblasti bootovaciho disku. Ten nacte soubor auto, ktery ukazuje na defaultni jadro a defaultni parametry
-- /stand/vmunix ... jadro
-- init ... init proces s nadefinovanymi init levely a odpovidajicimi procesy
+- EFI boot manager/shell ... spouštěč firmware uložený v BootROM, který načítá informace o cestách k diskům z NVRAM
+- EFI oddíl ... spouštěč systému, uložený v EFI systémovém oddílu – bootovací oblasti bootovacího disku. Ten načte soubor `auto`, který ukazuje na defaultní jádro a defaultní parametry
+- `/stand/vmunix` ... jádro
+- `init` ... init proces s nadefinovanými init levely a odpovídajícími procesy
 
-**Struktura boot disku na Integrity - struktura na vsech Xeon serverech stejna**
+### Struktura boot disku na Integrity – struktura na všech Xeon serverech stejná
 
 - MBR ... Master Boot Sector
-- GPT Partition Table ... tabulka Globaly Unique IDentifier - GUID - ukazaele na vsechny EFI oddily
-- System Partition ... 1. EFI oddil, obsahuje nahravac kernelu a OS auto soubor: \efi\hpux\hpux.efi, \efi\hpux\auto, \efi\hp\tools\network\ping.efi, ...
-- OS Partition ... 2. EFI oddil, absahuje LVM, nebo FS. LVM obsahuje PVRA, VGRA, BDRA, BBRA
-- Service partition ... 3. oddil - HPSV - HP Service partition, FAT32 oddil, obsahujici diagnosticke a jine nastroje
+- GPT Partition Table ... tabulka Globally Unique IDentifier (GUID) – ukazatele na všechny EFI oddíly
+- System Partition ... 1. EFI oddíl, obsahuje nahrávač kernelu a OS auto soubor: `\efi\hpux\hpux.efi`, `\efi\hpux\auto`, `\efi\hp\tools\network\ping.efi`, ...
+- OS Partition ... 2. EFI oddíl, obsahuje LVM, nebo FS. LVM obsahuje PVRA, VGRA, BDRA, BBRA
+- Service partition ... 3. oddíl – HPSV – HP Service partition, FAT32 oddíl, obsahující diagnostické a jiné nástroje
 - GPT Partition Table ...
 
-**[Manualni boot proces](http://www.intel/com/software/products/college/efishell/images/efi_shell_cmnd_1_1.pdf) - preruseni EFI stiskem klavesy Esc**
-[Seznam prikazu v EFI shellu](http://docstore.mik.ua/manuals/hp-ux/en/5991-1247B/ch04s13.html#aes-npar-287a)  
-help ... napoveda  
-devices ... vylistuje vsechny bootovaci zarizeni  
-acpiconfig ... ukaze ACPI konfiguraci  
-bcfg ... nastaveni bootovaciho menu  
-map ... ukaze vsachna bootovaci zarizeni  
-fs2: ... vyber zarizeni fs, EFI oddoil 2, a vstup do nej  
-hpux ... odstartuje hpux.efi startovaci manazer  
-info ... ukaze informace o systemu  
-lanaddress ... Ukaze IP  
-lanboot ... nastartuje system ze site z Ignite serveru  
-exit ... navrat do EFI boot manazeru  
-reset ... restartuje server  
+**[Manuální boot proces](http://www.intel/com/software/products/college/efishell/images/efi_shell_cmnd_1_1.pdf) – přerušení EFI stiskem klávesy Esc**  
+[Seznam příkazů v EFI shellu](http://docstore.mik.ua/manuals/hp-ux/en/5991-1247B/ch04s13.html#aes-npar-287a)  
+`help` ... nápověda  
+`devices` ... vylistuje všechna bootovací zařízení  
+`acpiconfig` ... ukáže ACPI konfiguraci  
+`bcfg` ... nastavení bootovacího menu  
+`map` ... ukáže všechna bootovací zařízení  
+`fs2:` ... výběr zařízení fs, EFI oddíl 2, a vstup do něj  
+`hpux` ... odstartuje `hpux.efi` startovací manažer  
+`info` ... ukáže informace o systému  
+`lanaddress` ... ukáže IP  
+`lanboot` ... nastartuje systém ze sítě z Ignite serveru  
+`exit` ... návrat do EFI boot manažeru  
+`reset` ... restartuje server  
 
-**ISL/IPL**
-showautofile ... ukaze obsah souboru auto (\efi\hpux\auto)  
-setauto "boot vmunix" ... nastaveni \efi\hpux\auto  
-boot vmunix ... nastartuje jadro, jak je nadefinovano v auto  
-boot vmunix -is ... nastartuje do single-user modu  
-boot vmunix -lq ... nastartuje bez LVM quora  
-boot vmunix -lm ... nastartuje do LVM udrboveho modu  
-boot vmunix -lm ... nastartuje do ladiciho udrzboveho modu  
-boot vmunix.prev nproc=6000 ... nastartuje jadro v /stand/vmunix.prev s parametrem nproc=6000  
-ll ... vylistuje seznam souboru v adresari /stand  
-help -d ... napoveda  
-exit ... navrat do EFI menu  
-reset ... reboot nParu
+**ISL/IPL**  
+`showautofile` ... ukáže obsah souboru `auto` (`\efi\hpux\auto`)  
+`setauto "boot vmunix"` ... nastavení `\efi\hpux\auto`  
+`boot vmunix` ... nastartuje jádro, jak je nadefinováno v `auto`  
+`boot vmunix -is` ... nastartuje do single-user módu  
+`boot vmunix -lq` ... nastartuje bez LVM quora  
+`boot vmunix -lm` ... nastartuje do LVM údržbového módu  
+`boot vmunix -lm` ... nastartuje do ladicího údržbového módu  
+`boot vmunix.prev nproc=6000` ... nastartuje jádro v `/stand/vmunix.prev` s parametrem `nproc=6000`  
+`ll` ... vylistuje seznam souborů v adresáři `/stand`  
+`help -d` ... nápověda  
+`exit` ... návrat do EFI menu  
+`reset` ... reboot nParu  

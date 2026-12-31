@@ -15,7 +15,7 @@ balíčkový manažer pro Node.js
 `npm config get registry` ... nastavení registrů  
 `npm login` ... připojení k repozitáři  
 `npm config set registry https://artifactory.vodafone.com/artifactory/api/something/` ... konfigurace repozitáře  
-npm login --registry=https://npm.pkg.github.com  
+npm login --registry=<https://npm.pkg.github.com>  
 `npm whoami` ... zobrazí uživatele v repozitáři  
 `npm whoami --registry=https://npm.pkg.github.com` ... v konkrétním repozitáři  
 `npm install socket.io` ... nainstaluje knihovnu  
@@ -62,7 +62,7 @@ balíčkový manažer pro Node.js nad npm
 
 `typeof promenna` ... vrátí typ proměnné, třeba "object"  
 
-#### Řetězce
+### Řetězce
 
 `var text='aaa', (int)cislo;` ... definice nových proměnných  
 `text.length` ... délka řetězce  
@@ -72,14 +72,14 @@ balíčkový manažer pro Node.js nad npm
 [parseInt](https://developer.mozilla.org/en-US/docs/web/javascript/reference/global_objects/parseint)(test) ... vyparsuje číslo z textu  
 `text.toUpperCase()` ... převede na velká písmena, podobně toLowerCase()  
 
-#### Čísla
+### Čísla
 
 var cislo=1;  
 `var soucet=cislo + 10;` ... součet  
 var modulo=cislo++ % 3; modulo 2/3=2. cislo se zvětší o 1  
 cislo.toString();  
 
-#### Pole
+### Pole
 
 `var pole = new Array();` ... prázdné pole  
 `var pole = ["hlina", "hnuj", "brazda"];` ... pole řetězců  
@@ -91,7 +91,7 @@ pole.[push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Gl
 `var polepoli = [],[](],[);` ... vícerozměrné pole řetězců  
 `pole.join(" ");` ... sloučí pole do řetězce, oddělovačem je mezera  
 
-#### Objekty
+### Objekty
 
 var obj={};  
 `obj.name='js'` ... přidání typu  
@@ -99,7 +99,7 @@ var obj={};
 `var app={ add: function(numbers, callback) {var result=0; for (number in numbers) {result=result + numbers[number)}}; if (callback !== undefined) (callback(result);) }` ... definice callbacku  
 `app.add([3, 5], function(result) {console.log('Součet je ' + result);})` ... volání callbacku  
 
-#### Čas a datum
+### Čas a datum
 
 `var datum = new Date();` ... definice času  
 `datum.getTime()` ... v sekundách  
@@ -111,9 +111,7 @@ var obj={};
 
 `if (typeof x === undefined || x < 0 ) {}` ... undefined - typ nedefinované proměnné  
 `isNoN(var)` ... je to Not-a-Number?  
-#### =,
-
-... je rovno i stejný typ, je rovno, může být jiný typ  
+`=` ... je rovno i stejný typ, je rovno, může být jiný typ  
 
 ## Konstrukce iterací, smyček, podmínek a funkcí
 
@@ -128,6 +126,7 @@ for(variable in array) {document.write(variable)}
 ## Console
 
 F12 ve Firefoxu nám umožní otevřít konzoli.
+
 ## Webové funkce JavaScriptu
 
 console.log();
@@ -144,10 +143,13 @@ console.log();
 [https://caniuse.com/queryselectorall](https://caniuse.com/queryselectorall) ... ukazuje, které prohlížeče podporují metodu querySelectorAll  
 `document.write("I say \"hello " + name + '"' )` ... výstup textu, slepený s proměnnou name  
 document.getElementById('id3').style.backgroundColor=red  
+
+```html
 <input type'text' id='mojeId'><script>var id=document.getElementById('mojeId'); id.value='hodnota'</script>  
 <div id='mojeId2'></div><script>var id=document.getElementById('mojeId2');id.innerHTML='<b>ahoj</b>'</script>  
 `element = document.querySelector('nav ul li a')` ... výběre objekt pomocí dotazu, tedy v <nav><ul><li>  
 `elements = document.querySelectorAll('nav ul li a')` ... pole – výběre objekty pomocí dotazu, tedy v <nav><ul><li>  
+  ```
 
 `element.text` ... textová hodnota elementu  
 `element.innertext = 'ahoj'` ... změní hodnotu textu  
@@ -164,13 +166,13 @@ element.remove("href")
 
 ### Přidání elementu
 
-newelement = document.createElement('a');  
-newelement.innerText = 'google';  
-newelement.setAttribute('href') = 'https://google.com';  
-document.body.appendChild(element)  
+`newelement = document.createElement('a');`  
+`newelement.innerText = 'google';`  
+`newelement.setAttribute('href') = 'https://google.com';`  
+`document.body.appendChild(element)`  
 
-`window(url, [name], [options], [replace])` ... otevře nové okno s danou URL. name = _blank, _self, _parent, _top, _framename, options = width, height, ...  
-window("http://tomas.lipensky.cz/", "_blank", "width=100,height=100,scrollbar=no", "true");  
+`window(url, [name], [options], [replace])` ... otevře nové okno s danou URL. name = `_blank`, `_self`, `_parent`, `_top`, `_framename`, options = width, height, ...  
+`window("http://tomas.lipensky.cz/", "_blank", "width=100,height=100,scrollbar=no", "true");`  
 
 ## Události (events)
 
@@ -210,9 +212,9 @@ objs.sort(compare);
 `$(window).ready(function() {alert('Loaded')});` ... selektor – stránka, stav – načteno => vyskočí hláška  
 `var MyID = $('#elementID')` ... selektor HTML značky s id='elementID'  
 `var tucne = $('.bold')` ... selektor značek s třídou class='bold'  
-`var body =  $('body')` ... selektor značky <body>  
+`var body =  $('body')` ... selektor značky `<body>`  
 `var names =  $('[name="name"]')` ... selektor značek, co mají v sobě atribut name="name"  
-`$("textarea").focus(function() { $('.bold').css("display", "none") })` ... po kliknutí na <textarea> se změní styl CSS na none  
+`$("textarea").focus(function() { $('.bold').css("display", "none") })` ... po kliknutí na `<textarea>` se změní styl CSS na none  
 `$("input").hover(function() {$(this).blur()}), function() {$(this).css("border", 0)});` ... při najetí myší na input se daný objekt rozmaže, při odjetí myši se změní styl CSS  
 
 Akce: keypress(), mouseup(), mousedown(), mouseover(), mouseenter(), mouseleave, onmouseout, click, dlbclick, focusin, focusout  

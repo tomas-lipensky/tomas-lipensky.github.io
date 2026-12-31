@@ -2,65 +2,65 @@
 title: MP - Management Processor
 ---
 
-Defaultni uzivatel: Admin/Admin
+Defaultní uživatel: `Admin`/`Admin`
 
-## zakladni MP&gt; mod
+## Základní `MP>` mód
 
-co ... COnsole interface - konzole serveru, nebo nParu  
-vtp ... Virtual Front Interface - monitoring stavu systemu  
-cm ... Command Menu - prikazova radka MP  
-cl ... Console Log viewer - prohlizeni logu konzoli  
-sl ... Show event Log viewer - Prohlizeni stavu hardwaru  
-fw ... FirmWare update  
-he ... HElp - napoveda  
-x ... eXit  
+`co` ... COnsole interface – konzole serveru, nebo nParu  
+`vfp` ... Virtual Front Panel – monitoring stavu systému  
+`cm` ... Command Menu – příkazová řádka MP  
+`cl` ... Console Log viewer – prohlížení logu konzolí  
+`sl` ... Show event Log viewer – prohlížení stavu hardwaru  
+`fw` ... FirmWare update  
+`he` ... HElp – nápověda  
+`x` ... eXit  
 
-## CO - konzole
+## CO – konzole
 
-|B ... navrat do MP menu  
-|E cf ... aktivace klavesnice, pokud je vice uzivatelu v konzoli  
-vparstatus -w ... cislo aktualniho vParu  
-|A ... prepnuti do dalsiho vParu  
-/opt/hpvm/bin/hvpmconsole -p myguest ... VM MP - Virtual Machine Management Processor - prepinani mezi VM  
+`|B` ... návrat do MP menu  
+`|E cf` ... aktivace klávesnice, pokud je více uživatelů v konzoli  
+`vparstatus -w` ... číslo aktuálního vParu  
+`|A` ... přepnutí do dalšího vParu  
+`/opt/hpvm/bin/hpvmconsole -p myguest` ... VM MP – Virtual Machine Management Processor – přepínání mezi VM  
 
-## VFP - predni panel
+## VFP – přední panel
 
-|b (nebo q) ... navrat do MP menu  
+`|b` (nebo `q`) ... návrat do MP menu  
 
-## CL - Console log
+## CL – Console log
 
-|b (nebo q) ... navrat do MP menu  
-? ... napoveda ovladani  
+`|b` (nebo `q`) ... návrat do MP menu  
+`?` ... nápověda ovládání  
 
-## SL - Show event log
+## SL – Show event log
 
-|b (nebo q) ... navrat do MP menu  
+`|b` (nebo `q`) ... návrat do MP menu  
 
-## HE - Help
+## HE – Help
 
-q ... navrat do MP menu  
+`q` ... návrat do MP menu  
 
-## CM - Command Menu
+## CM – Command Menu
 
-|b (nebo ma) ... navrat do MP menu  
-sysrev ... ukaze vsechny firmware  
-he ... help - napoveda k prikazum  
-ls ... lan status - ukaze sitove nastaveni MP  
-lc ... lan console - meni sitove nastaveni  
-dns ... konfigurace dns nastaveni  
-so ... tvorba ssh/ssl klicu a nastaveni uzivatelske bezpecnosti (logout timer, ...)  
-sa ... System access - nastavovani pristupu k MP (telnet, https, ...)  
-er ... na starsich MP - zapnout/vypnout vzdaleny modem  
-el ... na starsich MP - zapnout/vypnout telnet  
-ew ... na starsich MP - zapnout/vypnout https  
-uc ... user configuration - nastaveni uzivatelu  
-who ... ukaze, kdo je zdovna pripojeny do MP  
-te ... tell - napsat zpravu vsem pripojenym uzivatelum  
-xd ... restart MP (po zmene sitoveho nastaveni)  
-dc ... default configuration - tovarni nastaveni  
-di ... disconnect - odpoji vsechny uzivatele  
-rs ... reset serveru  
-tc ... (Transfer of Control) Crash dump + reset  
-pe ... power entity - haltovani jednotlivych nParu  
-pc ... power control - zapinani/vypinani serveru  
-ps ... power status - informace o chodu serveru a nParu
+`|b` (nebo `ma`) ... návrat do MP menu  
+`sysrev` ... ukáže všechny firmware  
+`he` ... help – nápověda k příkazům  
+`ls` ... lan status – ukáže síťové nastavení MP  
+`lc` ... lan console – mění síťové nastavení  
+`dns` ... konfigurace DNS nastavení  
+`so` ... tvorba ssh/ssl klíčů a nastavení uživatelské bezpečnosti (logout timer, ...)  
+`sa` ... System access – nastavování přístupu k MP (telnet, https, ...)  
+`er` ... na starších MP – zapnout/vypnout vzdálený modem  
+`el` ... na starších MP – zapnout/vypnout telnet  
+`ew` ... na starších MP – zapnout/vypnout https  
+`uc` ... user configuration – nastavení uživatelů  
+`who` ... ukáže, kdo je zrovna připojený do MP  
+`te` ... tell – napsat zprávu všem připojeným uživatelům  
+`xd` ... restart MP (po změně síťového nastavení)  
+`dc` ... default configuration – tovární nastavení  
+`di` ... disconnect – odpojí všechny uživatele  
+`rs` ... reset serveru  
+`tc` ... (Transfer of Control) Crash dump + reset  
+`pe` ... power entity – haltování jednotlivých nParů  
+`pc` ... power control – zapínání/vypínání serveru  
+`ps` ... power status – informace o chodu serveru a nParů  

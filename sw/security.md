@@ -20,10 +20,10 @@ serveru služby, poté se vyexportuje CSR (certificate signing request) a odešl
 do databáze klíčů v CA databázi). Poté autorita odešle ověřený veřejný klíč spolu s ověřeným podpisem autority. CA bývá buď kořenová,
 důvěryhodná, nebo intermediate – zřetězená – CA ověřená kořenovou CA, nebo CA co byla zřetězená ověřená kořenovou CA.
 **Revokace** – revokovaný certifikát je vydaný certifikát, který se zneplatní. Klient musí kontrolovat, zda je certifikát revokovaný. Lze ověřit pomocí čísla certifikátu, např:  
-`curl http://crl3.digicert.com/DigicertSHA2SecureServerCA-1.crl | openssl crl -inform DER -noout -text|less ` 
+`curl http://crl3.digicert.com/DigicertSHA2SecureServerCA-1.crl | openssl crl -inform DER -noout -text|less`  
 `curl http://crl4.digicert.com/DigicertSHA2SecureServerCA-1.crl | openssl crl -inform DER -noout -text|less`  
 
-## Klíčenky:
+## Klíčenky
 
 `KEY.sth` ... Stash soubor – soubor, kde je zakódováno heslo k privátním klíčům v kdb  
 `KEY.kdb` ... Key DataBase – databáze SSL klíčů – public i private klíče  
@@ -109,7 +109,7 @@ Externally lze šifrovanou komunikaci analyzovat pomocí flow capture nástrojů
 
 Aby bylo možné komunikaci rozšifrovat, je nutné vědět privátní klíč. Ten se musí naimportovat do flow capture nástroje ([ssldump](http://packetpushers.net/using-ssldump-decode-ssltls-packets/), Wireshark) a ten pak umí zobrazit obsah komunikace
 
-#### Firefox
+### Firefox
 
 Z Firefoxu lze privátní klíč získat následující [procedurou](https://jimshaver.net/2015/02/11/decrypting-tls-browser-traffic-with-wireshark-the-easy-way/):  
 Linux, macOS: `export SSLKEYLOGFILE=~/path/to/sslkeylog.log`  

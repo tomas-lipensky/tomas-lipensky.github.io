@@ -6,10 +6,10 @@ title: BSD
 
 [http://www.freebsddiary.org/](http://www.freebsddiary.org/encrypted-fs.php)  
 
-## Parametry jadra
+## Parametry jádra
 
-vi /etc/sysctl.conf
-pkg_add ... prida balicek
-pkg_info ... informace o baliccich
-pkg_delete ... odebere balicek
-ftp -a ftp2.FreeBSD.org
+`vi /etc/sysctl.conf`  
+`pkg_add` ... přidá balíček  
+`pkg_info` ... informace o balíčcích  
+`pkg_delete` ... odebere balíček  
+`ftp -a ftp2.FreeBSD.org`  

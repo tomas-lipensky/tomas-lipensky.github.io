@@ -1,3 +1,7 @@
+---
+title: Etherneum
+---
+
 ## Nástroje
 
 [Truffle framework](https://truffleframework.com/) vývojové a testovací prostředí pro Ethereum smart kontrakty. Programovací jazyk Solidity  

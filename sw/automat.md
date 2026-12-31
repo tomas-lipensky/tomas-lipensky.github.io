@@ -2,12 +2,7 @@
 title: Automatizace
 ---
 
-## Obsah
-
-[Interní a externí odkazy](#odkazy)  
-[Programy pro práci s java aplikacemi](#)  
-
-## Interní a externí odkazy:
+## Interní a externí odkazy
 
 [Aplikační servery](../www/index.html)  
 [Programovací jazyk java](../dev/java.html)  
@@ -16,10 +11,6 @@ title: Automatizace
 ## Automatizační řešení pro instalaci systému
 
 [`cobbler`](http://www.ibm.com/developerworks/library/l-cobbler/) ... řešení pro automatickou instalaci linuxu  
-
-## Automatizační řešení pro instalaci systému
-
-`cobbler` ... řešení pro automatickou instalaci linuxu  
 
 ### Automatizace konfigurací
 

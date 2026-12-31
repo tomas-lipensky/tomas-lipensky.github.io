@@ -44,5 +44,5 @@ octopack ... zabali cely framework .NET aplikaci z CI build procesu
 URL/api  
 URL/swagger  
 
-Invoke-RestMethod -Method GET "https://octopus.ori/api/authentication" -Headers @{"Accept"="application/xml"}  
-curl -X GET "https://octopus.ori/api/authentication" -H  "accept: application/json"
+`Invoke-RestMethod -Method GET "https://octopus.ori/api/authentication" -Headers @{"Accept"="application/xml"}`  
+`curl -X GET "https://octopus.ori/api/authentication" -H  "accept: application/json"`

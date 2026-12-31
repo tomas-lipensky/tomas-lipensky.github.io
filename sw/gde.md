@@ -27,12 +27,16 @@ Jiný název pro agenty je VTE - Vormetric Transparent Encryption, starší náz
 #### install
 
 `./vee-fs-xxxxxx.bin` ... interaktivní mód  
+
+```bash
 cat 'SERVER_HOSTNAME=server  
 AGENT_HOST_NAME=agent  
 #AGENT_HOST_PORT=1212  
 #STRONG_ENTROPY=1 # pro použití /dev/random  
 #PKCS11_PASSWORD=heslo - když už je agent registrovaný  
 #ONEWAY_COMMS=0' > vee-fs.txt  
+```
+
 `./vee-fs-xxxxxx.bin -s vee-fs.txt` ... automatický mód  
 `./vee-fs-xxxxxx.bin -e` ... rozbalí pouze pkg/bff/rpm balíček  
 `pkgadd -d ./vee-fs/*.pkg` ... instalace na Solarisu, pro bff, rpm se použije nativní příkaz pro instalaci balíčků  

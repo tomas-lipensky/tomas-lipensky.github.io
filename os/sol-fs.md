@@ -13,7 +13,7 @@ title: Disky, LVM, souborové systémy
 `prtvtoc /dev/rdsk/c2t0d0s0|fmthard -s - /dev/rdsk/c2t0d0s0` ... naklonuje oddíly podle jednoho disku do druhého  
 `format` ... práce s disky  
 `prtvtoc /dev/rdsk/c0d0s0` ... informace o celém disku controller 0 disk 0 z VTOC  
-`sysdef` ... info o všech zařízeních, i o discích 
+`sysdef` ... info o všech zařízeních, i o discích  
 
 ## LVM
 
@@ -54,20 +54,20 @@ děleny na žádné díly (-f = force ... namountovaný FS)
 `fssnap -d /export/home` (`unmount /dev/rwsnap/0`) ... zruší snapshot  
 `fssnap -l` ... ukáže, co je snapováno  
 `fssnap -V ufs -o bs=/tmp /export/home` ... udělá snapshot FS /export/home do adresáře /tmp  
-`fstyp /dev/rdsk/s2t0d0s0` ... ukáže FS typ daného zařízení 
+`fstyp /dev/rdsk/s2t0d0s0` ... ukáže FS typ daného zařízení  
 `growfs /dev/md/rdsk/d0` ... rozšíření FS /dev/md/rdsk/d0  
 `` installboot /usr/platform/`uname -i`/lib/fs/ufs/bootblk /dev/rdsk/c0t1d0s0 `` ... nahrání boot sektoru  
 `lockfs` ... mění a ukazuje zámky, synchronizuje buffer se stavem disku  
 `mount`/`umount` ... připojení, odpojení FS  
-`mkfile 32m /swapfile` ... vytvoří soubor o velikosti 32MB určený k diskovým operacím 
+`mkfile 32m /swapfile` ... vytvoří soubor o velikosti 32MB určený k diskovým operacím  
 `mkfs -F ufs /dev/rdsk/s2t0d0s0 65536` ... vytvoří ufs FS  
 `mkfs -F ufs -m /dev/rdsk/s2t0d0s0` ... ukáže, s jakými parametry byl vytvořen FS na daném slice  
 `ncheck` ... seznam i-node a jmen souborů na FS  
 `newfs -v /dev/rdsk/s2t0d0s1` ... vytvoří FS ufs na disku s2t0d0s1  
 `newfs -v /dev/vx/rdsk/newDG/vol_01` ... vytvoří FS na veritas volume  
-`newfs -v /dev//rdsk/newDG/vol_01` ... vytvoří FS na veritas volume 
+`newfs -v /dev//rdsk/newDG/vol_01` ... vytvoří FS na veritas volume  
 `quot` ... přepočítá kvóty uživatelů na FS  
-`tunefs` ... nastavení FS 
+`tunefs` ... nastavení FS  
 `swap -l` ... seznam swap FS  
 `swap -a /swapfile` ... přidá soubor /swapfile jako swapovací zařízení  
 `swap -d /swapfile` ... odebere soubor /swapfile ze swapovacích zařízení  
@@ -97,7 +97,7 @@ děleny na žádné díly (-f = force ... namountovaný FS)
 `zfs get -rHp -oname,property,value quota testpool` ... získá parametry name,property,value  
 `zfs set reservation=1G salmon/jeffb` ... nastaví vyhrazené místo pro ZFS  
 
-##### snap
+#### snap
 
 coreadm  
 
@@ -109,7 +109,7 @@ coreadm
 `ufsrestore` ... obnovování ze zálohy  
 [Zálohování pomocí Veritas NetBackup](/veritas/backup.html)  
 
-##### OpenBoot
+### OpenBoot
 
 `banner` ... info o OpenBoot, S/N, atd.  
 `boot disk` ... boot z aliasu disk

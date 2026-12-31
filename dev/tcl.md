@@ -16,12 +16,13 @@ title: "[TCL](http://en.wikipedia.org/wiki/Tcl)/Jacl"
 `info exist a` ... vrátí 0, pokud proměnná neexistuje, jinak 1  
 `set len [string length RETEZEC]` ... přiřadí proměnné len délku řetězce RETEZEC  
 `global len` ... nadefinuje proměnnou $len v proceduře z globálního prostředí – lze k ní přistupovat z procedury  
+
 **Čísla**  
 `expr $CISLO*4` ... provede výpočet  
 `expr sqrt(5*$CISLO)` ... vypočítá druhé odmocniny z 5 × CISLO  
 `incr a` ... zvětší hodnotu a o 1  
-**Řetězce**  
 
+**Řetězce**  
 `append "ahoj" vážený pane` ... přidá na konec skupiny písmen = ahojvaženýpane  
 `string length $TEXT` ... délka řetězce $TEXT  
 `string index "Ahoj" 2` ... vypíše znak na indexu 2 (o)  
@@ -90,7 +91,6 @@ title: "[TCL](http://en.wikipedia.org/wiki/Tcl)/Jacl"
 ## Základní příkazy
 
 `source c:/temp/script/SKRIPT.jacl` ... spustí externí skript  
-
 `eval exec ls -l` ... spustí „ls -l“ z shellu  
 `eval exec ls / > /tmp/aaa`  
 `puts stdout {Ahoj - $text}` ... vypíše na obrazovku „Ahoj - $text“, neprovede se vyhodnocení  

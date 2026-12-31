@@ -6,9 +6,9 @@ title: WebSphere Application Server
 
 [WAS](was.html)
 
-## Generování snapů, dumpu atd.
+## Generování snapů, dumpu atd
 
-## Prohlížení logů, snapů, dumpu atd.
+## Prohlížení logů, snapů, dumpu atd
 
 Řídí je parametr -Xdump - tzv. dump agent.
 
@@ -16,7 +16,7 @@ title: WebSphere Application Server
 
 Obsahují stopovací body (tracepoint data), která se drží ve stopovacích bufferech. Lokace v profilu, např. /usr/WebSphere/v7/Profiles/node01
 
-`java com.ibm.jvm.format.TraceFormat Snap.20131027.144227.12648526.0004.trc -summary` ... prohlížení `Snap.*.trc` souboru    
+`java com.ibm.jvm.format.TraceFormat Snap.20131027.144227.12648526.0004.trc -summary` ... prohlížení `Snap.*.trc` souboru  
 `java com.ibm.jvm.format.TraceFormat Snap.20131027.144227.12648526.0004.trc -uservmid 30e41e00` ... podrobné informace o VMID  
 
 ### Javadumps - javacore.*.txt
@@ -31,8 +31,7 @@ Javadumpy jsou analýzy JVM, obsahující informace o vláknech, načtených tř
 
 Java parametr `-Xdump:system:events=vmstop,file=my.dmp` ovlivňuje vytváření heap dumpu.
 
-
-`jextract -Xrealtime <core_file> ` 
+`jextract -Xrealtime <core_file>`  
 `jdmpview -Xrealtime -zip <zip file>`  
 `jextract -Xrealtime -nozip <core_file>`  
 `jdmpview -Xrealtime -core <core file>`  

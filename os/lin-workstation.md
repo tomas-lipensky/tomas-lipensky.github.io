@@ -9,8 +9,8 @@ title: lin-workstation
 `sgdisk --print $DEV` ## list current partitions  
 BOOTPAR=x;PVPAR=z;EFIPAR=u;GRUBFS=v  
 `sgdisk --new=$BOOTPAR:0:+512M --typecode=$BOOTPAR:8301 --change-name=$BOOTPAR:/boot $DEV` ## partition for /boot  
-#sgdisk -n $GRUBFS:0:+2M -t $GRUBFS:ef02 -c $GRUBFS:GRUB $DEV  
-#sgdisk -n $EFIPAR:0:+128M -t $EFIPAR:ef00 -c $EFIPAR:EFI-SP $DEV  
+`sgdisk -n $GRUBFS:0:+2M -t $GRUBFS:ef02 -c $GRUBFS:GRUB $DEV`  
+`sgdisk -n $EFIPAR:0:+128M -t $EFIPAR:ef00 -c $EFIPAR:EFI-SP $DEV`  
 `sgdisk -n $PVPAR:0:0 -t $PVPAR:8301 -c $PVPAR:rootfs  $DEV` ## partition for /  
 `sgdisk -p $DEV`  
 `cryptsetup luksFormat --type=luks1 ${DEV}$BOOTPAR`  

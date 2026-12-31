@@ -4,7 +4,7 @@ title: IBM BigFix
 
 Drive IEM - IBM Endpoint Manager, nebo BES client
 
-## API:
+## API
 
 [Popis API na Developersworks](https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/Tivoli%20Endpoint%20Manager/page/RESTAPI%20Computer)  
 [Curl ukázky BigFix API](https://github.com/bigfix/restapi-examples)  

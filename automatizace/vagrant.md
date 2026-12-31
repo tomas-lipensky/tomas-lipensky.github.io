@@ -8,7 +8,7 @@ vmware, kvn atd.
 
 ## Příkazy
 
-vagrant init custom ... ziniciuje vagrant v aktuálním adresáři - vytvoří json soubor s parametry  
+`vagrant init custom` ... ziniciuje vagrant v aktuálním adresáři - vytvoří json soubor s parametry  
 
 ### Nastavení VM aby podporovala Vagrant
 

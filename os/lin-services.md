@@ -76,7 +76,7 @@ title: LINUX – Služby
 `service sshd start/stop/status`  
 `/etc/ssh/sshd_config` ... nastavení serveru sshd  
 `/etc/ssh/ssh_config` ... nastavení klienta ssh  
-[`~/.ssh/config`](config.txt) ... individuální nastavení pro uživatele  
+`~/.ssh/config` ... individuální nastavení pro uživatele  
 `eval $(ssh-agent -s)` ... spustí ssh agenta ([popis](http://mah.everybody.org/docs/ssh)), poté je možné naimportovat klíč  
 `ssh-add ~/.ssh/id_abc` ... naimportuje do paměti klíč abc  
 `ssh-keygen -t dsa` ... vygeneruje dsa klíč  
@@ -89,7 +89,7 @@ title: LINUX – Služby
 `ssh -R1234:localhost:22 aaa; ssh -R1234:localhost:1234 bbb; scp -P 1234 a.txt localhost:.` ... kopírování souborů přes jiné servery  
 `ssh -L23:aaa.cz:123 a@aaa.cz; telnet localhost 123` ... šifrované telnet spojení  
 `ssh` ... klávesy `~C` – možnost psát další volby, třeba `-R 10101:localhost:10102` pro reverzní tunel  
-[`ssh`](http://linux.byexamples.com/archives/115/ssh-dynamic-tunneling/)` -p8332 -D4445 -N mysurface@1.2.3.4` ... připojí se na 1.2.3.4:8332 a na portu 4445 udělá socks5 proxy  
+[`ssh`](http://linux.byexamples.com/archives/115/ssh-dynamic-tunneling/) `-p8332 -D4445 -N mysurface@1.2.3.4` ... připojí se na 1.2.3.4:8332 a na portu 4445 udělá socks5 proxy  
 
 ## SMTP – odchozí pošta
 
@@ -103,7 +103,7 @@ SMTP (simple message transfer protocol) – odchozí pošta
 `alternatives --set mta /usr/sbin/sendmail.postfix` ... nastaví jako výchozí MTA postfix  
 `telnet 1.2.3.4 25` ... odeslání zprávy pomocí telnetu:
 
-```
+```txts
 HELO mynet.com
 MAIL From: a@aaa.com
 RCPT To: b@bbb.com
@@ -113,7 +113,7 @@ test
 QUIT
 ```
 
-#### sendmail
+### sendmail
 
 `rpm -i sendmail sendmail-cf sendmail-doc`  
 `iptables -A INPUT -p tcp --dport 25 -j ACCEPT` ... smtp  
@@ -227,11 +227,13 @@ Dokumentace: `/usr/share/doc/samba-*/*`
 `iptables -A INPUT -p tcp --dport 631 -j ACCEPT`  
 `service cups start/stop/status` ... cups server  
 `service cups-lpd start/stop/status` ... cups-lpd (lpd kompatibilita)  
-#### Konfigurační soubory
+
+### Konfigurační soubory
 
 `/etc/cups/cupsd.conf`  
 `/etc/cups/printers.conf`  
-#### Tiskové fronty
+
+### Tiskové fronty
 
 `lpadmin` ... konfigurace cups  
 `lpadmin -d lj4` ... nastaví tiskárnu lj4 jako výchozí  
@@ -247,7 +249,8 @@ Dokumentace: `/usr/share/doc/samba-*/*`
 `cupsenable lj4` ... povolí tisk úloh z tiskové fronty  
 `accept` ... povolí přijímání úloh do tiskové fronty  
 `reject` ... zakáže přijímání úloh do tiskové fronty  
-#### Tiskové úlohy
+
+### Tiskové úlohy
 
 `ls | lp -d lj4 -n 2` ... pošle výstup ls do fronty lj4 a vytiskne se 2x  
 `lpr -P lj4 -#3 help.ps` ... vytiskne help.ps ve třech kopiích na lj4  
@@ -289,11 +292,13 @@ Nástroj na správu pádů aplikací – umí posbírat data o zhavarované apli
 `/lib/security/`, `/usr/lib64/security/` ... zde jsou moduly pro PAM  
 `/etc/security/` ... konfigurační soubory  
 `/etc/pam.d/` ... konfigurace pro aplikace. Pokud soubor pro aplikaci chybí, použije se other  
-#### Struktura:
 
-auth|account|password|session required|requisite|sufficient|optional|include|[[] ](http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html) modul|soubor  
+### Struktura
+
+auth|account|password|session required|requisite|sufficient|optional|include|[[]](http://www.linux-pam.org/Linux-PAM-html/sag-configuration-file.html) modul|soubor  
 příklad "OR" operátoru: [default=číslo – ekvivalent goto](https://unix.stackexchange.com/questions/353272/using-pam-succeed-if-so-to-allow-passwordless-su-for-a-given-group)
-#### Příklad:
+
+### Příklad
 
 `auth sufficient pam_root_ok.so` ... pro _autentifikaci_ _stačí_, aby byl uživatel root  
 `auth required pam_deny.so` ... pro _autentifikaci_ se _vyžaduje_ nepovolit  
@@ -304,7 +309,8 @@ příklad "OR" operátoru: [default=číslo – ekvivalent goto](https://unix.st
 `auth requisite pam_nologin.so`  
 `auth [user_unknown=ignore success=ok ignore=ignore auth_err=die default=bad] pam_securetty.so` ... složitější podmínka: nepustí nikoho kromě roota, povolí mu přístup na speciální zařízení  
 `passwd include common-password` ... pro _změnu hesla_ _přečíst instrukce z_ common-password  
-#### Nápověda
+
+### Nápověda
 
 `man -k pam_` ... přehled modulů a jejich popis  
 
@@ -324,7 +330,8 @@ příklad "OR" operátoru: [default=číslo – ekvivalent goto](https://unix.st
 ## NIS
 
 server, klient – Network Information Service – sdílí `/etc/passwd`, `/etc/shadow`, `/etc/group`, `/etc/gshadow`
-#### NIS server
+
+### NIS server
 
 balíčky: `rpm -i ypserv ypbind yp-tools portmap`  
 SELinux bools: `allow_ypbind`  
@@ -356,7 +363,7 @@ konfigurační soubory: `/etc/sysconfig/network`, `/etc/ypserv.conf`, `/var/yp/*
 
 `/etc/nsswitch.conf` - nastavení LDAP autentifikace  
 
-#### LDAP server
+### LDAP server
 
 `rpm -i openldap openldap-server`  
 `iptables -A INPUT -p tcp -m multiport --dports 636,389 -j ACCEPT` ... povolení portů ve firewallu  

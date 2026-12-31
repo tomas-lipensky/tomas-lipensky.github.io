@@ -206,7 +206,7 @@ str, unicode, list, tuple, type(object)
 Podmíněné provedení příkazu:  
 Jednoduchá prázdná podmínka – splněná vždy, nic se neprovede:
 
-```
+```python
 if True:
  pass
 ```
@@ -253,6 +253,7 @@ Cyklus for přiřadí postupně do proměnné i jednotlivé prvky pole:
 For i in pole:
     příkazy
 ```
+
 `for i in range(5)` ... provede kroky pro 0, 1, 2, 3, 4  
 
 Cyklus for-else přiřadí postupně do proměnné i jednotlivé prvky pole a provede s nimi příkazy1, poté příkazy2:

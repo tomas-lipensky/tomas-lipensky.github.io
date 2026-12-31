@@ -38,7 +38,7 @@ StressLinux ([www.srtesslinux.org](http://www.stresslinux.org)) - distribuce pro
 `apt-cache showpkg linux-firmware` ... ukáže údaje o balíčku  
 `apt-cache policy linux-firmware` ... ukáže aktuální a dostupný balíček  
 
-### Red Hat, Fedora, SUSE atd.
+### Red Hat, Fedora, SUSE atd
 
 `cat /etc/*-release; cat /etc/issue` ... distribuce a verze Linuxu  
 `/etc/yum.repos.d/*.repo` ... definice repozitářů pro yum  
@@ -60,7 +60,7 @@ StressLinux ([www.srtesslinux.org](http://www.stresslinux.org)) - distribuce pro
 `rpm2cpio package_file.rpm | cpio -i --make-directories --preserve-modification-time` ... rozbalí jen soubory z RPM  
 [`rpmbuild`](http://www.rpm.org/max-rpm-snapshot/rpmbuild.8.html) `-bp` [`package.spec`](http://www.rpm.org/max-rpm/s1-rpm-build-creating-spec-file.html) ... provede sekci %prep z definice akcí [pilotage.spec](pilotage.spec)  
 [`rpmbuild -bc package.spec`](http://rpm5.org/docs/rpm-guide.html) ... provede sekci %build  
-`rpmbuild -bb --target noarch` [`pilotage.spec`](pilotage.spec.txt) ... provede sekci install a build a vytvoří balíček s kódem (bez zdrojových kódů) nezávislý na architektuře  
+`rpmbuild -bb --target noarch` [`pilotage.spec`](pilotage.spec.html) ... provede sekci install a build a vytvoří balíček s kódem (bez zdrojových kódů) nezávislý na architektuře  
 `rpmbuild -ba` ... vygeneruje RPM i source RPM  
 `rpmbuild -bi package.spec` ... provede %install  
 `rpmbuild -bl package.spec` ... provede „list check“ sekce %files - zkontroluje, že existují všechny soubory  
@@ -283,7 +283,7 @@ generování core souboru
 ## Procesor
 
 `cpuburn` (`burnP6`) - (pages.sbcglobal.net/redelm) test Intel PP, PII, PIII, Celeron. Pozor na přehřátí  
-`mbmon` ... (www.nt.phys.kyushu-u.ac.jp/shimizu/download/download.html) monitorování teploty a napětí  
+`mbmon` ... (<www.nt.phys.kyushu-u.ac.jp/shimizu/download/download.html>) monitorování teploty a napětí  
 `xmbmon`  
 `sensors` ... senzory napětí a teploty  
 `sensors-detect` ... nahraje moduly jádra pro sledování senzorů  
@@ -298,8 +298,8 @@ generování core souboru
 `/proc/meminfo` ... velikost paměti  
 `pmap PID` ... ukáže informace o procesu, jaké knihovny zabírají kolik místa v paměti  
 `swapon` ... ukáže swap oddíly, které se používají  
-`memtest86` ... (www.memtest86.com)  
-`memtest86+` ... (www.memtest86.org)  
+`memtest86` ... (<www.memtest86.com>)  
+`memtest86+` ... (<www.memtest86.org>)  
 `memtester` ... (pyropus.cz/software/memtester)  
 `strings /proc/$PID/environ` ... ukáže proměnné prostředí pro běžící proces  
 
@@ -310,7 +310,7 @@ generování core souboru
 `fdisk -l` ... vylistuje disky a diskové oddíly  
 `hdparm /dev/hda` ... zjistí možnosti disku (DMA atd.)  
 `hdparm -c1 -d1 /dev/hda` ... zapne DMA a IO_support32  
-`hddtemp /dev/hdd` ... (www.guzu.net/linux/hddtemp.php) monitorování teploty disku -s log  
+`hddtemp /dev/hdd` ... (<www.guzu.net/linux/hddtemp.php>) monitorování teploty disku -s log  
 `hddtemp -d /dev/hda; telnet localhost 7634` ... démon, přes TCP ukazuje teplotu  
 `smartctl -l error /dev/hda` ... S.M.A.R.T. záznamy o chybách  
 `smartctl -a /dev/hda` ... všechny informace S.M.A.R.T. (smartmontools.sourceforge.net)  
@@ -335,7 +335,7 @@ generování core souboru
 ## Monitor, grafická karta, klávesnice, myš
 
 `get-edid | parse-edid` ... (john.fremlin.de/programs/linux/read-edid) informace o monitoru, výstup textu pro xorg.conf  
-`screentest` ... (www.fi.muni.cz/~kas/screentest) grafický test monitoru  
+`screentest` ... (<www.fi.muni.cz/~kas/screentest>) grafický test monitoru  
 `xev` ... test myši a klávesnice  
 
 ## Logy, sledování událostí

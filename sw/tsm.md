@@ -43,7 +43,7 @@ TSM klient (scheduler) poslouchá na portu 1501
 `vcredist_x64.exe /install /quiet /norestart /log C:\Windows\Temp\vcredist.inst.log` ... instalace C++ 2010  
 `vcredist_x64.exe /install /quiet /norestart /log C:\Windows\Temp\vcredist.inst.log` ... instalace C++ 2012  
 `vcredist_x64.exe /q /c:"msiexec /i vcredist.msi /qn` ... alternativa  
-msiexec /i "Z:\tsm_images\TSM_BA_Client\[IBM Tivoli Storage Manager Client.msi](https://www.ibm.com/support/knowledgecenter/en/SSGSG7_7.1.6/client/c_inst_winsilent.md)" RebootYesNo="No" REBOOT="Suppress" ALLUSERS=1 INSTALLDIR="c:\program files\tivoli\tsm" ADDLOCAL="BackupArchiveGUI,BackupArchiveWeb,Api64Runtime, AdministrativeCmd" TRANSFORMS=1033.mst /qn /l*v "c:\log.txt"  
+`msiexec /i "Z:\tsm_images\TSM_BA_Client\`[`IBM Tivoli Storage Manager Client.msi`](https://www.ibm.com/support/knowledgecenter/en/SSGSG7_7.1.6/client/c_inst_winsilent.md)`" RebootYesNo="No" REBOOT="Suppress" ALLUSERS=1 INSTALLDIR="c:\program files\tivoli\tsm" ADDLOCAL="BackupArchiveGUI,BackupArchiveWeb,Api64Runtime, AdministrativeCmd" TRANSFORMS=1033.mst /qn /l*v "c:\log.txt"`  
 
 ### Získání informací o nastavení a zálohách
 

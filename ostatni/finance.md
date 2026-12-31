@@ -18,7 +18,7 @@ ETF ... Exchange Traded Fund, iShare, SPDR indexová akcie - veřejně obchodova
 Balance - zůstatek  
 p&l - profit and loss - zisk a ztráta  
 Equity ... kolik zůstane, když se vše uzavře  
-Margin - marže - Vklad na pokrytí ztráty z obchodu. M = Velikost pozice / Pákový efekt = Otevřená cena * Velikost lotu * Velikost kontraktu / Pákový efekt  
+Margin - marže - Vklad na pokrytí ztráty z obchodu. `M = Velikost pozice / Pákový efekt = Otevřená cena * Velikost lotu * Velikost kontraktu / Pákový efekt`  
 Free Margin, FM, Free ... Volná marže = Vlastní kapitál - Marže  
 Margin Level, ML, Level ... úroveň marže. ML = vlastní kapitál / marže * 100 %. FM=0 znamená ML=100%. ML<=50% -> Stop Out (automatické uzavření)  
 Margin call ... automatické uzavření pozice, když aktuální ztráta je větší, než moje aktiva  

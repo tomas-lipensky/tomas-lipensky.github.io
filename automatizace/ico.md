@@ -25,18 +25,15 @@ IP:PORT/ProcessCenter/login.jsp
 
 ## Start/Stop/Status
 
-[[https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html|
-/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --start ... Start ICO]]  
-[[https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html|
-/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --stop ... Stop ICO]]
-[[https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html|
-/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --status ... Status ICO služeb]]
+[`/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --start`](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html) ... start ICO  
+[`/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --stop`](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html) ... stop ICO
+[`/opt/ibm/ico/orchestrator/scorchestrator/SCOrchestrator.py --status`](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/t_start_stop_sco.html) ... status ICO služeb
 [Managing IBM Cloud Orchestrator services manually](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/c_managing_ico_services_manually.html)  
 
-/opt/ibm/ccs/scui/scoStart.sh ... spustí elf-service user interface  
-ps -ef | grep scui ... ukáže běžící procesy Self-service user interface  
-/opt/ibm/pcg/startServer.sh ... spustí Public Cloud Gateway  
-ps -ef | grep pcg ... ukáže běžící procesy Public Cloud Gateway  
+`/opt/ibm/ccs/scui/scoStart.sh` ... spustí Self-service user interface  
+`ps -ef | grep scui` ... ukáže běžící procesy Self-service user interface  
+`/opt/ibm/pcg/startServer.sh` ... spustí Public Cloud Gateway  
+`ps -ef | grep pcg` ... ukáže běžící procesy Public Cloud Gateway  
 
 ## Komponenty
 
@@ -49,30 +46,30 @@ zso - workload manager
 ## Logy
 
 BPM: /opt/ibm/ico/BPM/v8.5/profiles/Node1Profile/logs/SingleClusterMember1/SystemOut.log  
-/opt/ibm/ico/scui/logs/scoui.log ... logy grafického rozhraní (SCO UI)  
+`/opt/ibm/ico/scui/logs/scoui.log` ... logy grafického rozhraní (SCO UI)  
 OpenStack: /var/log/heat  
-/var/log/ico_install .. instalační a import/export logy  
-/var/log/cloud-deployer ... logy na DB2 serveru - cloud deployeru  
-/opt/ibm/ico/HTTPServer/logs ... http logy  
-/opt/ibm/ico/WebSphere/Plugins/logs ... plugin logy  
-/var/ibm/InstallationManager/logs ... instalační logy  
+`/var/log/ico_install` ... instalační a import/export logy  
+`/var/log/cloud-deployer` ... logy na DB2 serveru - cloud deployeru  
+`/opt/ibm/ico/HTTPServer/logs` ... http logy  
+`/opt/ibm/ico/WebSphere/Plugins/logs` ... plugin logy  
+`/var/ibm/InstallationManager/logs` ... instalační logy  
 
-## Udrzba
+## Údržba
 
-rm /opt/ibm/ico/scui/core.* ... mazání core dumpu  
-/opt/ibm/cloud-deployer/ico.version ... verze ICO  
-/opt/ibm/ico/orchestrator/pdcollect/pdcollect.py ... kolekce logů pro PMR  
-/opt/ibm/ico/pcg/encryptPassword.sh ... enkypce hesla na použití pro /opt/ibm/ico/pcg/etc/admin.json a /opt/ibm/ico/pcg/etc/credentials.json  
-/opt/ibm/ico/pcg/refreshEndpoint.sh ... obnoví informace o ICO endpointu (po změně config.json souboru)  
+`rm /opt/ibm/ico/scui/core.*` ... mazání core dumpu  
+`/opt/ibm/cloud-deployer/ico.version` ... verze ICO  
+`/opt/ibm/ico/orchestrator/pdcollect/pdcollect.py` ... kolekce logů pro PMR  
+`/opt/ibm/ico/pcg/encryptPassword.sh` ... enkrypce hesla na použití pro `/opt/ibm/ico/pcg/etc/admin.json` a `/opt/ibm/ico/pcg/etc/credentials.json`  
+`/opt/ibm/ico/pcg/refreshEndpoint.sh` ... obnoví informace o ICO endpointu (po změně config.json souboru)  
 [Změna hesel](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0/com.ibm.ico.doc_2.5/r_how_to_change_the_various_passwords.html)  
 Po přidání dalšího region serveru nebo update CMwO se musí spustit konfigurační skripty ICO  
 
 ## BPM údržba
 
-/opt/ibm/ico/BPM/v8.5/bin/wsadmin.sh
-AdminTask.setTraceSpecification('[-persist true -traceSpecification *=info:WLE.wle_javascript=audit ]'); AdminConfig.save(); ... vyplní logování v wsadminovi
-AdminTask.setTraceSpecification('[-persist true -traceSpecification *=info ]'); AdminConfig.save(); ... znovu zapne logování
-/opt/ibm/ico/BPM/v8.5/bin/PropFilePasswordEncoder.sh  ... zakóduje heslo pro použití v /opt/ibm/ico/BPM/v8.5/profiles/DmgrProfile/properties/soap.client.props a /opt/ibm/ico/BPM/v8.5/profiles/Node1Profile/properties/soap.client.props  
+`/opt/ibm/ico/BPM/v8.5/bin/wsadmin.sh`  
+`AdminTask.setTraceSpecification('[-persist true -traceSpecification *=info:WLE.wle_javascript=audit ]'); AdminConfig.save();` ... vyplní logování v wsadminovi  
+`AdminTask.setTraceSpecification('[-persist true -traceSpecification *=info ]'); AdminConfig.save();` ... znovu zapne logování  
+`/opt/ibm/ico/BPM/v8.5/bin/PropFilePasswordEncoder.sh` ... zakóduje heslo pro použití v `/opt/ibm/ico/BPM/v8.5/profiles/DmgrProfile/properties/soap.client.props` a `/opt/ibm/ico/BPM/v8.5/profiles/Node1Profile/properties/soap.client.props`  
 
 ## Konfigurace
 
@@ -105,42 +102,43 @@ OVA (Open Virtual Appliance) je tar balíček obsahující OVF soubory a potřeb
 
 ## ICO CLI
 
-[deployer](http://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.4.0.2/com.ibm.sco.doc_2.4/cc/cct_initcli.html) -h SERVER -u USER -p PASSWORD ... interaktivní mód  
-deployer -h SERVER -u USER -p PASSWORD -c "deployer.hypervisors" ... příkaz  
-deployer -h SERVER -u USER -p PASSWORD -f skript.jy a1 a2 ... jython skript s argumenty a1, a2  
+[`deployer`](http://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.4.0.2/com.ibm.sco.doc_2.4/cc/cct_initcli.html) `-h SERVER -u USER -p PASSWORD` ... interaktivní mód  
+`deployer -h SERVER -u USER -p PASSWORD -c "deployer.hypervisors"` ... příkaz  
+`deployer -h SERVER -u USER -p PASSWORD -f skript.jy a1 a2` ... jython skript s argumenty a1, a2  
 
 ## Úkoly
 
 **[Přidání nového region serveru](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.4.0/com.ibm.sco.doc_2.4/c_depl_region_server.html)**
+
+```bash
 mkdir -p /opt/stack/vmware/wsdl/5.0  
 cd /opt/stack/vmware/wsdl/5.0  
 for i in vimService.wsdl vim.wsdl core-types.xsd query-messagetypes.xsd query-types.xsd vim-messagetypes.xsd vim-types.xsd reflect-messagetypes.xsd reflect-types.xsd; do
 wget --no-check-certificate https://$VMWAREAPI_IP/sdk/$i; done  
-opravit XML u reflect-messagetypes.xsd reflect-types.xsd  
-ds wizard  
+```
 
 ## URL
 
-IP/orchestrator/v2/categories ... [REST API](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/c_core_services_api.html)  
+`IP/orchestrator/v2/categories` ... [REST API](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/c_core_services_api.html)  
 /orchestrator/v2/[offerings](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/r_offering_instances.html)  
-/orchestrator/v2/offerings/ID/launch ... spusti offering, vstup je pomoci POST ({"parm":{"OperationParameter":
+`/orchestrator/v2/offerings/ID/launch` ... spustí offering, vstup je pomocí POST ({"parm":{"OperationParameter":
 "&lt;variable type=\"Sample_BusinessObject\|
 &lt;field1 type=\"String\|<![CDATA[Hello]]>&lt;\/field1>
 &lt;field2 type=\"String\|<![CDATA[Phone]]>&lt;\/field2> &lt;\/variable>"}})  
 /orchestrator/v2/[instancetypes](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/r_resource_instances_api_v2.html)  
 IP/orchestrator/v2/[tasks](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/r_task_engine_apiv2.html)  
 /orchestrator/v2/instancetypes/project/instances  
-https://IP/orchestrator/v2/instancetypes/stacktemplate/instances/241076 ... heat template  
-/kernel/tasks/1521 ... informace o requestu 1521  
-https://ico_server.example.com:443/orchestrator/v2/instancetypes/project/services/69/launch ... [akce](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/t_managing_entities_actions.html)  
+`https://IP/orchestrator/v2/instancetypes/stacktemplate/instances/241076` ... heat template  
+`/kernel/tasks/1521` ... informace o requestu 1521  
+`https://ico_server.example.com:443/orchestrator/v2/instancetypes/project/services/69/launch` ... [akce](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/t_managing_entities_actions.html)  
 [https://<ico_server_fqdn>:443/orchestrator/v2/offerings/<offering-id>/launch](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/c_launching_offering_via_offering_api.html)  
-https://SERVER/orchestrator/v2/offerings/9/parameters ... ukaze parametry offeringu  
-https://SERVER/orchestrator/v2/offerings/9/acl ... ukaze acl parametry offeringu  
-https://SERVER/orchestrator/v2/offerings/9/acl ... ukaze grafickou reprezentaci offeringu  
+`https://SERVER/orchestrator/v2/offerings/9/parameters` ... ukáže parametry offeringu  
+`https://SERVER/orchestrator/v2/offerings/9/acl` ... ukáže acl parametry offeringu  
+`https://SERVER/orchestrator/v2/offerings/9/acl` ... ukáže grafickou reprezentaci offeringu  
 /kernel/tasks  
-/kernel/bpm/runbook/ ... list of all BPM processes  
+`/kernel/bpm/runbook/` ... list of all BPM processes  
 /kernel/bpm/humanService  
-/kernel/bpm/task ... Inbox  
+`/kernel/bpm/task` ... Inbox  
 https://mpllnx0276.mpl.michelin.com/teamworks/executeServiceByName  
 /resources/services  
 /resources/automationcategories  
@@ -171,8 +169,7 @@ https://developer.ibm.com/cloudorchestrator/videos/category/ibm-cloud-orchestrat
 
 ## Problemy, trouble shooting
 
-[[https://www.ibm.com/support/knowledgecenter/SS4KMC_2.5.0.1/com.ibm.ico.doc_2.5/t_pdcollect_run.html|
-/opt/ibm/ico/orchestrator/pdcollect/pdcollect.py]] ... Problem Detemination Collect nastroj na sbirani dat pro IBM support  
+[`/opt/ibm/ico/orchestrator/pdcollect/pdcollect.py`](https://www.ibm.com/support/knowledgecenter/SS4KMC_2.5.0.1/com.ibm.ico.doc_2.5/t_pdcollect_run.html) ... Problem Determination Collect nástroj na sbírání dat pro IBM support  
 
 ### SCOrchestrator_Scripting_Utilities_Toolkit (SCOSUTK)
 
@@ -199,6 +196,7 @@ Enable Project Action,
 Modify Availability Zones in Proj,
 Modify Quota of Project Action,
 Modify Users in Project Action
+
 #### Integration Services
 
 Check Assigned Resources For Project
@@ -280,6 +278,7 @@ Team Filter Service - All Users w,
 Team Service - All Users in Domain,
 Team Service - All Users in Proje,
 Team Service - All Users with Ro,
+
 #### BO
 
 AvailabilityZone,
@@ -310,16 +309,19 @@ User
 
 Approve and Fetch User Email, Deploy Lamp Template, Deploy Single Virtual Machine,
   Deploy Single Virtual Machine with approval, Wait for VM Connection status  
+
 #### Integration Service
 
 Get Image, Get Instance Name, Send Email Notification, test_store_lamp  
+
 #### BO
 
 Image, SingleServerDeployment  
 
 ### SCOrchestrator Heat Support Toolkit (SCOHEAT)
 
-<H5>BPO</H5>
+#### BPO
+
  Delete Heat Stack,
 Delete Heat Template,
 Deploy Heat Template,
@@ -354,7 +356,8 @@ updateHeatTemplate,
 Upload Document,
 Validate Heat Template,
 Validate Template,
-#### BO
+
+### BO
 
 ACLEntry,
 Endpoint,
@@ -373,9 +376,10 @@ KeystoneService,
 LinkedServer,
 SingleFileImporterOutput,
 YamlParseException
+
 ### [SCOrchestrator_OpenstackBlockStorage_Toolkit](https://www.ibm.com/support/knowledgecenter/en/SS4KMC_2.5.0.2/com.ibm.ico.doc_2.5/enablement/Cinder/cinder_intro.html) (SUPCIND)
 
-#### BPD
+### BPD
 
 Attach Script To Image
 Attach Volume
@@ -388,7 +392,8 @@ Detach Volumes
 Manage Volumes
 Script Upload Process
 Unregister Scripts Process
-#### Integration Services
+
+### Integration Services
 
 Attach Volume Service
 Configure Volume
@@ -430,7 +435,8 @@ Unset Volume Metadata
 Update Image List
 Update Image Metadata
 Write File IS
-#### BO
+
+### BO
 
 AttachVolumesToInstanceRequ
 CinderBreadcrumbsObject
@@ -544,15 +550,15 @@ Umozni ulozit, ziskat, zmenit a smazat hodnotu v DB a zikat klice hodnot
 
 ### System Governance (TWSYSG)
 
-## Databaze
+## Databáze
 
 CMNDB ... The common database  
 BPMDB ... Process Server database  
 PDWDB ... Performance Data Warehouse database  
-db2 connect to CMNDB ... pripojeni k DB2  
-db2 list tables for schema BPMUSER ... seznam tabulek  
-db2 describe table BPMUSER.ACCOUNT  
-db2 select \* from BPMUSER.LSW_TASK | tail ... tasky provadene BPMkem na ICO workflow  
-db2 select \* from BPMUSER.LSW_USR_XREF ... uzivatele  
-db2 select \* from BPMUSER.LSW_USR_GRP_XREF ... skupiny  
-LSW_USR_GRP_MEM_XREF ... prirazeni uzivatelu do skupin
+`db2 connect to CMNDB` ... připojení k DB2  
+`db2 list tables for schema BPMUSER` ... seznam tabulek  
+`db2 describe table BPMUSER.ACCOUNT`  
+`db2 select * from BPMUSER.LSW_TASK | tail` ... tasky prováděné BPMkem na ICO workflow  
+`db2 select * from BPMUSER.LSW_USR_XREF` ... uživatelé  
+`db2 select * from BPMUSER.LSW_USR_GRP_XREF` ... skupiny  
+`LSW_USR_GRP_MEM_XREF` ... přiřazení uživatelů do skupin

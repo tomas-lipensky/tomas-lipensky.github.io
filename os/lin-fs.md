@@ -208,7 +208,7 @@ title: LINUX - Souborové systémy, disky, LVM, ...
 
 ## Hardware
 
-### INFO - disky
+### disky - info
 
 `/proc/ide/ide0/hda/model` ... název modelu disku  
 `/proc/ide/ide0/hda/capacity` ... počet 512bajtových bloků  
@@ -216,11 +216,11 @@ title: LINUX - Souborové systémy, disky, LVM, ...
 `smartctl -a /dev/hda` ... všechny informace S.M.A.R.T. (smartmontools.sourceforge.net)  
 `hdparm /dev/hda` ... zjistí možnosti disku (dma atd.)  
 `hdparm -c1 -d1 /dev/hda` ... zapne dma a IO_support32  
-`hddtemp /dev/hdd` ... (www.guzu.net/linux/hddtemp.php) monitorování teploty disku -s log  
+`hddtemp /dev/hdd` ... (<www.guzu.net/linux/hddtemp.php>) monitorování teploty disku -s log  
 `hddtemp -d /dev/hda; telnet localhost 7634` ... démon, přes TCP ukazuje teplotu  
 [`sg_scan`](http://www.digipedia.pl/man/doc/view/sg_scan.8/) ... součást balíčku sg3_utils, skenuje SCSI disky /dev/sgX nebo /dev/sdXX  
 
-### TEST - disky
+### disky - test
 
 `dd if=/dev/hda of=/dev/null` ... test sektorů  
 `mkfs.ext2 -c -c /dev/hdc1` ... naformátuje hdc1, použije několikanásobný zápis - test zápisu  
@@ -232,18 +232,8 @@ title: LINUX - Souborové systémy, disky, LVM, ...
 
 `/proc/sys/dev/cdrom/autoeject`, `autoclose`, `lock` ... vlastnosti mechaniky CD-ROM: automatické vysunutí po odpojení, automatické zasunutí při připojování, zámek při připojování  
 
-## INFO - disky
+### Storage - manipulace s disky
 
-`/proc/ide/ide0/hda/model` ... název modelu disku  
-`/proc/ide/ide0/hda/capacity` ... počet 512bajtových bloků  
-`smartctl -l error /dev/hda` ... S.M.A.R.T. záznamy o chybách  
-`smartctl -a /dev/hda` ... všechny informace S.M.A.R.T. (smartmontools.sourceforge.net)  
-`hdparm /dev/hda` ... zjistí možnosti disku (dma atd.)  
-`hdparm -c1 -d1 /dev/hda` ... zapne dma a IO_support32  
-`hddtemp /dev/hdd` ... (www.guzu.net/linux/hddtemp.php) monitorování teploty disku -s log  
-`hddtemp -d /dev/hda; telnet localhost 7634` ... démon, přes TCP ukazuje teplotu  
-
-Storage - manipulace s disky  
 `echo "scsi-qlascan" > /proc/scsi/qla2200/1` ... skenování disků ze Storage  
 `echo "scsi remove-single-device 3 0 1 0" > /proc/scsi/scsi` ... odebrání disku ze Storage v /dev  
 `echo "scsi add-single-device 3 0 0 0" > /proc/scsi/scsi` ... přidání disku ze Storage do /dev  

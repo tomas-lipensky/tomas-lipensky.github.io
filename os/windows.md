@@ -162,7 +162,7 @@ Lze použít i pro [kopírování](http://blog.jazzpod.co.uk/winexe-the-linux-ps
 
 `mmc.exe` ... Microsoft Management Console – spravování certifikátů, firewall, služby a jiných administratorských úkolů na tento i okolní počítače  
 
-## Utility pro práci s WMI, registry atd.
+## Utility pro práci s WMI, registry atd
 
 WMI – Windows Management Instrumentation – infrastruktura na spravování Windows.
 
@@ -203,7 +203,7 @@ Nástroj na provádění servisních operací na Windows, nebo offline obrazu v 
 guacamole – freeware web server na vzdálenou plochu  
 `notepad++` ... vylepšený notepad  
 Visual Studio Code ... Textový editor (IDE) ve stylu Sublime, Linux verze k dispozici  
-http://www.engelteddy.com/image-synchronizer/ ... synchronizace adresáře s FTP serverem  
+<http://www.engelteddy.com/image-synchronizer/> ... synchronizace adresáře s FTP serverem  
 
 ## Programy pro práci s multimédii a internetem
 
@@ -221,7 +221,7 @@ http://www.engelteddy.com/image-synchronizer/ ... synchronizace adresáře s FTP
 Logon/Logoff scripts – definovány v policies – Group Policy Management > User Configuration > Policies > Windows Settings > Scripts  
 [Nastavení kultury – nová kultura](https://stackoverflow.com/questions/28281161/installing-more-cultures-on-windows-server-2012)  
 
-## Prohlížení dokumentů:
+## Prohlížení dokumentů
 
 PS – [Ghost View](http://www.cs.wisc.edu/~ghost/) – prohlíží i PDF  
 PDF – [Adobe Acrobat Reader](http://www.adobe.com)  
@@ -240,7 +240,7 @@ DVI – DVIWIN
 
 ### Windows vestavěné programy
 
-```
+```txt
 Accessibility Controls     access.cpl  
 Add Hardware Wizard   hdwwiz.cpl
 Add/Remove Programs   appwiz.cpl

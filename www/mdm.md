@@ -83,7 +83,7 @@ Pokud není určeno jinak, tak jsou logy v $TOP/log, v adresářích ${komponent
 
 ## monitoring
 
-bin/go/rmi_status.sh (perl /elixas/IBM/MDMPIM/bin/perllib/rmiStatus.pl) který spustí java třídu com.ibm.ccd.admin.common.RootAdmin na URL trigo_url=http://FRELIXPRDAS1A.loreal.wans:7514) není
+`bin/go/rmi_status.sh` (`perl /elixas/IBM/MDMPIM/bin/perllib/rmiStatus.pl`) který spustí java třídu com.ibm.ccd.admin.common.RootAdmin na URL `trigo_url=http://FRELIXPRDAS1A.loreal.wans:7514` není
 vhodný na monitoring - když nejede MDM, dlouhý timeout, když jede ukáže všechny procesy, neupozorní, když nějaké procesy chybí. Lze zkombinovat s jiným skriptem který obhospodaří jiné podmínky (existence RMI portu, timeout, počet procesů).
 Stejně to nepokryje většinu případů, kdy process existuje, ale není funkční.
 
@@ -149,8 +149,7 @@ var result = exportEnv(envObjList, "LOOKUP_CONTENT_export_20140918_153200.zip");
 out.println("result: " + result);
 ```
 
-### Export current “JOB_LOOKUP_EXPORT_” 
-Tables content
+### Export current “JOB_LOOKUP_EXPORT_” Tables content
 
 ```java
 var envObjList = new EnvObjectList();

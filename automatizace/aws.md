@@ -1,18 +1,18 @@
 ---
-title: aws
+title: AWS
 ---
 
 [https://health.aws.amazon.com/health/status](https://health.aws.amazon.com/health/status) ... informace o výpadcích v AWS  
 [https://aws.amazon.com/](https://aws.amazon.com/)  
 
-AWS CloudFormation template - textová definice pro vytvoření zdrojů, jako ARM  
-Stack .. skupina zdrojů spravovaná společně šablonou v jednom regionu a účtu  
+AWS CloudFormation template – textová definice pro vytvoření zdrojů, jako ARM  
+Stack ... skupina zdrojů spravovaná společně šablonou v jednom regionu a účtu  
 StackSet ... šablonou spravovaná množina stacků, které mohou být v různých regionech a účtech  
 
 ## AWS CLI
 
-~/.aws/config ... globální nastavení pro AWS CLI  
-~/.aws/credentials ... přihlašovací údaje pro AWS CLI  
+`~/.aws/config` ... globální nastavení pro AWS CLI  
+`~/.aws/credentials` ... přihlašovací údaje pro AWS CLI  
 `aws configure` ... nastaví přihlašovací údaje do konfiguračních souborů, interaktivní vstup  
 `aws configure --profile AAA` ... nastaví přihlašovací údaje pro profil AAA, může jít o název účtu  
 `export AWS_PROFILE=AAA` ... nastaví pro aktuální shell profil AAA  
@@ -31,16 +31,15 @@ StackSet ... šablonou spravovaná množina stacků, které mohou být v různý
 
 ## System Manager
 
-aws ssm describe-parameters ... vypíše parametry ze SSM  
-aws ssm get-parameters --names /muj/moje ... vypíše hodnotu parametru  
+`aws ssm describe-parameters` ... vypíše parametry ze SSM  
+`aws ssm get-parameters --names /muj/moje` ... vypíše hodnotu parametru  
 
 ## ECR Elastic Container Registry
 
 `aws ecr describe-repositories` ... seznam ECR repozitářů pro AWS účet  
 `aws ecr get-authorization-token` ... obdrží autorizační token v base64 tvaru (jméno AWS a heslo)  
-`aws ecr list-images --repository-name`  ... výpis obsahu ECR repozitáře  
-`aws ecr get-login-password --region region | docker login --username AWS --password-stdin`  
-`aws_account_id.dkr.ecr.region.amazonaws.com` ... nastaví token ECR pro Docker  
+`aws ecr list-images --repository-name` ... výpis obsahu ECR repozitáře  
+`aws ecr get-login-password --region region | docker login --username AWS --password-stdin aws_account_id.dkr.ecr.region.amazonaws.com` ... nastaví token ECR pro Docker  
 `aws ecr create-repository --repository-name muj/repozitar` ... vytvoří ECR repo  
 
 ## EKS Elastic Kubernetes Service
@@ -63,14 +62,14 @@ aws ssm get-parameters --names /muj/moje ... vypíše hodnotu parametru
 ## S3 - Storage - diskové úložiště
 
 `aws --profile PROFIL s3 ls` ... vypíše všechna úložiště S3  
-aws s3api list-buckets --query  'Buckets[?starts_with(Name, `hands-on-cloud-example`) == `true`].[Name]'   --output text  
+``aws s3api list-buckets --query 'Buckets[?starts_with(Name, `hands-on-cloud-example`) == `true`].[Name]' --output text``  
 `aws --profile aws-automation s3api list-buckets --query "Buckets[].Name"` ... další možnost výpisu  
-`aws s3 ls s3:/BUCKET/ADRESAR1/ADRESAR2 --recursive --human-readible` ... výpis obsahu bucketu S3  
+`aws s3 ls s3://BUCKET/ADRESAR1/ADRESAR2 --recursive --human-readable` ... výpis obsahu bucketu S3  
 `aws s3 mb s3://hands-on-cloud-example-2 --region us-east-2` ... vytvoří bucket  
 `aws s3 rb s3://hands-on-cloud-example-2 --force` ... smaže neprázdný bucket  
-`aws s3 rm s3://BUCKER/SOUBOR.png` ... smaže soubor  
-`aws s3 sync s3:*ULOZISTE1/ADRESAR s3:*ULOZISTE2/ADRESAR --region us-west-2 --source-region us-east-1 --sse AES256  --delete` ... synchronizace bucketů  
-`aws s3 mv s3:*ULOZISTE1/CESTA s3:*ULOZISTE2/CESTA --recursive` ... přejmenování, přesun  
+`aws s3 rm s3://BUCKET/SOUBOR.png` ... smaže soubor  
+`aws s3 sync s3://ULOZISTE1/ADRESAR s3://ULOZISTE2/ADRESAR --region us-west-2 --source-region us-east-1 --sse AES256 --delete` ... synchronizace bucketů  
+`aws s3 mv s3://ULOZISTE1/CESTA s3://ULOZISTE2/CESTA --recursive` ... přejmenování, přesun  
 `aws s3api put-object --bucket ULOZISTE --key ADRESAR/` ... vytvoření prázdného adresáře  
 `aws s3 cp s3://ULOZISTE/ADRESAR ./ADRESAR --recursive` ... rekurzivní kopírování  
 `aws s3 cp ./ADRESAR s3://ULOZISTE/ADRESAR --recursive --exclude "*" --include "*.png"` ... selektivní kopírování  
@@ -98,7 +97,7 @@ Správa infrastruktury - automatické záplatování atd.
 
 `aws secretsmanager list-secrets` ... vypíše záznamy tajných údajů  
 `aws secretsmanager get-secret-value --secret-id MojeHeslo` ... vypíše hodnotu tajného údaje  
-`aws secretsmanager get-secret-value --secret-id SECRET_IT --query SecretString --output text | jq -r .password` ... vypíše heslo ve formě textu (bez zpětných lomítek). Zpracuje ho pomocí jq  
+`aws secretsmanager get-secret-value --secret-id SECRET_ID --query SecretString --output text | jq -r .password` ... vypíše heslo ve formě textu (bez zpětných lomítek). Zpracuje ho pomocí jq  
 
 ## Bedrock
 

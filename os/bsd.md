@@ -1,9 +1,9 @@
 ---
-title: bsd
+title: BSD
 ---
 
-## Interni odkazy
+## Interní odkazy
 
-[manage](bsd-manage.html) - sprava systemu (balicky, uzivatele atd.)  
+[manage](bsd-manage.html) – správa systému (balíčky, uživatelé atd.)  
 [bsd-manage](bsd-manage)  
 [bsd-net](bsd-net)

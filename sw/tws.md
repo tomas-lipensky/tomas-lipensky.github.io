@@ -26,7 +26,7 @@ title: Tivoli Workload Manager - maestro
 ## Architektura
 
 master domain manager – generuje plán (běžně každých 24 h). Může být Backup MasterDM  
-Domain Manager -   
+Domain Manager -  
 FTA - Fault Tolerant Agent – agent, který získá plán na celý den  
 Standardní – získává pokyny v daný čas, potřebuje spojení  
 Extended agent – (FTA nebo standardní) specifický interface na ovládání aplikací (SAP, Datastage)  
@@ -108,8 +108,9 @@ composer validate JOBNAME.txt
 composer add JOBNAME.txt
 ```
 
-<b>Vytvoření [SCHEDULE](http://www.ibm.com/support/knowledgecenter/SSGSPN_8.5.0/com.ibm.tivoli.itws.doc_8.4/srf_mst113.htm)</b>
-```
+**Vytvoření [SCHEDULE](http://www.ibm.com/support/knowledgecenter/SSGSPN_8.5.0/com.ibm.tivoli.itws.doc_8.4/srf_mst113.htm)**
+
+```bash
 echo '
 SCHEDULE CPU#TEST
 ON RUNCYCLE A "FREQ=WEEKLY;BYDAY=TU"

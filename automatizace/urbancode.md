@@ -52,38 +52,36 @@ Komponenty: UrbanCode Build, UrbanCode Deploy (uDeploy), UrbanCode Release
 
 ## udclient
 
-udclient -username jsmith -password passwd -weburl https://myserver.example.com:8443 addTagToApplication -application JPetStore -tag Tag1 ... Java interpret pro
-komunikaci s UCD pomocí REST API (/cli/), výstup v JSON  
+`udclient -username jsmith -password passwd -weburl https://myserver.example.com:8443 addTagToApplication -application JPetStore -tag Tag1` ... Java interpret pro komunikaci s UCD pomocí REST API (`/cli/`), výstup v JSON  
 
 ## URL - REST API - /cli/
 
 výstup v JSON, nové podporované REST API
 
-/cli/application.wadl ... definice REST API  
-IP:8443/cli/applications ... seznam aplikací  
-IP:8443/cli/component ... seznam komponent  
+`/cli/application.wadl` ... definice REST API  
+`IP:8443/cli/applications` ... seznam aplikací  
+`IP:8443/cli/component` ... seznam komponent  
 IP:8443/cli/resource  
-/cli/application/environmentsInApplication?application=JPetStore" ... vypíše prostředí v aplikaci  
-Copy
-https://IP:8443/cli/resource/tag?resource=/SYSTEM/lnx024  
-https://IP:8443/cli/application/info?application=APLIKACE ... informace o aplikaci  
+`/cli/application/environmentsInApplication?application=JPetStore` ... vypíše prostředí v aplikaci  
+`https://IP:8443/cli/resource/tag?resource=/SYSTEM/lnx024`  
+`https://IP:8443/cli/application/info?application=APLIKACE` ... informace o aplikaci  
 
 ## URL - interní REST API - /rest/deploy
 
 výstup v JSON, staré REST API používané webovým portálem, nepodporované podporou IBM
 
-IP:8080/landscaper ...  IBM UrbanCode Deploy with Patterns server - design server  
-IP:8443/rest/deploy/application ... [REST API](https://www.ibm.com/support/knowledgecenter/SS4GSP_6.2.1/com.ibm.udeploy.reference.doc/topics/rest_api_ref_commands.html) - seznam aplikací  
+`IP:8080/landscaper` ... IBM UrbanCode Deploy with Patterns server – design server  
+`IP:8443/rest/deploy/application` ... [REST API](https://www.ibm.com/support/knowledgecenter/SS4GSP_6.2.1/com.ibm.udeploy.reference.doc/topics/rest_api_ref_commands.html) - seznam aplikací  
 /rest/application.wadl  
 IP:8443/rest/deploy/application/[import](https://developer.ibm.com/answers/questions/261232/how-to-import-a-component-into-ucd-via-the-command.html)?upgradeType=USE_EXISTING_IF_EXISTS&processUpgradeType=USE_EXISTING_IF_EXISTS”  
-IP:8443/rest/deploy/application/AP_ID/export ... export aplikace do JSON  
-/rest/deploy/applicationProcessRequest/table ...  
-/rest/deploy/applicationProcessRequest/table[?filterFields=application.id&amp;filterValue_application.id=155d0e05-52e0-4d7b-87e2-8de4c684c7b8&amp;filterType_application.id=eq&amp;filterClass_application.id=UUID"](https://developer.ibm.com/urbancode/docs/paging-results-rest-api/) ... filtrování  
+`IP:8443/rest/deploy/application/AP_ID/export` ... export aplikace do JSON  
+`/rest/deploy/applicationProcessRequest/table` ...  
+`/rest/deploy/applicationProcessRequest/table?filterFields=application.id&filterValue_application.id=155d0e05-52e0-4d7b-87e2-8de4c684c7b8&filterType_application.id=eq&filterClass_application.id=UUID` ... filtrování ([více](https://developer.ibm.com/urbancode/docs/paging-results-rest-api/))  
 /rest/deploy/applicationProcessRequest//properties  
-IP:8443/rest/deploy/component ... seznam komponent  
+`IP:8443/rest/deploy/component` ... seznam komponent  
 /rest/deploy/version  
-IP:8443/rest/deploy/component?[?filterFields=name&amp;filterValue_name=JPetStore&amp;filterType_name=like&amp;filterClass_name=String"](https://developer.ibm.com/urbancode/docs/filtering-results-rest-api/) ... filtr pro výpis  
-IP:8443/rest/deploy/component?name=abcd ... informace o aplikaci se jménem abcd  
+`IP:8443/rest/deploy/component?filterFields=name&filterValue_name=JPetStore&filterType_name=like&filterClass_name=String` ... filtr pro výpis ([více](https://developer.ibm.com/urbancode/docs/filtering-results-rest-api/))  
+`IP:8443/rest/deploy/component?name=abcd` ... informace o aplikaci se jménem abcd  
 :8443/rest/deploy/version  
 
 ## Procedury

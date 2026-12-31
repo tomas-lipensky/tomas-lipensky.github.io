@@ -2,7 +2,7 @@
 
 `dscontrol` ... ovládací centrum
 
-## Nějaká procedura:
+## Nějaká procedura
 
 ```text
 Note: modifier le Backup avant le Primaire.
@@ -11,15 +11,15 @@ goIdle in HA mode not usefull
 
 goActive
 add the line
-	ifconfig eth0:3 129.35.162.226 netmask 255.255.255.224 up
+  ifconfig eth0:3 129.35.162.226 netmask 255.255.255.224 up
 
 goInOp
 add the line
-	ifconfig eth0:3 down
+  ifconfig eth0:3 down
 
 goStandby
 add the line
-	ifconfig eth0:3 down
+  ifconfig eth0:3 down
 
 vi /etc/hosts
 add the following lines

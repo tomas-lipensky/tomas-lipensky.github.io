@@ -2,33 +2,33 @@
 title: C#
 ---
 
-apt install dotnet-runtime-3.1  
-apt install dotnet-sdk-3.1  
-dotnet new console ... vytvoří Hello world program  
-[dotnet new classlib](https://docs.microsoft.com/cs-cz/dotnet/core/tutorials/library-with-visual-studio-code) -n "MyTestNuGetLibrary" ... vytvoří prázdnou knihovnu  
-dotnet build ... zkompiluje projekt definovaný v csproj\
-dotnet pack --interactive ... Vytvoří NuGet balíček, interactive je pro nahrání do Artefakt repozitáře pro autorizaci  
+`apt install dotnet-runtime-3.1`  
+`apt install dotnet-sdk-3.1`  
+`dotnet new console` ... vytvoří Hello world program  
+[`dotnet new classlib`](https://docs.microsoft.com/cs-cz/dotnet/core/tutorials/library-with-visual-studio-code) `-n "MyTestNuGetLibrary"` ... vytvoří prázdnou knihovnu  
+`dotnet build` ... zkompiluje projekt definovaný v csproj  
+`dotnet pack --interactive` ... vytvoří NuGet balíček, interactive je pro nahrání do Artefakt repozitáře pro autorizaci  
 
 ## Kompilace
 
 ### Kompilace s použitím statické knihovny
 
-gcc -c knih1.c; gcc -c knih2.c ... kompilace knih1 a knih2. Vytvoří se objektové soubory knih1.o a knih2.o ve formátu ELF  
-ar rcs libkinh.a knih1.o knih2.o ... zabalí statické knihovny (objektové soubory) do archivu knihoven  
-export LIBRARY_PATH=~/lib;$LIBRARY_PATH ... nastaví cesty k objektům, které se hledají během kompilace  
-export CPATH=~/include;$CPATH ... nastaví cesty k hlavičkovým souborům, které se hledají během kompilace  
-export C_INCLUDE_PATH=~/include;$C_INCLUDE_PATH ... jako CPATH  
-export CPLUS_INCLUDE_PATH=~/include;$C_INCLUDE_PATH ... jako CPATH, ale pro C++  
-#include "knih" ... deklarace knihovny libknih.a v kódu aplikace app.c  
-gcc -o app app.c -lknih ... kompilace aplikace app.c, výstupní soubor app, přilinkuje se knihovna libknih (dynamické knihovny mají přednost)  
-gcc -o app app.c -L~/lib -I~/include -lknih ... kompilace, kde zadávám cesty k objektům (pokud není zadána cesta v LIBRARY_PATH) a k hlavičkám (pokud není zadána v CPATH)  
+`gcc -c knih1.c; gcc -c knih2.c` ... kompilace knih1 a knih2. Vytvoří se objektové soubory knih1.o a knih2.o ve formátu ELF  
+`ar rcs libkinh.a knih1.o knih2.o` ... zabalí statické knihovny (objektové soubory) do archivu knihoven  
+`export LIBRARY_PATH=~/lib;$LIBRARY_PATH` ... nastaví cesty k objektům, které se hledají během kompilace  
+`export CPATH=~/include;$CPATH` ... nastaví cesty k hlavičkovým souborům, které se hledají během kompilace  
+`export C_INCLUDE_PATH=~/include;$C_INCLUDE_PATH` ... jako CPATH  
+`export CPLUS_INCLUDE_PATH=~/include;$C_INCLUDE_PATH` ... jako CPATH, ale pro C++  
+`#include "knih"` ... deklarace knihovny libknih.a v kódu aplikace app.c  
+`gcc -o app app.c -lknih` ... kompilace aplikace app.c, výstupní soubor app, přilinkuje se knihovna libknih (dynamické knihovny mají přednost)  
+`gcc -o app app.c -L~/lib -I~/include -lknih` ... kompilace, kde zadávám cesty k objektům (pokud není zadána cesta v LIBRARY_PATH) a k hlavičkám (pokud není zadána v CPATH)  
 
 ### Kompilace s použitím dynamické knihovny
 
-gcc -fPIC -g -Wall -c knih3.c ... kompilace knihovny do objektu (knih3.o), s dynamickým adresováním paměti (fPIC - Position Independent Code), ukáže Warningy (Wall) a ladící informace (g)  
-gcc -shared -W1,-soname,libknih.so.1 -o libknih.so.1.0.1 knih3.o knih4.o ... vytvoří dynamickou knihovnu (Shared Objects), se SOName libknih.so.1, obsahující objekty knih3.o a knih4.o  
-gcc -o app app.c -l knih ... kompilace aplikace app s přilinkováním dynamické knihovny  
-gcc -o app app.c ./libknih.so.1 ... kompilace aplikace app s přilinkováním dynamické knihovny, cesta ke knihovně zadáná z příkazu  
+`gcc -fPIC -g -Wall -c knih3.c` ... kompilace knihovny do objektu (knih3.o), s dynamickým adresováním paměti (fPIC - Position Independent Code), ukáže Warningy (Wall) a ladící informace (g)  
+`gcc -shared -W1,-soname,libknih.so.1 -o libknih.so.1.0.1 knih3.o knih4.o` ... vytvoří dynamickou knihovnu (Shared Objects), se SOName libknih.so.1, obsahující objekty knih3.o a knih4.o  
+`gcc -o app app.c -l knih` ... kompilace aplikace app s přilinkováním dynamické knihovny  
+`gcc -o app app.c ./libknih.so.1` ... kompilace aplikace app s přilinkováním dynamické knihovny, cesta ke knihovně zadaná z příkazu  
 
 Práce s knihovnami na Unixu/Linuxu, viz. [Unixové příkazy - knihovny](../os/unix-commands.html).
 
@@ -36,7 +36,7 @@ Práce s knihovnami na Unixu/Linuxu, viz. [Unixové příkazy - knihovny](../os/
 
 Kompilace C programu na AIXu není primocara v tom, ze AIX se standartne nedodava s C prekladacem. Existuji 2 moznosti:
 
-* [gcc](http://www.bullfreeware.com/downloaded_50.php) ... GNU prekladac s tim, ze je problem s linkovanim s knihovnama dodavanyma s AIXem zkompilovych pod original prekladacem. Ale na male projekty to lze pouzit
+* [gcc](http://www.bullfreeware.com/downloaded_50.php) ... GNU překladač s tím, že je problém s linkováním s knihovnami dodávanými s AIXem zkompilovanými pod originálním překladačem. Ale na malé projekty to lze použít
 * zakoupit vyvojove prostředí obsahujici original cc_r
 * stahnou evaluation verzi vyvojoveho prostředí [XL C/C++](https://www14.software.ibm.com/webapp/iwm/web/reg/download.do?source=swg-xlcaix101&S_PKG=aix&lang=en_US&cp=UTF-8) nebo Visualage C, jejiz součásti je i balicek s cc_r, viz [info](http://www.ibm.com/developerworks/forums/thread.jspa?threadID=166589)
 

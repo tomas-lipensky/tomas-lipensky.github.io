@@ -4,6 +4,7 @@ title: Apache Kafka
 Streamovací platforma, vlastní protokol, binární. Kafka cluster může sestávat z několika clusterů
 
 ## Odkazy
+
 <https://medium.com/@cobch7/what-is-kafka-9cc8591d2063> - Seriál na Medium popisující podrobně Kafku  
 <https://anishmahapatra.medium.com/apache-kafka-102-how-to-set-up-kafka-on-your-local-68f432dfb1ab> ... Tutoriál na neautentifikovanou Kafku  
 <https://developer.ibm.com/tutorials/kafka-authn-authz/> - Konfigurace autentifikované služby Kafka  

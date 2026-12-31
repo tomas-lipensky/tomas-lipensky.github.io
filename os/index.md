@@ -2,7 +2,7 @@
 title: Operační systémy
 ---
 
-## Síťě
+## Sítě
 
 * [Cisco](../net/cisco.html)
 * [OpenWRT](../net/openwrt.html)
@@ -13,7 +13,8 @@ title: Operační systémy
 
 ## Operační systémy
 
-**[Unix obecně:](unix.html)**  
+### [Unix obecně](unix.html)
+
 * [Unixové příkazy](unix-commands.html)
 * [Služby](daemons.html)
 * [Emacs](emacs.html)
@@ -31,18 +32,18 @@ title: Operační systémy
 * [Cluster](lin-cluster.html)
 * [X server](lin-xserver.html)
 * [Nezařazené příkazy](lin-commands.html)
-* [Seznam linuxovych sluzeb](lin-services.html)
+* [Seznam linuxových služeb](lin-services.html)
 
 **[AIX](aix.html)**  
 
 * [Správa systému](aix-manage.html)
 * [Souborové systémy a data](aix-fs.html)
 * [Síť](aix-net.html)
-* [Tisk](aix-print.html), [Sluzby](http://tomas.lipensky.cz/os/aix-services.html), [WPAR](http://tomas.lipensky.cz/os/aix-wpar.html)
+* [Tisk](aix-print.html), [Služby](http://tomas.lipensky.cz/os/aix-services.html), [WPAR](http://tomas.lipensky.cz/os/aix-wpar.html)
 * [Virtualizace](aix-lpar.html)
 * [Cluster](aix-hacmp.html)
 * [NIM](aix-nim.html)
-* [Errpt - logovani chyb](aix-errpt.txt)
+* [Errpt – logování chyb](aix-errpt.html)
 
 **[HP-UX](hpux.html)**  
 
@@ -55,6 +56,7 @@ title: Operační systémy
 * Zavaděcí proces: [Integrity](hp-integrity.html) a [PA-RISC](http://tomas.lipensky.cz/os/hp-parisc.html)
 
 **[Solaris/SunOS](solaris.html)**  
+
 * [Správa systému](sol-manage.html)
 * [Souborové systémy a data](sol-fs.html)
 * [Síť](sol-net.html)
@@ -65,18 +67,20 @@ title: Operační systémy
 
 **[BSD](bsd.html)**  
 
-* [Sprava systemu](bsd-manage.html)
+* [Správa systému](bsd-manage.html)
 
 **[Windows](windows.html)**  
+
 * [.bat soubory](win-bat.html)
 * [Citrix klient](citrix.html)
 * [PowerShell](win-ps.html)
 * [.vbs soubory](../dev/vbs.html)
 
 **[Virtualizace](virtualization.html)**
+
 * [VMWare - ESX](esx.html)  
 * [Docker](docker.html)  
 
-### Ostatni
+### Ostatní
 
 * [Proxy PAC definice](pac)

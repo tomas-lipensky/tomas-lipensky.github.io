@@ -110,12 +110,12 @@ Služba, která umožňuje ovládat jednotlivé instance a nabízí k tomu krom�
 `bin/ws-query localhost 12180 'fh_location=/companyitems/nl_NL/categories<{manutan_3074457345616669470_8563771665917835204}'` ... pošle dotaz na qserver a vrátí datum, čas, queryID, page_time, round_trip_time, query  
 `bin/ws-query localhost 12180 '//company/de_CH&fh_secondid=7158312898563771665917839687'` ... další dotaz
 
-```
+```bash
 ~/bin/instance INSTANCE start/stop ... spustí nebo zastaví jednotlivou instanci na serveru. Spustí ~/bin/run-job jobs/ACTION-instance-with-variable.kjb -Didentifier=INSTANCE. INSTANCE je z:
-	ls ~/data/instances | grep _
+ls ~/data/instances | grep _
 
 ~/bin reindex INSTANCE ... Vytvoření indexu - provede reindexování. Spustí ~/bin/run-job jobs/reindex-all-instances.kjb -Didentifier=$INSTANCE, kde INSTANCE je WORKSPACE1 nebo PRODREADY1 z
-	ls ~/data/instances | grep _
+ls ~/data/instances | grep _
 
 ~/bin/fresh-index-to-live AREA_PRODREADY1 preprod ... Nasazení indexu na Query server PRODREADY. Spustí: ~/bin/run-job jobs/fresh-index-and-config-to-live.kjb -Didentifier=$INSTANCE -Dlive=$LIVE
 
@@ -126,7 +126,7 @@ Služba, která umožňuje ovládat jednotlivé instance a nabízí k tomu krom�
 ~/deployment-agent/bin/deployment-agent-client ... spustí Java proces s třídou com.fredhopper.deployment.client.CLIMain
 ```
 
-### Role:
+### Role
 
 Role je definice procesů, které se spouštějí či zastavují při spuštění instance. Zdá se, že existují pouze při existenci Deployment Agenta.  
 `lynx http://localhost:8177/instance/INSTANCE/role`  
@@ -173,8 +173,8 @@ Role je definice procesů, které se spouštějí či zastavují při spuštěn�
 
 ## Příklady JMX objektů
 
-http://MA1FHORL01:8177/instance/LIVE1/process/searchindexer/monitor/mbeans.fredhopper.com:type=ItemStore/IndexingId  
-/instance/<INSTANCE>/process/qserver/monitor/mbeans.fredhopper.com:type=ItemStore/ItemCount  
+`http://MA1FHORL01:8177/instance/LIVE1/process/searchindexer/monitor/mbeans.fredhopper.com:type=ItemStore/IndexingId`  
+`/instance/<INSTANCE>/process/qserver/monitor/mbeans.fredhopper.com:type=ItemStore/ItemCount`  
 `instance/<INSTANCE>/process/qserver/monitor/mbeans.fredhopper.com:type=QServer/DeploymentServerRole` (`bin/deployment-agent-client get-jmx SOUTH_LIVE1 qserver mbeans.fredhopper.com:type=QServer DeploymentServerRole`) ... vypíše, jakou roli běží qserver (staging/live)  
 `/instance/<INSTANCE>/process/qserver/monitor/mbeans.fredhopper.com:type=ItemStore/ItemCount` ... celkový počet nahraných indexů  
 `/instance/<INSTANCE>/process/qserver/monitor/mbeans.fredhopper.com:engine=<UNIVERSE>-<LOCALE>,server=Server,type=Search/Alive` ... vrátí "true", pokud je vyhledávání nastavené a dostupné pro danou kombinaci universe-locale.  

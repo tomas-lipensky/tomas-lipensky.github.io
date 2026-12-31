@@ -17,7 +17,7 @@ Další možnost je nainstalovat J2EE verzi ODI a zaintegrovat do WLC nebo do WA
 
 ## Příkazy Standalone ODI
 
-reposinst.sh ... příkaz na vytvoření repozitáře OWB na OracleDB.  
+`reposinst.sh` ... příkaz na vytvoření repozitáře OWB na OracleDB.  
 .agent.sh -PORT-7010 -NAME-EduAgentss
 
 ### Příkazy J2EE ODI
@@ -26,4 +26,4 @@ startManagedWeblogic.sh odiserver1
 
 ### URL J2EE agenta
 
-http://IP:PORT/odiconsole/
+`http://IP:PORT/odiconsole/`

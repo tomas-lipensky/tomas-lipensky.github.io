@@ -1,23 +1,23 @@
 ---
 title: Jiné programy
 ---
-### Typy souborů
+## Typy souborů
 
 - [Typy souborů (koncovky)](soubory.md) a manipulace s nimi
 
-### Jiné programy
+## Jiné programy
 
 - [Java aplikace obecně](java.md)
 - [Automatizace](automat.md)
 - [Bezpečnost](security.md)
 
-### Zálohování
+## Zálohování
 
 - [IBM TSM – Tivoli Storage Manager](tsm.md)
 - [EMC Networker](networker.md)
 - [Veritas (Symantec) NetBackup](netbackup.md)
 
-### [Monitoring](monitoring.md)
+## [Monitoring](monitoring.md)
 
 - [ITM – IBM Tivoli Monitoring](itm.md)
 - [Nagios](nagios.md)
@@ -29,52 +29,52 @@ title: Jiné programy
 - Xymon
 - [Prometheus](prometheus.md)
 
-### LVM a souborové systémy
+## LVM a souborové systémy
 
 - [Veritas LVM](fs.md)
 
-### Clustering
+## Clustering
 
 - [Veritas Cluster](cluster.md)
 
-### Časovače
+## Časovače
 
 - [IBM TWS – Tivoli Workload Scheduler](tws.md)
 - [BMC Control-M](http://www.bmc.com/products/control-m-workload-automation/what-you-get/job-scheduling-software.md)
 
-### Bezpečnost, licence atd.
+## Bezpečnost, licence atd
 
 - [TAD4D (drive TLM)](tlm.md), [TSCM](tscm.md), BigFix (drive IEM IBM Endpoint Manager), [SRM](srm.md), [GDE](gde.md)
 
-### Analyzátory logů a událostí
+## Analyzátory logů a událostí
 
 - Splunk
 
-### Podnikové systémy (ERP, CRP, ...)
+## Podnikové systémy (ERP, CRP, ...)
 
 - [SAP](sap)
 - Oracle E-Business Suite
 
-### Poštovní a komunikační programy
+## Poštovní a komunikační programy
 
 - [Lotus Domino](domino)
 
-### Service Management, IPC nástroje (Incident, Problem, Change)
+## Service Management, IPC nástroje (Incident, Problem, Change)
 
 - Maximo – IBM Control Desk – drive SCCD (SmartCloud Control Desk), ServiceNow, Remedy
 
-### Privilege management
+## Privilege management
 
 - sudo, PowerBroker
 
-### ID Management
+## ID Management
 
 - Giama
 
-### User directory
+## User directory
 
 - LDAP, AD
 
-### Procesy
+## Procesy
 
 - [CMMI](https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration), [eSCM-SP](https://en.wikipedia.org/wiki/ESCM-SP) – support, [ITIL](https://en.wikipedia.org/wiki/ITIL)

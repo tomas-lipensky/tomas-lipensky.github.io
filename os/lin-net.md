@@ -14,7 +14,7 @@ title: LINUX - Sítě, síťové nastavení
 `echo -e "alias net-pf-10 off\nalias ipv6 off" > /etc/modprobe.conf` ... zakáže používání IPv6  
 `/etc/network/interfaces` ... nové nastavení sítě (Ubuntu 18.04)  
 `/etc/netplan` ... nastavení síťových karet  
-[`systemd-resolve`](https://wiki.archlinux.org/index.php/Systemd-resolved)` --set-domain=home.local -i vpn0` ... nastavení domény pomocí systemd-resolve  
+[`systemd-resolve`](https://wiki.archlinux.org/index.php/Systemd-resolved) `--set-domain=home.local -i vpn0` ... nastavení domény pomocí systemd-resolve  
 `systemd-resolve --status` ... stav  
 `systemd-resolve --set-dns=10.0.0.138 -i wlp2s0` ... nastavení DNS  
 `/etc/systemd/network/soubor1`  
@@ -108,7 +108,7 @@ DNS=192.168.1.1
 `yum install` [`hostapd`](http://wireless.kernel.org/en/users/Documentation/hostapd) `-y`  
 `vi /etc/hostapd/hostapd.conf`:
 
-```
+```conf
 # Customize these for your local configuration...
 interface=wlan0
 hw_mode=g
@@ -148,7 +148,7 @@ rsn_pairwise=CCMP
 `echo -e "alias bond0 bonding\noptions bond0 mode=active-backup arp_interval=1000\narp_ip_target=9.156.175.1,9.156.175.8 primary eth0 arp_validate=all" >> /etc/modprobe.conf`  
 `cat /etc/sysconfig/network-scripts/ifcfg-bond0`
 
-```
+```conf
 device=bond0
 BOOTPROTO=static
 BROADCAST=9.33.5.255
@@ -161,7 +161,7 @@ GATEWAY=9.3.5.1
 
 `cat /etc/sysconfig/network-scripts/ifcfg-eth0`
 
-```
+```conf
 DEVICE=eth0
 BOOTPROTO=none
 ONBOOT=yes
@@ -173,13 +173,13 @@ USERCTL=no
 stejně pro eth1  
 `cat /proc/net/bonding/bond0`  
 
-## Testování provozu, prohlížení sítě, ...
+## Testování provozu, prohlížení sítě
 
 `dig www.domena.cz` ... provádí name resolving - překlady IP adres a jmen, dělá dotazy na DNS server  
 `host www.domena.cz`  
 `lsof -i` ... ukáže otevřené porty  
 `lsof -i:8080` ... ukáže, který proces používá port 8080  
-`nepim` ... (www.nongnu.org/nepim) test síťového provozu, stroj 1  
+`nepim` ... (<www.nongnu.org/nepim>) test síťového provozu, stroj 1  
 `nepim -c 192.168.1.1 -d -u` ... stroj 2, (-u UDP provoz)  
 `netstat` ... síťové informace a statistiky  
 `netstat -pant` ... ukáže na kterém portu běží jaké služby  
@@ -195,9 +195,9 @@ stejně pro eth1
 `ping`  
 `rpcinfo -p localhost` ... otevřené porty přes rpc  
 `ssldump -i any port 443 and host 9.220.24.160` ... ukáže SSL komunikaci (handshake atd.)  
-[`strace`](https://en.wikipedia.org/wiki/Strace)` -e trace=read,write -e read=29,30 -e write=29,30 -p 12343` ... směruje čtení/zápis na socketu (pid 12343, socket 29,30)  
+[`strace`](https://en.wikipedia.org/wiki/Strace) `-e trace=read,write -e read=29,30 -e write=29,30 -p 12343` ... směruje čtení/zápis na socketu (pid 12343, socket 29,30)  
 [`tcpdump`](../www/network_flow.html#tcpdump) ... odposlechávač paketů  
-[`tcpdump`](https://www.rationallyparanoid.com/articles/tcpdump.html)` -n -i any src host 1.2.3.4 and dst net 10.1.2.0/24 and port 80` ... na všech zařízeních (-i any) ukáž pakety (IP a číslo portu: -n) z IP adresy 1.2.3.4 na síť 10.1.2.0/24, port 80  
+[`tcpdump`](https://www.rationallyparanoid.com/articles/tcpdump.html) `-n -i any src host 1.2.3.4 and dst net 10.1.2.0/24 and port 80` ... na všech zařízeních (-i any) ukáž pakety (IP a číslo portu: -n) z IP adresy 1.2.3.4 na síť 10.1.2.0/24, port 80  
 `tracepath` ... ukáže cestu paketu jako traceroute  
 `traceroute`  
 `tshark -ni eth0 -R "tcp.srcport eq 110 or tcp.dstport eq 110"` ... (balíček wireshark) zobrazuje obsah paketů, které jdou na port nebo z portu 110  
@@ -305,7 +305,7 @@ NAT 1:1 - přesměrování paketů:
 `/sbin/iptables -t nat -A POSTROUTING -s 192.168.1.0/24 -j SNAT --to-source 4.3.2.1` ... vše, co přijde ze sítě 192.168.1.0/24, změní source adresu na 4.3.2.1  
 `iptables-save >> iptables.cfg` ... uloží nastavení do souboru  
 `iptables-restore < iptables.cfg` ... načte nastavení ze souboru  
-[`firewall-cmd`](https://www.certdepot.net/rhel7-get-started-firewalld/)` --state` ... stav firewallu v novém RH/F  
+[`firewall-cmd`](https://www.certdepot.net/rhel7-get-started-firewalld/) `--state` ... stav firewallu v novém RH/F  
 `firewall-cmd --get-active-zones`  
 `firewall-cmd --zone=dmz --add-port=2888/tcp --permanent`  
 `firewall-cmd --reload`  
@@ -331,7 +331,7 @@ NAT 1:1 - přesměrování paketů:
 ### ssh
 
 `ssh` ... připojení ke vzdálenému počítači pomocí Secure Shell na port 22  
-[`~/.ssh/config`](config.txt) ... uživatelské nastavení ssh  
+`~/.ssh/config` ... uživatelské nastavení ssh  
 
 ### ssl
 
@@ -373,7 +373,7 @@ Ochrana proti "man in the middle" útokům - šifrování dat
 ## Network manager
 
 `/etc/NetworkManager/dispatcher.d` ... konfigurace akcí Network Manageru  
-[`nmcli`](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Networking_Guide/sec-Using_the_NetworkManager_Command_Line_Tool_nmcli.html)` nm wifi on` ... zapne WiFi v Network Manageru  
+[`nmcli`](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Networking_Guide/sec-Using_the_NetworkManager_Command_Line_Tool_nmcli.html) `nm wifi on` ... zapne WiFi v Network Manageru  
 `nmcli dev wifi list` ... seznam wifi sítí  
 `nmcli c show` ... seznam síťových karet, i virtuálních  
 `nmcli c modify "Wired connection 1" ipv4.dns-search "example.com, priklad.cz"` ... nastaví DNS  

@@ -2,9 +2,9 @@
 title: LINUX - Ostatní příkazy
 ---
 
-http://www.ghacks.net/2009/08/02/manage-your-active-directory-from-linux-with-adtool/ ... spravování Active Directory z Linuxu  
+<http://www.ghacks.net/2009/08/02/manage-your-active-directory-from-linux-with-adtool/> ... spravování Active Directory z Linuxu  
 `Nagios` ... monitoring  
-http://www.kegel.com/linux/pxe.html ... network boot a vzdálená instalace  
+<http://www.kegel.com/linux/pxe.html> ... network boot a vzdálená instalace  
 `simple-scan` ... skenování  
 `scanbuttond` ... démon, který monitoruje tlačítko skeneru a provádí akce  
 `xte 'sleep 5' 'str ahoj' 'key Return'` ... pošle z klávesnice řetězec 'ahoj'. Součást balíčku xautomation  

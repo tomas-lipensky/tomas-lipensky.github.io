@@ -175,7 +175,7 @@ používá Freedesktop.org standardy, konfigurace lze dělat i pomocí xdg-utils
 `xmodmap -e "remove lock = Caps_Lock"` ... vypne funkci CapsLock  
 `setxkbmap cz` ... nastaví českou klávesnici pod X (resp. us anglickou, ...)  
 
-### Nastavení plochy, šetření energie atd.
+### Nastavení plochy, šetření energie atd
 
 `xsetroot` ... mění nastavení prvního (root) okna  
 `xsetroot -solid navy` ... nastaví barvu pozadí  
@@ -213,7 +213,7 @@ používá Freedesktop.org standardy, konfigurace lze dělat i pomocí xdg-utils
 
 [NX](http://en.wikipedia.org/wiki/NX_technology) ... vylepšení X-server komunikace přes síť (SSH komunikace atd)  
 
-##### Přeposlání X packetů přes ssh
+#### Přeposlání X packetů přes ssh
 
 `ssh -X aaa` ... povolení přeposílání X paketů při spojení na server aaa
 `ssh -Y aaa` ... povolení přeposlání ověřených X packetů při spojení na server aaa  

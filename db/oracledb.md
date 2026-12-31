@@ -83,7 +83,7 @@ Oracle Application Express ... poslouchá defaultně na http portu 8080
 
 AWR - Automatic Workload REpository ... monitoruje výkon a hlásí události  
 `sqlplus` ... dotazovací interface SQL*Plus  
-iSQL*Plus ... webová verze SQL*Plus. Spouští se na adrese http://localhost:5560/isqlplus  
+iSQL*Plus ... webová verze SQL*Plus. Spouští se na adrese `http://localhost:5560/isqlplus`  
 [YaSQL](http://sourceforge.net/projects/yasql/) ... Yet Another SQL*Plus - SQL*Plus s historií a ovládáním výstupu při dlouhých výpisech  
 `netmgr` ... Oracle Net Manager - konfigurace Oracle, jako Oracle Enterprise Manager  
 `DBMS_SERVER_ALERT` ... PL/SQL balíček pro správu alertů systémových událostí  
@@ -113,13 +113,13 @@ iSQL*Plus ... webová verze SQL*Plus. Spouští se na adrese http://localhost:55
 `SELECT * from V$SYSSTAT;` ... statistika systémových událostí  
 `SELECT * from V$RESOURCE_LIMIT;` ... seznam omezení zdrojů  
 `alter system kill session '21,5';` ... zabije uživatelský proces 'SID,SERIAL#' = '21,5'  
-Listener ... http://localhost:1520/mydb  
+Listener ... `http://localhost:1520/mydb`  
 
 `lsnrctl start/stop/status` ... Listener  
 `tnsping localhost` ... test listeneru  
 `isqlplusctl start/stop/status` ... iSQL*Plus  
 `database listener` ... poslouchá defaultně na portu 1521  
-`dbconsole` ... Oracle Manager Console na adrese http://localhost:5500/em  
+`dbconsole` ... Oracle Manager Console na adrese `http://localhost:5500/em`  
 `$ORACLE_HOME/bin/emctl start dbconsole`  
 `$ORACLE_HOME/bin/emctl stop dbconsole`  
 `$ORACLE_HOME/bin/emctl status dbconsole`  
@@ -257,7 +257,7 @@ Možno použít DBCA - Database Configuration Assistant
 `ALTER SYSTEM GLOBAL_NAME` ... změna jména a domény databáze. Musí se pak vypnout DB, předělat kontrolní soubor a znovu spustit  
 Vytvoří databázi včetně Control File:
 
-```
+```sql
 CREATE DATABASE mydb
   USER SYS IDENTIFIED by heslo1
   USER SYSTEM IDENTIFIED BY heslo2
@@ -300,7 +300,7 @@ CREATE DATABASE mydb
 
 Vytvoření kontrolního souboru (například při poškození. Vytvoří se kontrolní soubor uvedený v PF dané databáze):
 
-```
+```sql
 CREATE CONTROLFILE
 SET DATABASE prod
 LOGFILE GROUP 1 ('/ora/redo1-1.dbf', '/ora/redo1-2.dbf'),
@@ -648,17 +648,17 @@ Základní uživatelé: SYS (pwd: CHANGE_ON_INSTALL), SYSTEM (pwd: MANAGER)
 `ALTER SYSTEM SET DISPATCHERS = '(INDEX=0)(DISP=3)', '(INDEX=1)(DISP=1)'` ... nastavení/změna počtu dispatcherů  
 `ALTER SYSTEM SET MAX_DISPATCHERS` ... max. počet dispatcherů. Do verze včetně 10 se nepoužívá  
 `ALTER SYSTEM SET CIRCUITS` ... celkový počet virtuálních okruhů v paměti ???  
-SELECT * FROM V$DISPATCHER;  
-SELECT * FROM V$DISPATCHER_CONFIG;  
+`SELECT * FROM V$DISPATCHER;`  
+`SELECT * FROM V$DISPATCHER_CONFIG;`  
 
-SELECT * FROM V$DISPATCHER_QUEUE;  
-SELECT * FROM V$QUEUE;  
-SELECT * FROM V$SHARED_SERVER;  
-SELECT * FROM V$CIRCUIT;  
-SELECT * FROM V$SHARED_SERVER_MONITOR;  
-SELECT * FROM V$SGA;  
-SELECT * FROM V$SGASTAT;  
-SELECT * FROM V$SHARED_POOL_RESERVED;  
+`SELECT * FROM V$DISPATCHER_QUEUE;`  
+`SELECT * FROM V$QUEUE;`  
+`SELECT * FROM V$SHARED_SERVER;`  
+`SELECT * FROM V$CIRCUIT;`  
+`SELECT * FROM V$SHARED_SERVER_MONITOR;`  
+`SELECT * FROM V$SGA;`  
+`SELECT * FROM V$SGASTAT;`  
+`SELECT * FROM V$SHARED_POOL_RESERVED;`  
 
 ### Oracle zámky / locks
 
@@ -682,7 +682,7 @@ SELECT * FROM V$SHARED_POOL_RESERVED;
 `rman TARGET SYS/pwd@target_str LOG $ORACLE_HOME/dbs/log/my_log.log APPEND` ... spustí RMAN, připojí se do DB a exportuje logy do souboru  
 `rman TARGET SYS/pwd@target_str CATALOG cat_usr/pwd@cat_str` ... spustí RMAN, připojí se do DB a obnoví katalog
 
-```
+```txt
 cat backup_full.rman
 run {
    allocate channel d1 type disk;

@@ -1,90 +1,96 @@
 ---
-title: zivotopis
+title: Životopis
 ---
 
 Životopis na [LinkedIn](http://www.linkedin.com/in/tomaslipensky)  
 
-## Zamestnani
+## Zaměstnání
 
-od 2008 - [Manpower](http://www.manpower.cz) - IT specialista - Unix administrator francouzskych klientu pro IBM na 2. urovni  
-4 mesice 2008 - [Cooperl](http://www.cooperl-hunaudaye.fr) - Supervizor pracovni skupiny (Francie)  
-2006-2008 - [MU](http://www.muni.cz) - Ustav matematiky Pr.F. - Technik ICT - Administrator pocitacove site, serveru a pracovnich stanic
-2005-2008 - Vyuka matematiky na MU a MZLU  
-2000-2006 - Brigady na zivnostensky list - tvorba internetovych prezentaci, stavebni cinnost  
+od 2008 – [Manpower](http://www.manpower.cz) – IT specialista – Unix administrátor francouzských klientů pro IBM na 2. úrovni  
+4 měsíce 2008 – [Cooperl](http://www.cooperl-hunaudaye.fr) – Supervizor pracovní skupiny (Francie)  
+2006–2008 – [MU](http://www.muni.cz) – Ústav matematiky PřF – Technik ICT – administrátor počítačové sítě, serverů a pracovních stanic  
+2005–2008 – Výuka matematiky na MU a MZLU  
+2000–2006 – Brigády na živnostenský list – tvorba internetových prezentací, stavební činnost  
 
 ## Studium
 
-2005-2008 - [MU](http://www.muni.cz) - Ustav matematiky Pr.F. - Doktorske studium diferencialni geometrie, nedokonceno  
-1999-2005 - [MU](http://www.muni.cz) - Ustav matematiky Pr.F. - Magisterske studium odborne matematiky - Matematicka analyza  
-1991-1999 - Gymnazium J.G.Mendela</b>, Cechynska 19  
+2005–2008 – [MU](http://www.muni.cz) – Ústav matematiky PřF – Doktorské studium diferenciální geometrie, nedokončeno  
+1999–2005 – [MU](http://www.muni.cz) – Ústav matematiky PřF – Magisterské studium odborné matematiky – Matematická analýza  
+1991–1999 – Gymnázium J. G. Mendela, Čechýnská 19  
 
-## Certifikaty
+## Certifikáty
 
-[RHCE](https://www.redhat.com/wapps/training/certification/verify.html?certNumber=805009771944976) - Red Hat Certified Engineer  
-CCNA - Cisco Certified Network Associate</b>  
-IBM Certified System Administrator - AIX 6.1  
+[RHCE](https://www.redhat.com/wapps/training/certification/verify.html?certNumber=805009771944976) – Red Hat Certified Engineer  
+CCNA – Cisco Certified Network Associate  
+IBM Certified System Administrator – AIX 6.1  
 
-## Jazykove znalosti
+## Jazykové znalosti
 
-Anglictina ... stredne pokrocila znalost  
-Francouzstina ... mirne pokrocila znalost  
-Polstina ... porozumeni  
-Nemcina ... zacatecnik  
+Ančtina ... středně pokročilá znalost  
+Francouzština ... mírně pokročilá znalost  
+Polština ... porozumění  
+Němčina ... začátečník  
 
 ## Znalosti v informatice
 
-<dt>Site:
- TCP/IP + Cisco - Dobre znalosti
-</dt>
-<dt>Operacni Systemy:
- Linux - dobre znalosti
- Linux Clustering - prumerne znalosti
- Linux Virtualizace - prumerne znalosti
- AIX - dobre znalosti
- AIX Clustering - prumerne znalosti
- AIX Virtualizace - dobre znalosti
- HP-UX - prumerne znalosti
- Solaris - prumerne znalosti
- Veritas Clustering - zakladni znalosti
- FreeBSD - zakladni znalosti
- Windows 200x - prumerne znalosti
-</dt>
-<dt>Aplikacni servery:
- WebSphere Application Server - dobre znalosti
- WebSphereMQ - zakladni znalosti
- TomCat - zakladni znalosti
- JBoss - zakladni znalosti
- Fredhopper - prumerne znalosti
-</dt>
-<dt>Databaze:
- Oracle - zakladni znalosti
- MySQL - zakladni znalosti
- PostgreSQL - zakladni znalosti
-</dt>
-<dt>Publikovani na webu
- html - dobre znalosti
- ccs - prumerne znalosti
- Javascript - zakladni znalosti
- php - zakladni znalosti
-</dt>
-<dt>Scriptovani a programovani
- Bash - dobre znalosti
- Perl - prumerne znalosti
- Python - zakladni znalosti
- tcl - zakladny znalosti
- Java - zakladni znalosti
- C - zakladni znalosti
-</dt>
-<dt>Dalsi znalosti
- Lotus Notes Klient - dobre znalosti
- Postovni servery sendmail, postfix, dovecot - prumerne znalosti
- Monitoring - IBM Tivoli Monitoring, Nagios
- Matematicke programy Maple, Matlab - zakladni znalosti
- Open Office - dobre znalosti
- [ITIL](http://en.wikipedia.org/wiki/Information_Technology_Infrastructure_Library) - znalosti a praxe ze zamestnani v IBM
- Service Operation a Service Transition systemy - Remedy, Maximo, ManageNow - dobre znalosti
-</dt>
+### Sítě
 
-## Jine
+TCP/IP + Cisco – dobré znalosti  
 
-Ridicske opravneni skupiny A, B, C, T
+### Operační systémy
+
+Linux – dobré znalosti  
+Linux Clustering – průměrné znalosti  
+Linux Virtualizace – průměrné znalosti  
+AIX – dobré znalosti  
+AIX Clustering – průměrné znalosti  
+AIX Virtualizace – dobré znalosti  
+HP-UX – průměrné znalosti  
+Solaris – průměrné znalosti  
+Veritas Clustering – základní znalosti  
+FreeBSD – základní znalosti  
+Windows 200x – průměrné znalosti  
+
+### Aplikační servery
+
+WebSphere Application Server – dobré znalosti  
+WebSphere MQ – základní znalosti  
+Tomcat – základní znalosti  
+JBoss – základní znalosti  
+Fredhopper – průměrné znalosti  
+
+### Databáze
+
+Oracle – základní znalosti  
+MySQL – základní znalosti  
+PostgreSQL – základní znalosti  
+
+### Publikování na webu
+
+HTML – dobré znalosti  
+CSS – průměrné znalosti  
+JavaScript – základní znalosti  
+PHP – základní znalosti  
+
+### Skriptování a programování
+
+Bash – dobré znalosti  
+Perl – průměrné znalosti  
+Python – základní znalosti  
+Tcl – základní znalosti  
+Java – základní znalosti  
+C – základní znalosti  
+
+### Další znalosti
+
+Lotus Notes Klient – dobré znalosti  
+Poštovní servery sendmail, postfix, dovecot – průměrné znalosti  
+Monitoring – IBM Tivoli Monitoring, Nagios  
+Matematické programy Maple, Matlab – základní znalosti  
+OpenOffice – dobré znalosti  
+[ITIL](http://en.wikipedia.org/wiki/Information_Technology_Infrastructure_Library) – znalosti a praxe ze zaměstnání v IBM  
+Service Operation a Service Transition systémy – Remedy, Maximo, ManageNow – dobré znalosti  
+
+## Jiné
+
+Řidičské oprávnění skupiny A, B, C, T  

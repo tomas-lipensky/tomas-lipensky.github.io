@@ -9,26 +9,27 @@ title: MySQL/MariaDB - Zmanda
 
 ## Instalace
 
-yum install bsd-mailx, mariadb-client libdbi-perl libxml-parser-perl  
-adduser --system --group --home="var/lib/mysql" mysql  
-yum install mysql-zrm  
-cd /etc/mysql-zrm  
-mkdir -v backupsetname  
-cp -vi mysql-zrm.conf backupsetname/  
+`yum install bsd-mailx, mariadb-client libdbi-perl libxml-parser-perl`  
+`adduser --system --group --home="var/lib/mysql" mysql`  
+`yum install mysql-zrm`  
+`cd /etc/mysql-zrm`  
+`mkdir -v backupsetname`  
+`cp -vi mysql-zrm.conf backupsetname/`  
+
 Přidáme do mysql serveru uživatele z mysql-zrm.conf:
 
 ```sql
 GRANT select show vie, create view, insert, update, create, drop, reload, shutdown, alter, super, lock tables, replication silent on *.* to 'backu-user'@'backuphost' identified by 'password';
 ```
 
-echo 'supertajneheslo' > /etc/mysql-zrm/.passphrase  
-chmod 600 /etc/mysql-zrm/.passphrase  
-mkdir -v /root/.gnupg  
-chmod -v 700 /root/.gnupg
+`echo 'supertajneheslo' > /etc/mysql-zrm/.passphrase`  
+`chmod 600 /etc/mysql-zrm/.passphrase`  
+`mkdir -v /root/.gnupg`  
+`chmod -v 700 /root/.gnupg`
 
 ## Konfigurace
 
-/etc/mysql-zrm/*/mysql-zrm.conf
+`/etc/mysql-zrm/*/mysql-zrm.conf`
 
 ## Start/stop/status
 

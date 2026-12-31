@@ -37,13 +37,13 @@ WebDAV ... WebDAV poskytuje SVN repozitář přes protokol HTTP.
 
 ### Konfigurace WebDAV
 
-```
+```txt
 LoadModule dav_module         modules/mod_dav.so
 LoadModule dav_svn_module     modules/mod_dav_svn.so
 <Location /svn>
 
-	DAV svn
-	SVNParentPath D:/svn
+  DAV svn
+  SVNParentPath D:/svn
 </Location>
 ```
 
@@ -58,7 +58,7 @@ LoadModule dav_svn_module     modules/mod_dav_svn.so
 ### Získání kódu - checkout
 
 `svn co file:///home/user/projekt2/verze1` ... (prvotní stažení projektu) vytvoří adresář verze1 a stáhne do něj vše z repozitáře file:///home/user/projekt2/verze1  
-`svn checkout http://server/user/projekt1 .` ... vytvoří adresář projekt1 a stáhne do něj vše z repozitáře http://server/user/projekt1 do aktuálního adresáře  
+`svn checkout http://server/user/projekt1 .` ... vytvoří adresář projekt1 a stáhne do něj vše z repozitáře <http://server/user/projekt1> do aktuálního adresáře  
 `svn co svn+ssh://1.2.3.4/project/a adresar` ... stáhne kompletní adresář project/a z SSH lokace (SVN serveru) do adresáře adresar (nikoli do project/a)  
 
 ### Listování, informace a porovnání objektů na lokále a v repozitáři

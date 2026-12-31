@@ -9,7 +9,7 @@ title: LINUX - Cluster
 [ECT](http://www.alphaworks.ibm.com/tech/ect4linux) Enhanced Cluster Tools - další funkce pro CSM  
 [OSCAR](http://oscal.openclustergroup.org) - kolekce open source nástrojů pro clustering  
 [LVS](http://www.linuxvirtualserver.org/) Linux Virtual Server Project - poskytuje load balancing  
-[[http://www-306.ibm.com/software/tivoli/products/sys-auto-linux|Tivoli System Automation for Linux  
+(http://www-306.ibm.com/software/tivoli/products/sys-auto-linux)[Tivoli System Automation for Linux]  
 [Linux-HA](http://www.linux-ha.org) - projekt poskytující Heartbeat a [fake](http://www.vergenet.net/linux/fake/) - IP takeover  
 [Monit](http://www.tildeslash.com/monit/) - umožňuje spravovat, monitorovat a provádět akce  
 [DRBD](http://www.drbd.org) - síťové zrcadlení disku  

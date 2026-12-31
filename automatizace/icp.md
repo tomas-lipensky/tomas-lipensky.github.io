@@ -20,9 +20,9 @@ Instalační balíček se stáhne z IBM Cloud Manager with OpenStack.
 ## Start/stop/status
 
 service icm-deployer stop  
-     service icm-deployer start  
-     service icm-deployer status  
-     cat /opt/ibm/cmwo/version/product.version ... verze CMwO (Cloud Manager with OpenStack)  
+service icm-deployer start  
+service icm-deployer status  
+`cat /opt/ibm/cmwo/version/product.version` ... verze CMwO (Cloud Manager with OpenStack)  
 
 ## Komponenty
 
@@ -30,15 +30,15 @@ service icm-deployer stop
 
 ## Cesty, soubory
 
-/opt/ibm/cmwo/chef-repo ... repozitář Chefu  
-/opt/ibm/cmwo/cli/config/ ... soubory YAML - šablony Heat  
-/opt/ibm/cmwo/properties/cmwo_4.3.lic ... licenční klíč  
+`/opt/ibm/cmwo/chef-repo` ... repozitář Chefu  
+`/opt/ibm/cmwo/cli/config/` ... soubory YAML – šablony Heat  
+`/opt/ibm/cmwo/properties/cmwo_4.3.lic` ... licenční klíč  
 
 ## Příkazy a správa
 
-knife os manage deploy cloud your-icos-hybrid-cloud.yml ... nasazení cloudu  
-knife node list ... seznam regionálních serverů  
-knife node show FQDN ... informace o regionálním serveru  
+`knife os manage deploy cloud your-icos-hybrid-cloud.yml` ... nasazení cloudu  
+`knife node list` ... seznam regionálních serverů  
+`knife node show FQDN` ... informace o regionálním serveru  
 
 ## Operace
 
@@ -47,4 +47,4 @@ knife node show FQDN ... informace o regionálním serveru
 ## Problémy, řešení potíží
 
 [Kolekce protokolů a nastavení](http://www-01.ibm.com/support/docview.wss?uid=nas8N1020598), například pro podporu IBM  
-[qmgcollect.sh](ftp://public.dhe.ibm.com/services/us/igsc/cloud/) ... [kolekce protokolů](http://www-01.ibm.com/support/docview.wss?uid=nas8N1020618) o ICM pro odeslání podpoře IBM
+[`qmgcollect.sh`](ftp://public.dhe.ibm.com/services/us/igsc/cloud/) ... [kolekce protokolů](http://www-01.ibm.com/support/docview.wss?uid=nas8N1020618) o ICM pro odeslání podpoře IBM

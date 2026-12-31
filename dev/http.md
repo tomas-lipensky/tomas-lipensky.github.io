@@ -25,7 +25,7 @@ GET / HTTP/1.1
 Host: tomas.lipensky.cz
 ```
 
-## Otestování http služby, http/1.1 minimální získání dat z http serveru
+## Otestování http služby, http/1.1 minimální
 
 ```bash
 telnet tomas.lipensky.cz 80
@@ -33,14 +33,14 @@ GET / HTTP/1.1
 Host: tomas.lipensky.cz
 ```
 
-==Otestování http služby přes http proxy==
+## Otestování http služby přes http proxy
 
 ```bash
 telnet proxy.server.com 8080
 CONNECT google.com:80 HTTP/1.0
 ```
 
-## Otestování http služby, http/1.1 minimální získání dat z http serveru
+## Otestování http služby, http/1.1
 
 ```bash
 telnet tomas.lipensky.cz 80
@@ -53,8 +53,6 @@ Accept-Encoding: gzip,deflate
 Accept-Charset: ISO-8859-1,utf-8;q=0.7,*;q=0.7
 Keep-Aplive: 300
 Connection: keep-alive
-
-Color=dark&taste=bitter
 ```
 
 ## HTTP Proxy
@@ -66,4 +64,4 @@ CONNECT 1.2.3.5:80 GET /
 
 ## Další příkazy pro http komunikaci
 
-wget, curl, GET ... viz [Unix - příkazy](/unix/commands.html)
+`wget`, `curl`, GET ... viz [Unix - příkazy](/unix/commands.html)

@@ -17,7 +17,7 @@ title: Solaris – Síť, nastavení sítě
 
 ## zkoumání sítě
 
-/etc/nodename, /etc/hosts/ /etc/hostname.* /etc/net/*/hosts
-/etc/services, /etc/protocols
+`/etc/nodename`, `/etc/hosts/` `/etc/hostname.*` `/etc/net/*/hosts`
+`/etc/services`, `/etc/protocols`
 `snoop` ... poslouchání na síťové kartě
 `netstat` ... síťový status a statistiky

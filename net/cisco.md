@@ -92,7 +92,7 @@ title: CISCO
 `banner motd # Ahoj, vítej #` ... nastaví uvítací hlášku  
 `boot system tftp` ... nastaví spouštění z TFTP  
 `clear counters` ... vynuluje počítadla rozhraní  
-`config-register 0x2101` ... změní spouštěcí [registr](registry.txt)  
+`config-register 0x2101` ... změní spouštěcí [registr](registry.html)  
 
 `crypto key generate rsa general-keys modulus 1024` ... vytvoří klíč SSH  
 `do show int` ... ukáže rozhraní i z konfiguračního režimu  
@@ -135,7 +135,7 @@ title: CISCO
 
 ## Router – směrovač
 
-#### Routing – směrování
+### Routing – směrování
 
 **Statické (AD = 1)**  
 `ip route 0.0.0.0 0.0.0.0 1.2.3.4; ip classless` ... výchozí trasa  

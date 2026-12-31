@@ -2,6 +2,7 @@
 title: lin-pilotage.spec
 ---
 
+```txt
 Name: pilotage
 Version: 3.6.6
 Release: 1
@@ -49,3 +50,4 @@ rm /exploit/scripts/unix/pilotage
 /usr/local/exploit/check/readme.txt
 /usr/local/man/man1/pilotage.1
 %docdir /usr/local/exploit/check
+```

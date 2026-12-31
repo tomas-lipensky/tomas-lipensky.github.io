@@ -25,13 +25,13 @@ title: lin-media
 `arecord -f cd - | aplay -` ... přeposlání mikrofonu na výstup  
 `arecord -f cd - | tee output.wav | aplay -` ... přeposlání mikrofonu na výstup, zároveň nahrávání  
 `ffmpeg -f alsa -i hw:0,0 -t 30 out.wav` ... záznam zvuku ze zařízení 0,0 (z arecord -l) po dobu 30 sekund do wav souboru  
-[`ffmpeg`](https://trac.ffmpeg.org/wiki/Capture/ALSA)` -f alsa -ac 1 -ar 44100 -i default:CARD=U0x46d0x809 -t 30 out.wav` ... záznam ze zařízení (z arecord -L - ID zařízení nezávisle na restartu), kanál 1, rate 44100 Hz  
+[`ffmpeg`](https://trac.ffmpeg.org/wiki/Capture/ALSA) `-f alsa -ac 1 -ar 44100 -i default:CARD=U0x46d0x809 -t 30 out.wav` ... záznam ze zařízení (z arecord -L - ID zařízení nezávisle na restartu), kanál 1, rate 44100 Hz  
 `modprobe snd-aloop pcm_substreams=1` ... nahrání modulu na nahrávání zvuku z aplikace (loopback zařízení), vyžaduje úpravu /etc/asound.conf  
 `ffmpeg -f alsa -ac 2 -ar 44100 -i hw:Loopback,1,0 out.wav` ... záznam z loopback zařízení (z aplikace)  
 `lsmod | grep snd`  
 `lame input_file.wav output_file.mp3` ... převede wav do mp3  
 `lame input.wav -b 256 --tt "song title" --ta "artist" output.mp3` ... převede do mp3 v kvalitě 256 kbps a nastaví ID tagy  
-[`mplayer`](http://linux.tosovsky.info/exec.php/show=mplayer2)` -cdrom-device /dev/sr0 -cache 4096 -ao alsa:noblock:device=hw=0 cdda://.`  
+[`mplayer`](http://linux.tosovsky.info/exec.php/show=mplayer2) `-cdrom-device /dev/sr0 -cache 4096 -ao alsa:noblock:device=hw=0 cdda://.`  
 `play a.wav` ... přehraje soubor wav  
 `record a.wav` ... nahrává z mikrofonu do a.wav  
 `pulseaudio` - nutno dát pozor na práva /dev/snd/control  
@@ -53,7 +53,7 @@ title: lin-media
 `mplayer -ao pcm -aofile output.wav infile.wma` ... konverze wma -> wav  
 `mplayer /usr/share/sounds/purple/receive.wav -volume 100 -softvol -softvol-max 1000 -ao pcm:file=a.wav` ... zaslání zvuku a uložení audia do souboru  
 `mplayer dvd://5 -dvd-device . -vf cropdetect` ... detekce oříznutí obrazu pro zkopírované DVD do současného adresáře  
-[`mencoder`](http://man.cx/mencoder(1)/cs)` dvd://5 -chapter 2-2` ... překódování hudby/videa  
+[`mencoder`](http://man.cx/mencoder(1)/cs) `dvd://5 -chapter 2-2` ... překódování hudby/videa  
 `mencoder -ovc xvid -oac mp3lame -xvidencopts fixed_quant=5 -lameopts cbr:br=128:aq=1 -aid 128 -vf crop=672:560:20:8 -chapter 7-7 -o output.avi dvd://5` ... konverze 7. kapitoly DVD do avi-xvid + mp3 zvuk  
 `mencoder dvd://5 -vf crop=672:560:20:8 -ovc xvid -xvidencopts bvhq=1:chroma_opt:quant_type=mpeg:bitrate=658:pass=1 -aid 128 -oac copy -o /dev/null -chapter 5-5` ... zápis toku dat pro 2krokové kódování  
 `mencoder dvd://5 -vf crop=672:560:20:8 -ovc xvid -xvidencopts bvhq=1:chroma_opt:quant_type=mpeg:bitrate=658:pass=2 -aid 128 -oac mp3lame -lameopts br=128:cbr:vol=0 -chapter 5-5 -o VIDEO.avi` ... 2. krok - překódování 5. kapitoly DVD do mpeg xvid avi souboru  
@@ -70,7 +70,7 @@ title: lin-media
 `ffmpeg -devices` ... seznam podporovaných zařízení  
 `ffmpeg -sources v4l2` ... seznam zdrojových zařízení pro v4l2 zařízení (z -devices)  
 `ffmpeg -f v4l2 -list_formats all -i /dev/video0` ... seznam podporovaných formátů pro dané zařízení  
-[`ffmpeg`](https://ffmpeg.org/ffmpeg.html)` -video_size 1024x768 -framerate 25 -f x11grab -i :0.0+100,200 output.mp4` ... zaznamenání obrazovky do video souboru  
+[`ffmpeg`](https://ffmpeg.org/ffmpeg.html) `-video_size 1024x768 -framerate 25 -f x11grab -i :0.0+100,200 output.mp4` ... zaznamenání obrazovky do video souboru  
 `ffmpeg -video_size 1024x768 -framerate 25 -f x11grab -i :0.0+100,200 -f alsa -ac 2 -i hw:0 output.mkv` ... zaznamenání obrazovky i se zvukem (alsa driver)  
 `ffmpeg -video_size 1024x768 -framerate 25 -f x11grab -i :0.0+100,200 -f pulse -ac 2 -i default output.mkv` ... zaznamenání obrazovky se zvukem (pulse driver)  
 `ffmpeg -video_size 1920x1080 -framerate 30 -f x11grab -i :0.0 -c:v libx264 -crf 0 -preset ultrafast output.mkv` ... bezeztrátové kódování (žádná komprese, velký soubor)  

@@ -5,8 +5,9 @@ title: networking
 ## IPsec VPN tunnel
 
 bezpečné, enkryptované spojení mezi síťemi (například lokální - cloud, cloud - cloud, lokální - lokální), nebo zařízením a sítí. 2 fáze spojení:
-*  IKE - 2 endpointy se ověří pomocí sdílených klíčů, certifikátů, nebo 2FA a vytvoří zabezpečený management kanál
-*  IPSec - pomocí zabezpečeného management kanálu vytvoří přenosový kanál, který zabezpečuje enkrypci a zabalení původních IP paketů (hlavičky a těla) do nového přenosového paketu
+
+* IKE - 2 endpointy se ověří pomocí sdílených klíčů, certifikátů, nebo 2FA a vytvoří zabezpečený management kanál
+* IPSec - pomocí zabezpečeného management kanálu vytvoří přenosový kanál, který zabezpečuje enkrypci a zabalení původních IP paketů (hlavičky a těla) do nového přenosového paketu
 
 Používá protokoly ESP (Encapsulating Security Payload) a AH (Authentication Header)  
 Je potřeba zamezit konfliktům sítí (překrývající se IP rozsahy)

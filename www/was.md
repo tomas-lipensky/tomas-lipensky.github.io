@@ -34,22 +34,18 @@ Administrative Agent, Job manager, Secure proxy server
 
 Pro nalezení WebSphere Aplikačního Serveru (WAS) je užitečné vyjmenovat obvykle cesty k WAS součástem:
 
-<dl>
-`PLUGIN=/usr/WebSphere/Plugin|/opt/WebSphere/VERZE/Plugin` ... AIX|Linux WebSphere HTTP Plugin adresář
-`WAS=/usr/IBM/WebSphere/AppServer|/usr/Websphere|/opt/IBM/WebSphere/AppServer|C:\program Files\IBM\WebSphere\AppServer` ... AIX|AIX|Linux|Win WebSphere AS adresář
-`PROFILY=/usr/Websphere/profiles|/opt/IBM/Websphere/profiles` ... AIX|Linux WAS adresář s profily
-`PROFIL=$PROFILY/PROFIL` ... adresář s profilem aplikačního serveru WAS
-`UI=/opt/IBM/WebSphere/UpdateInstaller` ... adresář s Update Installerem
-`WAS/wstemp` ... dočasná data administrační konzoly
-</dl>
+`PLUGIN=/usr/WebSphere/Plugin|/opt/WebSphere/VERZE/Plugin` ... AIX|Linux WebSphere HTTP Plugin adresář  
+`WAS=/usr/IBM/WebSphere/AppServer|/usr/Websphere|/opt/IBM/WebSphere/AppServer|C:\program Files\IBM\WebSphere\AppServer` ... AIX|AIX|Linux|Win WebSphere AS adresář  
+`PROFILY=/usr/Websphere/profiles|/opt/IBM/Websphere/profiles` ... AIX|Linux WAS adresář s profily  
+`PROFIL=$PROFILY/PROFIL` ... adresář s profilem aplikačního serveru WAS  
+`UI=/opt/IBM/WebSphere/UpdateInstaller` ... adresář s Update Installerem  
+`WAS/wstemp` ... dočasná data administrační konzoly  
 
 V případě nainstalovaných balíčků s WAS, lze hledat následující:
 
-<dl>
-`lslpp -l | grep WSBAA` ... WebSphere Base – aplikační server
-`rpm -qa | grep WSIHS` ... WebSphere IBM HTTP Server
-`lslpp -l | grep WSPAA` ... WebSphere Plugin – plugin WAS pro HTTP server
-</dl>
+`lslpp -l | grep WSBAA` ... WebSphere Base – aplikační server  
+`rpm -qa | grep WSIHS` ... WebSphere IBM HTTP Server  
+`lslpp -l | grep WSPAA` ... WebSphere Plugin – plugin WAS pro HTTP server  
 
 ### Architektura
 
@@ -62,7 +58,7 @@ Aplikační servery – buď standalone – administruje se každý sám, nebo s
 ### Instalace
 
 `$PATH_TO_INSTALL_MEDIUM/WAS/install` ... instalace pomocí grafického průvodce  
-`$PATH_TO_INSTALL_MEDIUM/WAS/install -options` [`response.txt`](response.txt) `-silent` ... tichá instalace bez grafiky  
+`$PATH_TO_INSTALL_MEDIUM/WAS/install -options response.txt -silent` ... tichá instalace bez grafiky  
 `~/waslogs/*` ... logy z instalace – je třeba přepínač `traceLevel=INFO` pod UNIXem  
 `C:\Documents and settings\Administrator\Local settings\Temp\niflogs` ... logy z instalace pod Win  
 `$WAS/logs/install/log.txt` ... log instalace
@@ -186,7 +182,7 @@ PMI (Performance Monitoring Infrastructure) ... Monitoring and Tuning > Performa
 ### JMS
 
 SIB (Service Integration Bus) je "doména zpráv" ve výchozím WebSphere AS. Na SIB se definují jednotliví členové SIBu – jednotlivé AS, ve kterých zpravidla bývá vytvořen Messaging Engine.  
-1. `Application servers > server_name > SIB service > SIB_name > Configuration reload enabled` ... povolení aktivace některých změn bez restartu SIBu (aplikačních serverů, které jsou členy SIBu)  
+`Application servers > server_name > SIB service > SIB_name > Configuration reload enabled` ... povolení aktivace některých změn bez restartu SIBu (aplikačních serverů, které jsou členy SIBu)  
 
 ### JDBC
 

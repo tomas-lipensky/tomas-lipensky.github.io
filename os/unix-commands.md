@@ -161,7 +161,7 @@ find / \( -user RO45853 -o \( -perm -0040 -o -perm -0020 -o -perm -0010 \) \( -g
 `echo Hello > /dev/pts/0` ... pošle Hello na konzoli pts/0 (ukáže se v daném terminálu na obrazovce)  
 `write` ... pošle řádky textu přihlášenému uživateli (konec ctrl-d)  
 
-wget http://www.seznam.cz ... stáhne html stránku do souboru  
+`wget http://www.seznam.cz` ... stáhne html stránku do souboru  
 [curl](http://curl.haxx.se/docs/manual.html) -u user:passwd ftp://machine.domain:port/full/path/to/file ... stáhne soubor s ftp serveru  
 `curl -u username: --key ~/.ssh/id_dsa --pubkey ~/.ssh/id_dsa.pub scp://shell.example.com/~/personal.txt` ... stáhne soubor přes ssh  
 `curl --cert cert.pfx --cert-type P12 -v https://server/` ... použije vlastní TLS klíč ke spojení, když se používá mTLS  

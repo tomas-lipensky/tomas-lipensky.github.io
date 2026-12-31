@@ -18,8 +18,8 @@ title: android
 
 ## Služby Google
 
-https://www.google.com/android/devicemanager ... Device Manager najde telefon, zablokuje ho atd.  
-https://www.google.com/landing/now ... chytrá upozornění podle času, místa atd.  
+`https://www.google.com/android/devicemanager` ... Device Manager najde telefon, zablokuje ho atd.  
+`https://www.google.com/landing/now` ... chytrá upozornění podle času, místa atd.  
 
 ## Oblíbené aplikace
 
@@ -33,7 +33,7 @@ AirDroid ... připojení k Androidu z PC a následné ovládání
 
 ## Příkazy v terminálu
 
-netcfg ... seznam síťových karet  
+`netcfg` ... seznam síťových karet  
 
 ## Připojení LG GT540 k počítači - Linux
 
@@ -43,27 +43,27 @@ netcfg ... seznam síťových karet
 - Na telefonu:
   - vypnout Nastavení - SD karta - „USB Mass Storage“
   - zapnout Nastavení - Aplikace - Vývoj - Ladění USB
-- Rozbalit Android SDK třeba do /usr/local/, spustit /usr/local/android-sdk*/tools/android a nainstalovat nástroj Android SDK - adb (v $SDK/platform-tools)
-- rozbalit fastboot do /usr/local/android-sdk*/tools
+- Rozbalit Android SDK třeba do `/usr/local/`, spustit `/usr/local/android-sdk*/tools/android` a nainstalovat nástroj Android SDK – adb (v `$SDK/platform-tools`)
+- rozbalit fastboot do `/usr/local/android-sdk*/tools`
 - nastavit udev, aby k zařízení mohli přistupovat i jiní uživatelé než root:
 
-  ```sh
-  echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1004", ATTRS{idProduct}=="618e", MODE="0666"
-  SUBSYSTEM=="usb", SYSFS{idVendor}=="1004", MODE="0666"' > /etc/udev/rules.d/51-android.rules
-  ```
+```sh
+echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1004", ATTRS{idProduct}=="618e", MODE="0666"
+SUBSYSTEM=="usb", SYSFS{idVendor}=="1004", MODE="0666"' > /etc/udev/rules.d/51-android.rules
+```
 
 - připojit LG pomocí USB
-- otestovat připojení: lsusb; dmesg | tail -10
+- otestovat připojení: `lsusb; dmesg | tail -10`
 
 ### [adb](http://android-dls.com/wiki/index.php?title=ADB) - Android Debug Bridge
 
-adb devices ... seznam připojených zařízení (musí být zapnuté ladění USB na telefonu)  
-adb shell ... získá interaktivní shell z telefonu  
-adb push ... přenese soubor do Androidu  
-adb pull ... přenese soubor z Androidu  
-adb reboot  
-adb shell  
-adb [logcat](http://www.androidcentral.com/android-201-10-basic-terminal-commands-you-should-know) ... vypíše různé logy Androidu  
+`adb devices` ... seznam připojených zařízení (musí být zapnuté ladění USB na telefonu)  
+`adb shell` ... získá interaktivní shell z telefonu  
+`adb push` ... přenese soubor do Androidu  
+`adb pull` ... přenese soubor z Androidu  
+`adb reboot`  
+`adb shell`  
+`adb` [`logcat`](http://www.androidcentral.com/android-201-10-basic-terminal-commands-you-should-know) ... vypíše různé logy Androidu  
 
 ### fastboot
 
@@ -75,8 +75,8 @@ Po nabootování telefonu do fastbootu, speciálního režimu, který umožňuje
 
 ## Struktura souborů
 
-/sdcard/Android/data/ ... data aplikací  
-/sdcard/Android/data/com.google.apps.docs>files>pinned_docs_files_do_not_edit ... zrcadlené soubory Google Drive  
+`/sdcard/Android/data/` ... data aplikací  
+`/sdcard/Android/data/com.google.apps.docs>files>pinned_docs_files_do_not_edit` ... zrcadlené soubory Google Drive  
 
 ## Příkazy
 

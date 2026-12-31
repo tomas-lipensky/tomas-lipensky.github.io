@@ -50,6 +50,7 @@ balíčky: `kvm virt-manager libvirt libvirt-python python-virtinst`
 `lxc-start -n web1 -d`  
 `lxc-attach -n web1`  
 `lxc-ls --fancy` ... seznam kontejnerů  
+
 ## libvirt
 
 Je potřeba podpora virtualizace v jádru, viz sekce KVM a XEN
@@ -74,6 +75,7 @@ balíčky: xen, virt-manager, xen-tools
 ## Virtual Box
 
 [VirtualBox](http://www.virtualbox.org/) virtualizační řešení
+
 ### Instalace
 
 `wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo` ... instalace repo souboru  

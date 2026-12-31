@@ -60,15 +60,15 @@ top
 `/var/sadm/install/contents` ... všechny nainstalované balíčky, soubory změny  
 `/var/sadm/patch` ... seznam patchů  
 `/var/sadm/pkg` ... seznam nainstalovaných balíčků  
-[sunsolve.sun.com](http://sunsolve.sun.com) ... patche pro Solaris 
+[sunsolve.sun.com](http://sunsolve.sun.com) ... patche pro Solaris  
 
 ## Uživatele
 
 `passwd -x -1 user` ... nastaví maxage na -1 pro uživatele user  
 `useradd`  
 `userdel`  
-`usermod` 
-`modprpw -k user` ... vynuluje počítadlo neúspěšných pokusů o přihlášení 
+`usermod`  
+`modprpw -k user` ... vynuluje počítadlo neúspěšných pokusů o přihlášení  
 `listusers`, `logins`  
 /etc/passwd, /etc/shadow, /etc/group, /etc/pam.conf, /etc/skel/local.profile
 

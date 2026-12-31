@@ -16,7 +16,7 @@ title: Nodejs
 `npm install --global --cache ./.npmbox.cache --optional --cache-min 99999999999 --shrinkwrap false npmbox` ... nainstaluje se obsah balíčku - npmbox  
 `npmunbox pm2.npmbox --global` ... nainstaluje se pm2 z balíku  
 
-#### Jiny zpusob
+### Jiny způsob
 
 ```bash
 npm cache clear  
@@ -24,7 +24,7 @@ npm install -g **package.x.y.z**
 scp -R /.npm/* **/cache-whatever-folder**  
 npm cache clear  
 npm install --global --cache **/cache-whatever-folder** --optional --cache-min 99999999999 --shrinkwrap false **package.x.y.z** 
-``` 
+```
 
 [offline-npm](https://www.npmjs.com/package/offline-npm) ... dalsi alternativa  
 

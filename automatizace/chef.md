@@ -7,6 +7,7 @@ title: chef
 Configuration management nástroj. Jednotlivé konfigurační kroky jsou nazývány recepty. Sady receptů jsou kuchařky.  
 Chef může fungovat jako server/klient - klient ukládá konfiguraci prostředí do serverové databáze, recepty pak mohou tato data používat. Druhý režim práce se "Chef-solo".
 Objekty:  
+
 - Repozitář - obsahuje kuchařky
 - kuchařky - obsahují recepty, atributy (default.rb), definice (/definitions), soubory (/files), knihovny (/libraries), metadata (metadata.rb), [vestavěné](https://docs.chef.io/resources.html) a [vlastní](https://docs.chef.io/lwrp.html) resources (mají různé typy - package, template, service) a vzory (/templates), testy. Kuchařky mohou mít verze
 - recept - postupy
@@ -25,9 +26,11 @@ Objekty:
 ## Komponenty
 
 [Chef Development Kit](https://downloads.chef.io/chef-dk/)  
-[Chef Supermarket](https://supermarket.chef.io/cookbooks) ... webový repozitář volných kuchařek (cookbooks). Nástroje:
-1. [Berkshelf](https://docs.chef.io/supermarket.html) - závislosti mezi supermakety  
-2. [Stove](https://github.com/sethvargo/stove) - nástroj na balení a publikování chef kuchařek
+[Chef Supermarket](https://supermarket.chef.io/cookbooks) ... webový repozitář volných kuchařek (cookbooks).
+
+Nástroje:
+[Berkshelf](https://docs.chef.io/supermarket.html) - závislosti mezi supermakety  
+[Stove](https://github.com/sethvargo/stove) - nástroj na balení a publikování chef kuchařek
 [Privátní supermarket](https://github.com/chef/supermarket), [Supermarket na omnibuse](https://github.com/chef/omnibus-supermarket) - kitchen-based prostředí pro omnibus balíčky  
 
 Chef Analytics ... platforma na analýzu historických akcí a běhu a notifikací  
@@ -53,7 +56,7 @@ chef-server-ctl reconfigure
 `chef-server-ctl user-list` ... seznam uživatelů  
 `chef-server-ctl org-user-add ORG USER` ... přidá uživatele USER do organizace ORG  
 `chef-server-ctl tail` ... seznam log souborů a posledních záznamů  
-[chef-server-ctl](https://docs.chef.io/server_users.html) user-create TLIP Tomas Lipensky tlip@email.ad 'heslo' ... vytvoří nového uživatele  
+[`chef-server-ctl`](https://docs.chef.io/server_users.html) `user-create TLIP Tomas Lipensky tlip@email.ad 'heslo'` ... vytvoří nového uživatele  
 `/var/opt/opscode/nginx/ca/chef-server.crt` ... veřejný certifikát k https Chef serveru, použije se v klientech v trusted_certs  
 `/etc/chef-server/*pem` ... klíče  
 `chef generate repo my_chef_repo my_chef_repo; cd my_chef_repo` ... vytvoří repozitář  
@@ -162,7 +165,7 @@ knife node run_list add tluatwb1 motd
 chef install knife-supermarket  
 [supermarket-ctl reconfigure](https://github.com/chef/omnibus-supermarket/tree/master/cookbooks/omnibus-supermarket) ... nástroj na provádění omnibus balíčků  
 [supermarket-ctl](https://docs.chef.io/ctl_supermarket.html) ... příkaz na ovládání Supermarketu - start, stop služeb, konfigurace atd  
-[knife.rb](https://docs.chef.io/config_rb_knife.html) ... přidej "knife[:supermarket_site] = 'https://your-private-supermarket'" odkaz na vlastní supermarket  
+[`knife.rb`](https://docs.chef.io/config_rb_knife.html) ... nástroj knife
 `knife ssl fetch https://default-centos-66` ... získá ssl údaje  
 `knife ssl check https://default-centos-66` ... ověří je  
 `knife supermarket share mycookbook "Other"` ... uploadne kuchařku na Supermarket  

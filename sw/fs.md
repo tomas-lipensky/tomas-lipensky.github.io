@@ -1,3 +1,6 @@
+---
+title: Veritas fs
+---
 
 ## Odkazy
 
@@ -47,7 +50,7 @@
 
 `/etc/default/vassist`
 
-#### [Zvětšení](http://prefetch.net/blog/index.php/2007/04/14/resizing-veritas-volumes-with-vxresize/) fs
+### [Zvětšení](http://prefetch.net/blog/index.php/2007/04/14/resizing-veritas-volumes-with-vxresize/) fs
 
 df -k | grep actdb1
 /dev/vx/dsk/datadg/appsactubd1 379584512 365269618 13431842    97%    /apps/actuate8  

@@ -62,7 +62,7 @@ Data Integration Service
 
 Instalaci myslíme vždy instalací Service Managera + volba - vytvořit domenu, nebo přidat k domene
 
-http://localhost:6008/administrator ... Administrační konzole  
+`http://localhost:6008/administrator` ... Administrační konzole  
 
 ## Prostředí
 

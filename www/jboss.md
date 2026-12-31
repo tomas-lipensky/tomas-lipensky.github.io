@@ -97,7 +97,7 @@ Datasource settings are in files *-ds.xml. There are all necessary settings.
 
 ### jms
 
-http://docs.redhat.com/docs/en-US/JBoss_Enterprise_SOA_Platform/5/html/ESB_Administration_Guide/chap-configuration.html#active_mq
+<http://docs.redhat.com/docs/en-US/JBoss_Enterprise_SOA_Platform/5/html/ESB_Administration_Guide/chap-configuration.html#active_mq>
 
 ## Aplikace
 

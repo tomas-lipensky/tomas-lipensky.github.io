@@ -34,7 +34,7 @@ genReport.sh
 
 if-else operátory, na základě podmínky se přiřadí číslo sloupci:
 
-```
+```java
 if (row["START_TIME_"] == null) { 1 }
 else if (row["END_TIME_"] == null) { 2 }
 else if (row["END_TIME_"] != null) { 3 }

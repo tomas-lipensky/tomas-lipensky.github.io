@@ -6,8 +6,8 @@ Automatizace nasazování databázových změn. Verzování změn, nasazování 
 
 ## CMD
 
-liquibase --version  
-liquibase --secure-parsing=false --defaultsFile=liquibase.docker.properties update --changelog-file db.changelog-master.xml  
+`liquibase --version`  
+`liquibase --secure-parsing=false --defaultsFile=liquibase.docker.properties update --changelog-file db.changelog-master.xml`  
 
 ## JAVA client
 
